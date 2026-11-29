@@ -1,370 +1,381 @@
 {
   "network": "github",
-  "checked_at": 1795934822,
+  "checked_at": 1795971068,
   "sites": [],
   "routes": [
     {
-      "id": "r_263f39a8b43853a902a0",
-      "ok": true,
-      "level": [
-        "media-segment"
-      ],
-      "ms": 1595,
-      "decode_tested": false
-    },
-    {
-      "id": "r_b98c33ce2bfa09d7aa6b",
-      "ok": true,
-      "level": [
-        "media-segment"
-      ],
-      "ms": 457,
-      "decode_tested": false
-    },
-    {
-      "id": "r_44ea6d6780fec9182211",
-      "ok": true,
-      "level": [
-        "media-segment"
-      ],
-      "ms": 1359,
-      "decode_tested": false
-    },
-    {
-      "id": "r_8f96ccff1cce0a38a87a",
-      "ok": true,
-      "level": [
-        "media-segment"
-      ],
-      "ms": 6841,
-      "decode_tested": false
-    },
-    {
-      "id": "r_955ec0f1ff0192c5679d",
-      "ok": true,
-      "level": [
-        "media-segment"
-      ],
-      "ms": 1558,
-      "decode_tested": false
-    },
-    {
-      "id": "r_6c89dbcee759b99c1495",
+      "id": "r_d897727c5c7f135005fe",
       "ok": false,
-      "reason": "HTTP Error 404: Not Found",
+      "reason": "<urlopen error [Errno 111] Connection refused>",
       "decode_tested": false
     },
     {
-      "id": "r_37888db11fbcc491ca96",
+      "id": "r_8b1820513b66340e194c",
       "ok": true,
       "level": [
         "media-segment"
       ],
-      "ms": 3934,
+      "ms": 598,
       "decode_tested": false
     },
     {
-      "id": "r_6fc892699aae1b7ab051",
-      "ok": false,
-      "reason": "<urlopen error timed out>",
-      "decode_tested": false
-    },
-    {
-      "id": "r_20cd6e7b217579742efc",
-      "ok": true,
-      "level": [
-        "master",
-        "media-segment"
-      ],
-      "ms": 1536,
-      "decode_tested": false
-    },
-    {
-      "id": "r_e53411b952d6b4375cc9",
-      "ok": true,
-      "level": [
-        "master",
-        "media-segment"
-      ],
-      "ms": 1498,
-      "decode_tested": false
-    },
-    {
-      "id": "r_8c6f0bd0447605d21c06",
-      "ok": true,
-      "level": [
-        "master",
-        "media-segment"
-      ],
-      "ms": 1834,
-      "decode_tested": false
-    },
-    {
-      "id": "r_a845a7278bae073b37f8",
-      "ok": false,
-      "reason": "HTTP Error 502: Bad Gateway",
-      "decode_tested": false
-    },
-    {
-      "id": "r_65c2eb739d6f44cecaf5",
-      "ok": false,
-      "reason": "HTTP Error 404: Not Found",
-      "decode_tested": false
-    },
-    {
-      "id": "r_7ea4ea741ae07546c1be",
-      "ok": true,
-      "level": [
-        "media-segment"
-      ],
-      "ms": 719,
-      "decode_tested": false
-    },
-    {
-      "id": "r_0811d056e37e3768d2f9",
-      "ok": false,
-      "reason": "HTTP Error 404: Not Found",
-      "decode_tested": false
-    },
-    {
-      "id": "r_061db6135b5cf7aca71e",
-      "ok": true,
-      "level": [
-        "media-segment"
-      ],
-      "ms": 9923,
-      "decode_tested": false
-    },
-    {
-      "id": "r_0eb45cc0e549727178dc",
-      "ok": true,
-      "level": [
-        "master",
-        "media-segment"
-      ],
-      "ms": 3256,
-      "decode_tested": false
-    },
-    {
-      "id": "r_e2383dc02b974e1d875f",
-      "ok": true,
-      "level": [
-        "media-segment"
-      ],
-      "ms": 2074,
-      "decode_tested": false
-    },
-    {
-      "id": "r_9e9273355e439f2cdc19",
-      "ok": false,
-      "reason": "HTTP Error 404: Not Found",
-      "decode_tested": false
-    },
-    {
-      "id": "r_aa7da03204eb817a67f5",
-      "ok": true,
-      "level": [
-        "media-segment"
-      ],
-      "ms": 1110,
-      "decode_tested": false
-    },
-    {
-      "id": "r_81185f3f5f1a77b1b8a5",
-      "ok": true,
-      "level": [
-        "media-segment"
-      ],
-      "ms": 2629,
-      "decode_tested": false
-    },
-    {
-      "id": "r_18042b7a6d24e57b6da3",
-      "ok": true,
-      "level": [
-        "media-segment"
-      ],
-      "ms": 1391,
-      "decode_tested": false
-    },
-    {
-      "id": "r_85c415ffc27f61c88c97",
-      "ok": true,
-      "level": [
-        "media-segment"
-      ],
-      "ms": 6940,
-      "decode_tested": false
-    },
-    {
-      "id": "r_1f20e5cd38b30354de30",
-      "ok": true,
-      "level": [
-        "media-segment"
-      ],
-      "ms": 6351,
-      "decode_tested": false
-    },
-    {
-      "id": "r_1472e34785c16ec275bd",
-      "ok": true,
-      "level": [
-        "media-segment"
-      ],
-      "ms": 1127,
-      "decode_tested": false
-    },
-    {
-      "id": "r_340327aecca7ef522d9c",
-      "ok": false,
-      "reason": "The read operation timed out",
-      "decode_tested": false
-    },
-    {
-      "id": "r_bb73746e7e45a245e27c",
+      "id": "r_2b7441b255d637e08f59",
       "ok": false,
       "reason": "HTTP success without recognizable media bytes",
       "decode_tested": false
     },
     {
-      "id": "r_811953f4c933e1ae39b5",
+      "id": "r_c9496475727714e7a3f8",
       "ok": true,
       "level": [
         "media-segment"
       ],
-      "ms": 1056,
+      "ms": 594,
       "decode_tested": false
     },
     {
-      "id": "r_1aa52c9f994feb2b533a",
+      "id": "r_1b052a2de6e9daf82ab9",
       "ok": true,
       "level": [
         "media-segment"
       ],
-      "ms": 1369,
+      "ms": 577,
       "decode_tested": false
     },
     {
-      "id": "r_8d1921e295e966766949",
+      "id": "r_0b1f599b5908989d2952",
       "ok": true,
       "level": [
         "media-segment"
       ],
-      "ms": 4012,
+      "ms": 670,
       "decode_tested": false
     },
     {
-      "id": "r_986f0c2a0c87a65f396e",
-      "ok": true,
-      "level": [
-        "media-segment"
-      ],
-      "ms": 4597,
-      "decode_tested": false
-    },
-    {
-      "id": "r_78733fe0add553e0d9ea",
+      "id": "r_e136ab2140cca624955b",
       "ok": true,
       "level": [
         "master",
-        "media-segment"
+        "media-bytes"
       ],
-      "ms": 8247,
+      "ms": 1927,
       "decode_tested": false
     },
     {
-      "id": "r_30fc0e42f491b84fc73c",
+      "id": "r_a0e582d6d5b9cdca8e6b",
       "ok": true,
       "level": [
         "media-segment"
       ],
-      "ms": 1629,
+      "ms": 1704,
       "decode_tested": false
     },
     {
-      "id": "r_cfde3451bc68c74a210d",
-      "ok": true,
-      "level": [
-        "media-segment"
-      ],
-      "ms": 2627,
-      "decode_tested": false
-    },
-    {
-      "id": "r_8f3c0864dd667740ac7d",
-      "ok": true,
-      "level": [
-        "master",
-        "media-segment"
-      ],
-      "ms": 2212,
-      "decode_tested": false
-    },
-    {
-      "id": "r_ee3301cd64d014aef61c",
-      "ok": true,
-      "level": [
-        "media-segment"
-      ],
-      "ms": 7414,
-      "decode_tested": false
-    },
-    {
-      "id": "r_ea9c38558ee2d00576eb",
-      "ok": true,
-      "level": [
-        "media-segment"
-      ],
-      "ms": 1129,
-      "decode_tested": false
-    },
-    {
-      "id": "r_ac2aa390b0f8013876a2",
-      "ok": true,
-      "level": [
-        "media-segment"
-      ],
-      "ms": 2513,
-      "decode_tested": false
-    },
-    {
-      "id": "r_60d74e3d08efe936bd59",
-      "ok": true,
-      "level": [
-        "media-segment"
-      ],
-      "ms": 2104,
-      "decode_tested": false
-    },
-    {
-      "id": "r_20bf7c0cdc77e9458edd",
+      "id": "r_5a4849e8ae36e84f7d34",
       "ok": false,
-      "reason": "invalid HLS media segment",
+      "reason": "<urlopen error [Errno -3] Temporary failure in name resolution>",
       "decode_tested": false
     },
     {
-      "id": "r_16a1b1e3fda4b16d39af",
+      "id": "r_cdda008563c450c294e1",
+      "ok": true,
+      "level": [
+        "master",
+        "media-segment"
+      ],
+      "ms": 611,
+      "decode_tested": false
+    },
+    {
+      "id": "r_189c74acb8a39ff8d490",
       "ok": true,
       "level": [
         "media-segment"
       ],
-      "ms": 1569,
+      "ms": 1843,
       "decode_tested": false
     },
     {
-      "id": "r_5d2fe57782ba92883720",
+      "id": "r_37b58ab04af49ed3d52e",
+      "ok": true,
+      "level": [
+        "master",
+        "initialization",
+        "media-segment"
+      ],
+      "ms": 2150,
+      "decode_tested": false
+    },
+    {
+      "id": "r_bf87dd8ced0aa2f497d5",
+      "ok": true,
+      "level": [
+        "master",
+        "media-segment"
+      ],
+      "ms": 1314,
+      "decode_tested": false
+    },
+    {
+      "id": "r_219a2c0ad35ccd5d0b66",
       "ok": true,
       "level": [
         "media-segment"
       ],
-      "ms": 1763,
+      "ms": 851,
+      "decode_tested": false
+    },
+    {
+      "id": "r_df74217be71c4a3f694b",
+      "ok": true,
+      "level": [
+        "master",
+        "media-segment"
+      ],
+      "ms": 5079,
+      "decode_tested": false
+    },
+    {
+      "id": "r_c542c6475d03ea6d5775",
+      "ok": false,
+      "reason": "<urlopen error [Errno 111] Connection refused>",
+      "decode_tested": false
+    },
+    {
+      "id": "r_ec9d8a320f6396f0a29c",
+      "ok": true,
+      "level": [
+        "media-segment"
+      ],
+      "ms": 2728,
+      "decode_tested": false
+    },
+    {
+      "id": "r_f036d1dd10a365b3e229",
+      "ok": true,
+      "level": [
+        "media-segment"
+      ],
+      "ms": 2621,
+      "decode_tested": false
+    },
+    {
+      "id": "r_43f58e18d7b706f4247c",
+      "ok": true,
+      "level": [
+        "media-segment"
+      ],
+      "ms": 2606,
+      "decode_tested": false
+    },
+    {
+      "id": "r_ece69a00fc083ffa02c2",
+      "ok": true,
+      "level": [
+        "media-segment"
+      ],
+      "ms": 4057,
+      "decode_tested": false
+    },
+    {
+      "id": "r_cd82da9a18fae5ef8033",
+      "ok": true,
+      "level": [
+        "media-segment"
+      ],
+      "ms": 1625,
+      "decode_tested": false
+    },
+    {
+      "id": "r_81bc401311c34b23d378",
+      "ok": false,
+      "reason": "<urlopen error _ssl.c:1018: The handshake operation timed out>",
+      "decode_tested": false
+    },
+    {
+      "id": "r_6623406d30e38ea9f521",
+      "ok": true,
+      "level": [
+        "media-segment"
+      ],
+      "ms": 16086,
+      "decode_tested": false
+    },
+    {
+      "id": "r_0f0d604bd328677e7b5d",
+      "ok": true,
+      "level": [
+        "media-segment"
+      ],
+      "ms": 3796,
+      "decode_tested": false
+    },
+    {
+      "id": "r_10568d30b4a05d9acb4a",
+      "ok": true,
+      "level": [
+        "media-segment"
+      ],
+      "ms": 1496,
+      "decode_tested": false
+    },
+    {
+      "id": "r_dcb1dc4dbf439a7db940",
+      "ok": false,
+      "reason": "<urlopen error [SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1035)>",
+      "decode_tested": false
+    },
+    {
+      "id": "r_a5b58ff76d82f519f182",
+      "ok": true,
+      "level": [
+        "media-segment"
+      ],
+      "ms": 1669,
+      "decode_tested": false
+    },
+    {
+      "id": "r_f12655675b0f402104f0",
+      "ok": false,
+      "reason": "HTTP Error 404: Not Found",
+      "decode_tested": false
+    },
+    {
+      "id": "r_8d8671ab609ea7450186",
+      "ok": true,
+      "level": [
+        "media-segment"
+      ],
+      "ms": 3067,
+      "decode_tested": false
+    },
+    {
+      "id": "r_9db617580abde2f47c64",
+      "ok": true,
+      "level": [
+        "media-segment"
+      ],
+      "ms": 2421,
+      "decode_tested": false
+    },
+    {
+      "id": "r_fde55685501c69b0eb59",
+      "ok": true,
+      "level": [
+        "media-segment"
+      ],
+      "ms": 2392,
+      "decode_tested": false
+    },
+    {
+      "id": "r_7cfa8066cd13ba936557",
+      "ok": true,
+      "level": [
+        "master",
+        "media-segment"
+      ],
+      "ms": 14012,
+      "decode_tested": false
+    },
+    {
+      "id": "r_95d53890d59173dd606e",
+      "ok": true,
+      "level": [
+        "master",
+        "media-segment"
+      ],
+      "ms": 5815,
+      "decode_tested": false
+    },
+    {
+      "id": "r_9a48b17152bb254b00d2",
+      "ok": true,
+      "level": [
+        "media-segment"
+      ],
+      "ms": 1005,
+      "decode_tested": false
+    },
+    {
+      "id": "r_c59bafefa6e75d2a3a17",
+      "ok": true,
+      "level": [
+        "media-segment"
+      ],
+      "ms": 1705,
+      "decode_tested": false
+    },
+    {
+      "id": "r_2b1b3477c38b594605b1",
+      "ok": true,
+      "level": [
+        "media-segment"
+      ],
+      "ms": 2566,
+      "decode_tested": false
+    },
+    {
+      "id": "r_3b655a5b6efd25a6db26",
+      "ok": true,
+      "level": [
+        "media-segment"
+      ],
+      "ms": 1486,
+      "decode_tested": false
+    },
+    {
+      "id": "r_b2e278d427923cdf583f",
+      "ok": true,
+      "level": [
+        "master",
+        "media-segment"
+      ],
+      "ms": 2991,
+      "decode_tested": false
+    },
+    {
+      "id": "r_c8216a0789a4aef8cee4",
+      "ok": true,
+      "level": [
+        "master",
+        "media-segment"
+      ],
+      "ms": 3746,
+      "decode_tested": false
+    },
+    {
+      "id": "r_a1df349a58c7a4ecb190",
+      "ok": true,
+      "level": [
+        "master",
+        "media-segment"
+      ],
+      "ms": 1516,
+      "decode_tested": false
+    },
+    {
+      "id": "r_d00b782a844b78f5ff50",
+      "ok": true,
+      "level": [
+        "media-segment"
+      ],
+      "ms": 1343,
+      "decode_tested": false
+    },
+    {
+      "id": "r_1500aa7c5e38c0da8a31",
+      "ok": true,
+      "level": [
+        "media-segment"
+      ],
+      "ms": 1592,
       "decode_tested": false
     }
   ],
   "anomaly": {
     "flag": false,
-    "healthy_now": 1912,
-    "healthy_prev": 1913,
-    "drop": 0.001
+    "healthy_now": 1914,
+    "healthy_prev": 1912,
+    "drop": -0.001
   }
 }

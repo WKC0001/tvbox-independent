@@ -16,7 +16,7 @@
     },
     "github": {
       "id": "cms_dbzytv",
-      "checked_at": 1795860090,
+      "checked_at": 1796121117,
       "accepted": false,
       "name": "豆瓣 | 采集",
       "reason": "<urlopen error [Errno -2] Name or service not known>"
@@ -39,7 +39,7 @@
     },
     "github": {
       "id": "cms_apiniuniuzyme",
-      "checked_at": 1795860090,
+      "checked_at": 1796121117,
       "accepted": false,
       "name": "牛牛 | 采集",
       "reason": "CMS response was not JSON after 3 attempts: Expecting value: line 1 column 1 (char 0)"
@@ -62,7 +62,7 @@
     },
     "github": {
       "id": "cms_zuidazyme",
-      "checked_at": 1795860090,
+      "checked_at": 1796121117,
       "accepted": false,
       "name": "最大 | 采集",
       "reason": "Search ignored nonmatching keyword"
@@ -502,11 +502,11 @@
     },
     "github": {
       "id": "cms_wwwmdzyapicom",
-      "checked_at": 1795860090,
+      "checked_at": 1796121117,
       "accepted": true,
       "name": "魔都 | 采集",
       "api": "https://www.mdzyapi.com/api.php/provide/vod/",
-      "latency_ms": 520,
+      "latency_ms": 801,
       "types": {
         "1": {
           "name": "国产动漫",
@@ -650,7 +650,6 @@
         }
       },
       "media_hosts": [
-        "play.modujx10.com",
         "play.modujx11.com",
         "play.modujx12.com",
         "play.modujx13.com",
@@ -698,27 +697,27 @@
       ],
       "safe_sample_count": 80,
       "blocked_item_count": 0,
-      "sample_title": "晚酌的流派5：秋・冬篇",
+      "sample_title": "十万狂花入梦来",
       "media_checks": [
         {
-          "url": "https://play.modujx17.com/20261003/MgntBqNu/index.m3u8",
+          "url": "https://play.modujx17.com/20261115/UfQjmEWI/index.m3u8",
           "ok": true,
           "level": [
             "master",
             "media-segment"
           ],
-          "ms": 1031,
+          "ms": 2407,
           "decode_tested": false
         }
       ],
       "verification": "metadata + exact search + details + HLS media bytes; not exhaustive visual review",
       "last_success": {
         "id": "cms_wwwmdzyapicom",
-        "checked_at": 1795860090,
+        "checked_at": 1796121117,
         "accepted": true,
         "name": "魔都 | 采集",
         "api": "https://www.mdzyapi.com/api.php/provide/vod/",
-        "latency_ms": 520,
+        "latency_ms": 801,
         "types": {
           "1": {
             "name": "国产动漫",
@@ -862,7 +861,6 @@
           }
         },
         "media_hosts": [
-          "play.modujx10.com",
           "play.modujx11.com",
           "play.modujx12.com",
           "play.modujx13.com",
@@ -910,16 +908,16 @@
         ],
         "safe_sample_count": 80,
         "blocked_item_count": 0,
-        "sample_title": "晚酌的流派5：秋・冬篇",
+        "sample_title": "十万狂花入梦来",
         "media_checks": [
           {
-            "url": "https://play.modujx17.com/20261003/MgntBqNu/index.m3u8",
+            "url": "https://play.modujx17.com/20261115/UfQjmEWI/index.m3u8",
             "ok": true,
             "level": [
               "master",
               "media-segment"
             ],
-            "ms": 1031,
+            "ms": 2407,
             "decode_tested": false
           }
         ],
@@ -1115,7 +1113,7 @@
     },
     "github": {
       "id": "cms_p2100net",
-      "checked_at": 1795860091,
+      "checked_at": 1796121118,
       "accepted": false,
       "name": "飘零 ⚠勿信广告",
       "reason": "HTTP Error 403: Forbidden"
@@ -1607,7 +1605,7 @@
     },
     "github": {
       "id": "cms_haohuazycom",
-      "checked_at": 1795860091,
+      "checked_at": 1796121118,
       "accepted": false,
       "name": "豪华 | 采集",
       "reason": "Media sample failed: Remote end closed connection without response",
@@ -2330,7 +2328,7 @@
     },
     "github": {
       "id": "cms_huyazynet",
-      "checked_at": 1795860092,
+      "checked_at": 1796121120,
       "accepted": false,
       "name": "虎牙 | 采集",
       "reason": "Media sample failed: Remote end closed connection without response",
@@ -2576,7 +2574,7 @@
     },
     "github": {
       "id": "cms_cjyayazynet",
-      "checked_at": 1795860094,
+      "checked_at": 1796121123,
       "accepted": false,
       "name": "鸭鸭 | 采集",
       "reason": "CMS response was not JSON after 3 attempts: Expecting value: line 1 column 1 (char 0)"
@@ -3094,259 +3092,10 @@
     },
     "github": {
       "id": "cms_360zycom",
-      "checked_at": 1795860097,
-      "accepted": true,
+      "checked_at": 1796121125,
+      "accepted": false,
       "name": "360 ⚠勿信广告",
-      "api": "https://360zy.com/api.php/provide/vod/",
-      "latency_ms": 1434,
-      "types": {
-        "1": {
-          "name": "电影",
-          "genre": "电影"
-        },
-        "2": {
-          "name": "连续剧",
-          "genre": "电视剧"
-        },
-        "3": {
-          "name": "综艺",
-          "genre": "综艺"
-        },
-        "4": {
-          "name": "动漫",
-          "genre": "动漫"
-        },
-        "6": {
-          "name": "动作片",
-          "genre": "电影"
-        },
-        "7": {
-          "name": "喜剧片",
-          "genre": "电影"
-        },
-        "8": {
-          "name": "爱情片",
-          "genre": "电影"
-        },
-        "9": {
-          "name": "科幻片",
-          "genre": "电影"
-        },
-        "10": {
-          "name": "恐怖片",
-          "genre": "电影"
-        },
-        "11": {
-          "name": "剧情片",
-          "genre": "电影"
-        },
-        "12": {
-          "name": "战争片",
-          "genre": "电影"
-        },
-        "13": {
-          "name": "国产剧",
-          "genre": "电视剧"
-        },
-        "14": {
-          "name": "香港剧",
-          "genre": "电视剧"
-        },
-        "15": {
-          "name": "韩国剧",
-          "genre": "电视剧"
-        },
-        "16": {
-          "name": "欧美剧",
-          "genre": "电视剧"
-        },
-        "20": {
-          "name": "惊悚片",
-          "genre": "电影"
-        },
-        "22": {
-          "name": "古装片",
-          "genre": "电影"
-        },
-        "23": {
-          "name": "历史片",
-          "genre": "电影"
-        },
-        "24": {
-          "name": "悬疑片",
-          "genre": "电影"
-        },
-        "25": {
-          "name": "犯罪片",
-          "genre": "电影"
-        },
-        "26": {
-          "name": "灾难片",
-          "genre": "电影"
-        },
-        "27": {
-          "name": "纪录片",
-          "genre": "纪录片"
-        },
-        "29": {
-          "name": "动画片",
-          "genre": "动漫"
-        },
-        "30": {
-          "name": "台湾剧",
-          "genre": "电视剧"
-        },
-        "31": {
-          "name": "日本剧",
-          "genre": "电视剧"
-        },
-        "32": {
-          "name": "海外剧",
-          "genre": "电视剧"
-        },
-        "33": {
-          "name": "泰国剧",
-          "genre": "电视剧"
-        },
-        "34": {
-          "name": "大陆综艺",
-          "genre": "综艺"
-        },
-        "35": {
-          "name": "港台综艺",
-          "genre": "综艺"
-        },
-        "36": {
-          "name": "日韩综艺",
-          "genre": "综艺"
-        },
-        "37": {
-          "name": "欧美综艺",
-          "genre": "综艺"
-        },
-        "38": {
-          "name": "国产动漫",
-          "genre": "动漫"
-        },
-        "39": {
-          "name": "欧美动漫",
-          "genre": "动漫"
-        },
-        "40": {
-          "name": "日韩动漫",
-          "genre": "动漫"
-        },
-        "46": {
-          "name": "爽文短剧",
-          "genre": "短剧"
-        },
-        "51": {
-          "name": "反转爽剧",
-          "genre": "短剧"
-        }
-      },
-      "media_hosts": [
-        "vod1.maowushi.com",
-        "vod2.maowushi.com"
-      ],
-      "blocked_categories": [
-        {
-          "type_id": 5,
-          "type_pid": 0,
-          "type_name": "伦理片"
-        },
-        {
-          "type_id": 17,
-          "type_pid": 0,
-          "type_name": "体育"
-        },
-        {
-          "type_id": 18,
-          "type_pid": 17,
-          "type_name": "NBA"
-        },
-        {
-          "type_id": 21,
-          "type_pid": 1,
-          "type_name": "家庭篇"
-        },
-        {
-          "type_id": 28,
-          "type_pid": 1,
-          "type_name": "短片"
-        },
-        {
-          "type_id": 41,
-          "type_pid": 17,
-          "type_name": "足球"
-        },
-        {
-          "type_id": 42,
-          "type_pid": 17,
-          "type_name": "篮球"
-        },
-        {
-          "type_id": 43,
-          "type_pid": 1,
-          "type_name": "未分类"
-        },
-        {
-          "type_id": 45,
-          "type_pid": 1,
-          "type_name": "西部片"
-        },
-        {
-          "type_id": 47,
-          "type_pid": 46,
-          "type_name": "现代都市"
-        },
-        {
-          "type_id": 48,
-          "type_pid": 46,
-          "type_name": "脑洞悬疑"
-        },
-        {
-          "type_id": 49,
-          "type_pid": 46,
-          "type_name": "年代穿越"
-        },
-        {
-          "type_id": 50,
-          "type_pid": 46,
-          "type_name": "古装仙侠"
-        },
-        {
-          "type_id": 52,
-          "type_pid": 46,
-          "type_name": "女频恋爱"
-        },
-        {
-          "type_id": 53,
-          "type_pid": 46,
-          "type_name": "成长逆袭"
-        }
-      ],
-      "safe_sample_count": 80,
-      "blocked_item_count": 0,
-      "sample_title": "针线缘",
-      "media_checks": [
-        {
-          "url": "https://vod1.maowushi.com/20261015/4d6lZOJx/index.m3u8",
-          "ok": true,
-          "level": [
-            "master",
-            "aes128-key",
-            "aes128-key",
-            "aes128-key",
-            "aes128-key",
-            "aes128-key",
-            "encrypted-segment"
-          ],
-          "ms": 18447,
-          "decode_tested": false
-        }
-      ],
-      "verification": "metadata + exact search + details + HLS media bytes; not exhaustive visual review",
+      "reason": "Media sample failed: invalid HLS media segment",
       "last_success": {
         "id": "cms_360zycom",
         "checked_at": 1795860097,
@@ -3622,7 +3371,7 @@
     },
     "github": {
       "id": "cms_apiwujinapinet",
-      "checked_at": 1795860099,
+      "checked_at": 1796121127,
       "accepted": false,
       "name": "无尽 | 采集",
       "reason": "Media sample failed: HTTP Error 403: Forbidden"
@@ -4082,7 +3831,7 @@
     },
     "github": {
       "id": "cms_jyzyapicom",
-      "checked_at": 1795860101,
+      "checked_at": 1796121129,
       "accepted": false,
       "name": "金鹰 | 采集",
       "reason": "HTTP Error 403: Forbidden",
@@ -4327,7 +4076,7 @@
     },
     "github": {
       "id": "cms_suoniapicom",
-      "checked_at": 1795860102,
+      "checked_at": 1796121129,
       "accepted": false,
       "name": "索尼 | 采集 ",
       "reason": "CMS response was not JSON after 3 attempts: Expecting value: line 1 column 1 (char 0)"
@@ -4819,7 +4568,7 @@
     },
     "github": {
       "id": "cms_apixinlangapicom",
-      "checked_at": 1795860102,
+      "checked_at": 1796121130,
       "accepted": false,
       "name": "新浪资源(切)",
       "reason": "Media sample failed: Remote end closed connection without response",
@@ -5080,7 +4829,7 @@
     },
     "github": {
       "id": "cms_tyyszycom",
-      "checked_at": 1795860108,
+      "checked_at": 1796121136,
       "accepted": false,
       "name": "影视 | 天涯",
       "reason": "CMS response was not JSON after 3 attempts: Expecting value: line 1 column 1 (char 0)"
@@ -5103,7 +4852,7 @@
     },
     "github": {
       "id": "cms_1542191172329981",
-      "checked_at": 1795860109,
+      "checked_at": 1796121137,
       "accepted": false,
       "name": "影视 | 建安",
       "reason": "Search ignored nonmatching keyword"
@@ -5633,7 +5382,7 @@
     },
     "github": {
       "id": "cms_bfzyapicom",
-      "checked_at": 1795860109,
+      "checked_at": 1796121144,
       "accepted": false,
       "name": "暴風 ⚠勿信广告",
       "reason": "Search ignored nonmatching keyword",
@@ -6321,11 +6070,11 @@
     },
     "github": {
       "id": "cms_wwwhongniuzy2com",
-      "checked_at": 1795860114,
+      "checked_at": 1796121147,
       "accepted": true,
       "name": "红牛资源(切)",
       "api": "https://www.hongniuzy2.com/api.php/provide/vod/",
-      "latency_ms": 231,
+      "latency_ms": 215,
       "types": {
         "1": {
           "name": "电影",
@@ -6511,27 +6260,27 @@
       ],
       "safe_sample_count": 53,
       "blocked_item_count": 9,
-      "sample_title": "京城十二时辰第6季",
+      "sample_title": "古乐风华录",
       "media_checks": [
         {
-          "url": "https://hn.bfvvs.com/play/bYEQ8Enb/index.m3u8",
+          "url": "https://hn.bfvvs.com/play/en5GAXDd/index.m3u8",
           "ok": true,
           "level": [
             "aes128-key",
             "encrypted-segment"
           ],
-          "ms": 4176,
+          "ms": 4499,
           "decode_tested": false
         }
       ],
       "verification": "metadata + exact search + details + HLS media bytes; not exhaustive visual review",
       "last_success": {
         "id": "cms_wwwhongniuzy2com",
-        "checked_at": 1795860114,
+        "checked_at": 1796121147,
         "accepted": true,
         "name": "红牛资源(切)",
         "api": "https://www.hongniuzy2.com/api.php/provide/vod/",
-        "latency_ms": 231,
+        "latency_ms": 215,
         "types": {
           "1": {
             "name": "电影",
@@ -6717,16 +6466,16 @@
         ],
         "safe_sample_count": 53,
         "blocked_item_count": 9,
-        "sample_title": "京城十二时辰第6季",
+        "sample_title": "古乐风华录",
         "media_checks": [
           {
-            "url": "https://hn.bfvvs.com/play/bYEQ8Enb/index.m3u8",
+            "url": "https://hn.bfvvs.com/play/en5GAXDd/index.m3u8",
             "ok": true,
             "level": [
               "aes128-key",
               "encrypted-segment"
             ],
-            "ms": 4176,
+            "ms": 4499,
             "decode_tested": false
           }
         ],
@@ -6751,7 +6500,7 @@
     },
     "github": {
       "id": "cms_sdzyapicom",
-      "checked_at": 1795860115,
+      "checked_at": 1796121149,
       "accepted": false,
       "name": "闪电资源(切)",
       "reason": "CMS response was not JSON after 3 attempts: Expecting value: line 1 column 1 (char 0)"
@@ -7103,7 +6852,7 @@
     },
     "github": {
       "id": "cms_cjffzyapicom",
-      "checked_at": 1795860117,
+      "checked_at": 1796121153,
       "accepted": false,
       "name": "非凡 ⚠勿信广告",
       "reason": "Media sample failed: HTTP Error 403: Forbidden",
@@ -7996,7 +7745,7 @@
     },
     "github": {
       "id": "cms_jszyapicom",
-      "checked_at": 1795860121,
+      "checked_at": 1796121156,
       "accepted": false,
       "name": "影视 | 极速[直连]",
       "reason": "HTTP Error 403: Forbidden",
@@ -8257,7 +8006,7 @@
     },
     "github": {
       "id": "cms_apiapibdzycom",
-      "checked_at": 1795860121,
+      "checked_at": 1796121157,
       "accepted": false,
       "name": "百度",
       "reason": "Media sample failed: HTTP Error 403: Forbidden"
@@ -8935,7 +8684,7 @@
     },
     "github": {
       "id": "cms_apiguangsuapicom",
-      "checked_at": 1795860123,
+      "checked_at": 1796121158,
       "accepted": false,
       "name": "光速资源(切)",
       "reason": "HTTP Error 403: Forbidden",
@@ -9621,7 +9370,7 @@
     },
     "github": {
       "id": "cms_cjlziapicom",
-      "checked_at": 1795860123,
+      "checked_at": 1796121158,
       "accepted": false,
       "name": "量子 ⚠勿信广告",
       "reason": "Search ignored nonmatching keyword",
@@ -11254,7 +11003,7 @@
     },
     "github": {
       "id": "cms_caijidyttzyapicom",
-      "checked_at": 1795860129,
+      "checked_at": 1796121165,
       "accepted": false,
       "name": "天堂 ⚠勿信广告",
       "reason": "Media sample failed: HTTP Error 403: Forbidden",
@@ -11445,7 +11194,7 @@
     },
     "github": {
       "id": "cms_mtzyme",
-      "checked_at": 1795860130,
+      "checked_at": 1796121166,
       "accepted": false,
       "name": "茅台 | 采集",
       "reason": "<urlopen error [SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1035)>"

@@ -1,13 +1,12 @@
 {
-  "checked_at": 1796121845,
+  "checked_at": 1796208348,
   "samples_per_route": 5,
   "confirm_samples": 8,
   "routes_checked": 502,
   "filler_identities": {
-    "102": 2,
-    "105": 3,
-    "byt": 3,
-    "mkt": 3
+    "102": 3,
+    "byt": 4,
+    "yss": 3
   },
   "quarantined": [
     "r_000424176f9107503788",
@@ -339,23 +338,22 @@
   "reverified_now_consistent": [
     "r_000424176f9107503788",
     "r_00549f571e0d33d87ea6",
+    "r_00b46b72666848d5f3b0",
     "r_026129dff5f41b56c6c1",
     "r_0380bc520196337a3501",
-    "r_06e685919cdc922e61d8",
     "r_0d6b2a9f342e7c26fc5c",
     "r_0f0e0a5c7ee51ab20b38",
-    "r_115de0349035469105e4",
+    "r_121928518e307d9a4b2d",
     "r_12f782ae425df5cdc582",
+    "r_137111a3624351e8cf54",
     "r_15c20a91c34a6d513ecb",
-    "r_19f8e5b971d296a79d72",
-    "r_1bc7cafc3304fdef0e5b",
+    "r_18a02723fa86211175fa",
+    "r_1d2c0ce26db2696d4543",
     "r_1f578fe6eef020ca9096",
     "r_200bfac12cd9d5446bd0",
     "r_20de8f133e6c28b674bf",
-    "r_25de963675af4dd594b4",
     "r_2cda082346e6cb28d82b",
-    "r_2f8892254234991eead3",
-    "r_32cbe61a88d10024f1a4",
+    "r_30792b90b1f189629fcb",
     "r_357725d7cc1b7b2a9ae9",
     "r_39485f05ce8fb7337ca4",
     "r_3a93bdf7c3064d2afd7d",
@@ -363,100 +361,105 @@
     "r_4050ed2c64de90411c04",
     "r_42055d57116bbfe86b12",
     "r_43dbf9cc4322c60179a1",
+    "r_448847f7ccea16e087c6",
+    "r_44a120b59213db26b257",
     "r_470e496b93cc30f18059",
     "r_494ddb0eb4635d84fba0",
-    "r_4ab83c150e24a99b20ae",
-    "r_4e341bdca65ce67a24c3",
     "r_5132266659c9c5b36835",
+    "r_543273bbd35f8f8fe48c",
     "r_552cc6f9776f1c44c007",
     "r_5651135c9cbc9b1a5d4e",
     "r_58874670abc39e12c625",
     "r_597f0ad68f59e8bafbca",
     "r_59e417397c1db4a22396",
     "r_5bdccfcfa517c3d9530b",
-    "r_5d2e5348a1d91910391d",
-    "r_5d7a37646a9774ddc817",
     "r_5dccd8b257bde4e428c9",
-    "r_5f671807fafb070edc0c",
+    "r_5f805cb92db7c295e8c4",
     "r_5fba10c1b1b0e3f1a975",
     "r_6044d4b191e965836fbb",
     "r_6442c65156931499e8e2",
     "r_648cf59a8bae8d4e1db1",
     "r_660b39222d85e91d142d",
+    "r_6655e2784e9177744010",
     "r_682d26b6a33b55f84d30",
     "r_6840a32e58a9b865d7bf",
     "r_6a43e4c8ea2e3d95da20",
-    "r_70bff6fbbe868e00ea0f",
     "r_7269e119e9cccc8d869d",
+    "r_745624a2b782586e6494",
     "r_7bdd0f600c4a2217ee33",
     "r_7d4661fa83ee9dab7d9c",
-    "r_7f6007723963b7ccf074",
+    "r_7f225cb7bad9b2bb6352",
     "r_80476c800f712380961c",
     "r_818310bc111b90b5a0e7",
+    "r_827d455d5bc28ae33751",
     "r_835418913020f755f8de",
     "r_84429b62b250733b03e7",
     "r_88b6364e0a3b7fbf26a0",
     "r_8a4df10f8e3949b618aa",
     "r_8c96751d300a4034f3d7",
+    "r_9342e7bb141fedfce4af",
     "r_93d702071111a0bc24b8",
+    "r_93dcaa6c2b4b16c2a5c5",
     "r_95154ffdf7fffbc8154f",
-    "r_952f1c130306aae69d4b",
     "r_961330789198a15a6f3a",
+    "r_9887153f9b09698a3b0b",
     "r_9b55371424d86e5ee9b7",
+    "r_9b6f848dde0ee150408e",
+    "r_9bb1a0501b40946034c7",
     "r_9bfa07f50cd946584311",
     "r_9e52f37a2a72cab1a3f2",
     "r_9ee2f6c9816547e60e4c",
-    "r_a865d98e0c7b74c7cd13",
     "r_a88548d460dfa7aebc7a",
-    "r_aca548c0e1857f765a21",
+    "r_ac12b5def2f14c2fb098",
     "r_acd51595a1c2c9d24a48",
+    "r_b09b25e92e138fc57ad9",
     "r_b1c025ca902c941a1c63",
-    "r_b305094b6be6edfafb63",
-    "r_b9042fafd4ded4023ff0",
     "r_b905e9ef3fcff75a198e",
     "r_c098e90acb0e0ff35cce",
     "r_c4d6f5757b2288a3d15e",
+    "r_c59a00b1a988a0e98751",
     "r_c629df4db08badc49cf6",
-    "r_c634fbc6ab2be20d1169",
-    "r_c84667efa88d8f1c28db",
     "r_c9e01d18720bedad54b4",
     "r_cd54337b5ab73a7331ef",
     "r_cdf1fe2cd6c4023a53e6",
     "r_ce54db488642b16a5f1b",
     "r_cee4b8b760015c8a008f",
+    "r_d3230c6b5d1f4cf056a9",
     "r_d35ad5c622f69a713b0d",
     "r_d997803505964d067828",
     "r_da4ca29a35166987ebdd",
-    "r_dd5ba1351b7589053f57",
     "r_ddacef198a20390c1735",
+    "r_df5f8a83f1f48777ce74",
     "r_e07f9e2e83326802cc59",
-    "r_e87357339a09a44d6db3",
+    "r_e257148b1d1befa4ee6f",
     "r_ec03decbc93e568183c2",
-    "r_f6dc6bd57908d8fbfc48",
+    "r_f5b70a8f67d246b36fbe",
     "r_fb61b2ac166286cbc341",
     "r_fbe4600f2a1ff54605b4",
-    "r_fc16b33976804d1b8fd5",
-    "r_fe9847e8211c9bcbdbe0"
+    "r_feef87baa4b4285b802e"
   ],
   "protected_last_route": [],
   "watch": [
+    "r_582c7cf609a6aa167c9d",
     "r_397291373c0b8e7d5dda",
+    "r_d897727c5c7f135005fe",
     "r_d7b1010503e6169a5df3",
-    "r_b98c33ce2bfa09d7aa6b",
+    "r_24b423e253cbc1d02316",
+    "r_f0e40da88fc9515ff347",
+    "r_ae07672a113750fcd52a",
+    "r_0f5a62561c5516a3eb42",
     "r_502e31578f4a150edcfa",
     "r_8f96ccff1cce0a38a87a",
-    "r_42fd558d906670451164",
     "r_68ed20f3864656144b53",
-    "r_8aed3ffe96e511e7c271",
-    "r_44aedafd14da2b967a19",
-    "r_f422da6211d57d0ad48f",
+    "r_3bfa4b2a2905fbac126e",
+    "r_0b1f599b5908989d2952",
     "r_9e75c3f47b1fa87aebc4",
     "r_b75329a9dcabbc17e46d",
-    "r_5292479e8e8fa2c48c19",
     "r_789a09a9728c2964bbfa",
     "r_a3be980f1748e1a25387",
     "r_e4557b5a428c3db22e6d",
     "r_769da799618af5e5dec8",
+    "r_9fdb4f3b3ae0f07ea04e",
     "r_65a46acc6dd25a28765c",
     "r_0f14bb6e60cfa5dcc2e0",
     "r_ea62fa1b673e1d8a09c0",
@@ -471,9 +474,7 @@
     "r_90b5d24e57aa6e7684f5",
     "r_37b58ab04af49ed3d52e",
     "r_aa7da03204eb817a67f5",
-    "r_03c8e1bbde6161174d6b",
     "r_ece69a00fc083ffa02c2",
-    "r_969b6c0485ff1b05ca4f",
     "r_ae201e4dffdd2d876aed",
     "r_986f0c2a0c87a65f396e",
     "r_5e05b0792c3ee15bb77e",
@@ -492,47 +493,47 @@
       "url": "http://182.150.115.21:8030/pcgacg/pcgacg_0.m3u8",
       "samples": [
         {
-          "status": "unanswered",
-          "detail": "HTTP 404",
+          "status": "consistent",
           "requested": [
             "pcgacg_0"
           ],
-          "served": null
+          "served": "pcgacg_0",
+          "detail": ""
         },
         {
-          "status": "unanswered",
-          "detail": "HTTP 404",
+          "status": "consistent",
           "requested": [
             "pcgacg_0"
           ],
-          "served": null
+          "served": "pcgacg_0",
+          "detail": ""
         },
         {
-          "status": "unanswered",
-          "detail": "HTTP 404",
+          "status": "consistent",
           "requested": [
             "pcgacg_0"
           ],
-          "served": null
+          "served": "pcgacg_0",
+          "detail": ""
         },
         {
-          "status": "unanswered",
-          "detail": "HTTP 404",
+          "status": "consistent",
           "requested": [
             "pcgacg_0"
           ],
-          "served": null
+          "served": "pcgacg_0",
+          "detail": ""
         },
         {
-          "status": "unanswered",
-          "detail": "HTTP 404",
+          "status": "consistent",
           "requested": [
             "pcgacg_0"
           ],
-          "served": null
+          "served": "pcgacg_0",
+          "detail": ""
         }
       ],
-      "verdict": "unknown"
+      "verdict": "ok"
     },
     {
       "id": "r_017a5373c24c88bc0ef7",
@@ -783,13 +784,13 @@
           "detail": ""
         },
         {
-          "status": "mismatch",
+          "status": "consistent",
           "requested": [
             "gdxw",
             "testpub"
           ],
-          "served": "yss",
-          "detail": "served yss"
+          "served": "gdxw",
+          "detail": ""
         },
         {
           "status": "consistent",
@@ -819,7 +820,7 @@
           "detail": ""
         }
       ],
-      "verdict": "watch"
+      "verdict": "ok"
     },
     {
       "id": "r_05c641eb13cdd1006798",
@@ -1375,13 +1376,13 @@
       "url": "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=ynwshd",
       "samples": [
         {
-          "status": "consistent",
+          "status": "mismatch",
           "requested": [
             "zbdq5",
             "ynws"
           ],
-          "served": "ynws",
-          "detail": ""
+          "served": "102",
+          "detail": "served 102"
         },
         {
           "status": "consistent",
@@ -1420,7 +1421,7 @@
           "detail": ""
         }
       ],
-      "verdict": "ok"
+      "verdict": "watch"
     },
     {
       "id": "r_0b3cacdc0dab1d61dce1",
@@ -1963,13 +1964,13 @@
           "detail": ""
         },
         {
-          "status": "consistent",
+          "status": "mismatch",
           "requested": [
             "zbdq5",
             "gfjs"
           ],
-          "served": "gfjs",
-          "detail": ""
+          "served": "105",
+          "detail": "served 105"
         },
         {
           "status": "consistent",
@@ -1999,7 +2000,7 @@
           "detail": ""
         }
       ],
-      "verdict": "ok"
+      "verdict": "watch"
     },
     {
       "id": "r_0f65c7cb074dc1bb366a",
@@ -2259,12 +2260,12 @@
           "detail": ""
         },
         {
-          "status": "unanswered",
-          "detail": "URLError",
+          "status": "consistent",
           "requested": [
             "0720e665f10f48e98c9639f4f492fb4a-1"
           ],
-          "served": null
+          "served": "0720e665f10f48e98c9639f4f492fb4a-1",
+          "detail": ""
         },
         {
           "status": "unanswered",
@@ -3954,12 +3955,12 @@
           "detail": ""
         },
         {
-          "status": "consistent",
+          "status": "unanswered",
+          "detail": "TimeoutError",
           "requested": [
             "manifest"
           ],
-          "served": "manifest",
-          "detail": ""
+          "served": null
         },
         {
           "status": "consistent",
@@ -4403,12 +4404,12 @@
       "url": "http://74.91.26.218:82/live/cctv12hd.m3u8",
       "samples": [
         {
-          "status": "consistent",
+          "status": "mismatch",
           "requested": [
             "cctv12"
           ],
-          "served": "cctv12md",
-          "detail": ""
+          "served": "byt",
+          "detail": "served byt"
         },
         {
           "status": "consistent",
@@ -4443,7 +4444,7 @@
           "detail": ""
         }
       ],
-      "verdict": "ok"
+      "verdict": "watch"
     },
     {
       "id": "r_252bea8456f2bc2857a4",
@@ -5037,7 +5038,7 @@
       "samples": [
         {
           "status": "unanswered",
-          "detail": "HTTP 403",
+          "detail": "HTTP 458",
           "requested": [
             "live",
             "ts",
@@ -5048,7 +5049,7 @@
         },
         {
           "status": "unanswered",
-          "detail": "HTTP 403",
+          "detail": "HTTP 458",
           "requested": [
             "live",
             "ts",
@@ -5059,7 +5060,7 @@
         },
         {
           "status": "unanswered",
-          "detail": "HTTP 403",
+          "detail": "HTTP 458",
           "requested": [
             "live",
             "ts",
@@ -5070,7 +5071,7 @@
         },
         {
           "status": "unanswered",
-          "detail": "HTTP 403",
+          "detail": "HTTP 458",
           "requested": [
             "live",
             "ts",
@@ -5081,7 +5082,7 @@
         },
         {
           "status": "unanswered",
-          "detail": "HTTP 403",
+          "detail": "HTTP 458",
           "requested": [
             "live",
             "ts",
@@ -5821,14 +5822,6 @@
           "detail": ""
         },
         {
-          "status": "mismatch",
-          "requested": [
-            "cctv8"
-          ],
-          "served": "mkt",
-          "detail": "served mkt"
-        },
-        {
           "status": "consistent",
           "requested": [
             "cctv8"
@@ -5841,8 +5834,16 @@
           "requested": [
             "cctv8"
           ],
-          "served": "mkt",
-          "detail": "served mkt"
+          "served": "yss",
+          "detail": "served yss"
+        },
+        {
+          "status": "consistent",
+          "requested": [
+            "cctv8"
+          ],
+          "served": "cctv8md",
+          "detail": ""
         },
         {
           "status": "consistent",
@@ -6255,13 +6256,13 @@
           "detail": ""
         },
         {
-          "status": "consistent",
+          "status": "mismatch",
           "requested": [
             "zbdq5",
             "tjws"
           ],
-          "served": "tjws",
-          "detail": ""
+          "served": "byt",
+          "detail": "served byt"
         },
         {
           "status": "consistent",
@@ -6291,7 +6292,7 @@
           "detail": ""
         }
       ],
-      "verdict": "ok"
+      "verdict": "watch"
     },
     {
       "id": "r_3c56e8269d9a04c40da4",
@@ -6635,13 +6636,13 @@
           "detail": ""
         },
         {
-          "status": "mismatch",
+          "status": "consistent",
           "requested": [
             "zbdq5",
             "bjws"
           ],
-          "served": "byt",
-          "detail": "served byt"
+          "served": "bjws",
+          "detail": ""
         },
         {
           "status": "consistent",
@@ -6662,7 +6663,7 @@
           "detail": ""
         }
       ],
-      "verdict": "watch"
+      "verdict": "ok"
     },
     {
       "id": "r_43f58e18d7b706f4247c",
@@ -6763,13 +6764,13 @@
       "url": "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=xzws",
       "samples": [
         {
-          "status": "mismatch",
+          "status": "consistent",
           "requested": [
             "zbdq5",
             "xzws"
           ],
-          "served": "105",
-          "detail": "served 105"
+          "served": "xzws",
+          "detail": ""
         },
         {
           "status": "consistent",
@@ -6781,13 +6782,13 @@
           "detail": ""
         },
         {
-          "status": "mismatch",
+          "status": "consistent",
           "requested": [
             "zbdq5",
             "xzws"
           ],
-          "served": "byt",
-          "detail": "served byt"
+          "served": "xzws",
+          "detail": ""
         },
         {
           "status": "consistent",
@@ -6808,7 +6809,7 @@
           "detail": ""
         }
       ],
-      "verdict": "watch"
+      "verdict": "ok"
     },
     {
       "id": "r_44ea6d6780fec9182211",
@@ -7493,12 +7494,12 @@
           "detail": ""
         },
         {
-          "status": "consistent",
+          "status": "unanswered",
+          "detail": "TimeoutError",
           "requested": [
             "manifest"
           ],
-          "served": "manifest",
-          "detail": ""
+          "served": null
         },
         {
           "status": "consistent",
@@ -7727,7 +7728,7 @@
         },
         {
           "status": "unanswered",
-          "detail": "URLError",
+          "detail": "TimeoutError",
           "requested": [],
           "served": null
         },
@@ -7745,7 +7746,7 @@
         },
         {
           "status": "unanswered",
-          "detail": "TimeoutError",
+          "detail": "URLError",
           "requested": [],
           "served": null
         }
@@ -7880,20 +7881,20 @@
           "detail": ""
         },
         {
-          "status": "unanswered",
-          "detail": "URLError",
+          "status": "consistent",
           "requested": [
             "world"
           ],
-          "served": null
+          "served": "world",
+          "detail": ""
         },
         {
-          "status": "unanswered",
-          "detail": "URLError",
+          "status": "consistent",
           "requested": [
             "world"
           ],
-          "served": null
+          "served": "world",
+          "detail": ""
         }
       ],
       "verdict": "ok"
@@ -8002,35 +8003,8 @@
       "url": "http://t.061899.xyz/tl/tl.php?id=zxs",
       "samples": [
         {
-          "status": "mismatch",
-          "requested": [
-            "tl",
-            "zxs"
-          ],
-          "served": "zhongxuesheng",
-          "detail": "served zhongxuesheng"
-        },
-        {
-          "status": "mismatch",
-          "requested": [
-            "tl",
-            "zxs"
-          ],
-          "served": "zhongxuesheng",
-          "detail": "served zhongxuesheng"
-        },
-        {
-          "status": "mismatch",
-          "requested": [
-            "tl",
-            "zxs"
-          ],
-          "served": "zhongxuesheng",
-          "detail": "served zhongxuesheng"
-        },
-        {
           "status": "unanswered",
-          "detail": "HTTP 429",
+          "detail": "URLError",
           "requested": [
             "tl",
             "zxs"
@@ -8039,12 +8013,39 @@
         },
         {
           "status": "unanswered",
-          "detail": "HTTP 429",
+          "detail": "URLError",
           "requested": [
             "tl",
             "zxs"
           ],
           "served": null
+        },
+        {
+          "status": "mismatch",
+          "requested": [
+            "tl",
+            "zxs"
+          ],
+          "served": "zhongxuesheng",
+          "detail": "served zhongxuesheng"
+        },
+        {
+          "status": "mismatch",
+          "requested": [
+            "tl",
+            "zxs"
+          ],
+          "served": "zhongxuesheng",
+          "detail": "served zhongxuesheng"
+        },
+        {
+          "status": "mismatch",
+          "requested": [
+            "tl",
+            "zxs"
+          ],
+          "served": "zhongxuesheng",
+          "detail": "served zhongxuesheng"
         }
       ],
       "verdict": "watch"
@@ -8299,47 +8300,47 @@
       "url": "http://r.jdshipin.com/sXuuD",
       "samples": [
         {
-          "status": "mismatch",
+          "status": "unanswered",
+          "detail": "HTTP 404",
           "requested": [
             "sxuud"
           ],
-          "served": "xinghe",
-          "detail": "served xinghe"
+          "served": null
         },
         {
-          "status": "mismatch",
+          "status": "unanswered",
+          "detail": "HTTP 404",
           "requested": [
             "sxuud"
           ],
-          "served": "xinghe",
-          "detail": "served xinghe"
+          "served": null
         },
         {
-          "status": "mismatch",
+          "status": "unanswered",
+          "detail": "HTTP 404",
           "requested": [
             "sxuud"
           ],
-          "served": "xinghe",
-          "detail": "served xinghe"
+          "served": null
         },
         {
-          "status": "mismatch",
+          "status": "unanswered",
+          "detail": "HTTP 404",
           "requested": [
             "sxuud"
           ],
-          "served": "xinghe",
-          "detail": "served xinghe"
+          "served": null
         },
         {
-          "status": "mismatch",
+          "status": "unanswered",
+          "detail": "HTTP 404",
           "requested": [
             "sxuud"
           ],
-          "served": "xinghe",
-          "detail": "served xinghe"
+          "served": null
         }
       ],
-      "verdict": "watch"
+      "verdict": "unknown"
     },
     {
       "id": "r_53654dc0e14ba6563f5e",
@@ -8550,12 +8551,12 @@
           "served": null
         },
         {
-          "status": "unanswered",
-          "detail": "URLError",
+          "status": "mismatch",
           "requested": [
             "cctv5"
           ],
-          "served": null
+          "served": "byt",
+          "detail": "served byt"
         },
         {
           "status": "unanswered",
@@ -8574,7 +8575,7 @@
           "served": null
         }
       ],
-      "verdict": "unknown"
+      "verdict": "watch"
     },
     {
       "id": "r_58f2598403f87d4a7a7b",
@@ -8905,20 +8906,20 @@
       "url": "http://live-play.zxstv.com.cn/zhongxuesheng/zhongxuesheng.m3u8",
       "samples": [
         {
-          "status": "consistent",
+          "status": "unanswered",
+          "detail": "URLError",
           "requested": [
             "zhongxuesheng"
           ],
-          "served": "zhongxuesheng",
-          "detail": ""
+          "served": null
         },
         {
-          "status": "consistent",
+          "status": "unanswered",
+          "detail": "URLError",
           "requested": [
             "zhongxuesheng"
           ],
-          "served": "zhongxuesheng",
-          "detail": ""
+          "served": null
         },
         {
           "status": "consistent",
@@ -9516,12 +9517,12 @@
       "url": "https://live.wjyanghu.com/live/CH1.m3u8",
       "samples": [
         {
-          "status": "consistent",
+          "status": "unanswered",
+          "detail": "TimeoutError",
           "requested": [
             "ch1"
           ],
-          "served": "ch1",
-          "detail": ""
+          "served": null
         },
         {
           "status": "consistent",
@@ -10060,44 +10061,44 @@
       "url": "http://198.204.228.26/live/hljwshd.m3u8",
       "samples": [
         {
+          "status": "unanswered",
+          "detail": "URLError",
+          "requested": [
+            "hljws"
+          ],
+          "served": null
+        },
+        {
+          "status": "unanswered",
+          "detail": "URLError",
+          "requested": [
+            "hljws"
+          ],
+          "served": null
+        },
+        {
+          "status": "unanswered",
+          "detail": "URLError",
+          "requested": [
+            "hljws"
+          ],
+          "served": null
+        },
+        {
+          "status": "unanswered",
+          "detail": "URLError",
+          "requested": [
+            "hljws"
+          ],
+          "served": null
+        },
+        {
           "status": "mismatch",
           "requested": [
             "hljws"
           ],
-          "served": "mkt",
-          "detail": "served mkt"
-        },
-        {
-          "status": "unanswered",
-          "detail": "URLError",
-          "requested": [
-            "hljws"
-          ],
-          "served": null
-        },
-        {
-          "status": "unanswered",
-          "detail": "URLError",
-          "requested": [
-            "hljws"
-          ],
-          "served": null
-        },
-        {
-          "status": "unanswered",
-          "detail": "URLError",
-          "requested": [
-            "hljws"
-          ],
-          "served": null
-        },
-        {
-          "status": "unanswered",
-          "detail": "URLError",
-          "requested": [
-            "hljws"
-          ],
-          "served": null
+          "served": "102",
+          "detail": "served 102"
         }
       ],
       "verdict": "watch"
@@ -10159,47 +10160,47 @@
       "url": "https://l.cztvcloud.com/channels/lantian/SXyuyao1/720p.m3u8",
       "samples": [
         {
-          "status": "consistent",
+          "status": "unanswered",
+          "detail": "URLError",
           "requested": [
             "720p"
           ],
-          "served": "720p",
-          "detail": ""
+          "served": null
         },
         {
-          "status": "consistent",
+          "status": "unanswered",
+          "detail": "URLError",
           "requested": [
             "720p"
           ],
-          "served": "720p",
-          "detail": ""
+          "served": null
         },
         {
-          "status": "consistent",
+          "status": "unanswered",
+          "detail": "URLError",
           "requested": [
             "720p"
           ],
-          "served": "720p",
-          "detail": ""
+          "served": null
         },
         {
-          "status": "consistent",
+          "status": "unanswered",
+          "detail": "URLError",
           "requested": [
             "720p"
           ],
-          "served": "720p",
-          "detail": ""
+          "served": null
         },
         {
-          "status": "consistent",
+          "status": "unanswered",
+          "detail": "URLError",
           "requested": [
             "720p"
           ],
-          "served": "720p",
-          "detail": ""
+          "served": null
         }
       ],
-      "verdict": "ok"
+      "verdict": "unknown"
     },
     {
       "id": "r_6af89f546acbfa561993",
@@ -11099,47 +11100,47 @@
       "url": "http://liveout.btzx.com.cn/62ds9e/4nxdih.m3u8?fbl=",
       "samples": [
         {
-          "status": "unanswered",
-          "detail": "HTTP 404",
+          "status": "consistent",
           "requested": [
             "4nxdih"
           ],
-          "served": null
+          "served": "4nxdih",
+          "detail": ""
         },
         {
-          "status": "unanswered",
-          "detail": "HTTP 404",
+          "status": "consistent",
           "requested": [
             "4nxdih"
           ],
-          "served": null
+          "served": "4nxdih",
+          "detail": ""
         },
         {
-          "status": "unanswered",
-          "detail": "HTTP 404",
+          "status": "consistent",
           "requested": [
             "4nxdih"
           ],
-          "served": null
+          "served": "4nxdih",
+          "detail": ""
         },
         {
-          "status": "unanswered",
-          "detail": "HTTP 404",
+          "status": "consistent",
           "requested": [
             "4nxdih"
           ],
-          "served": null
+          "served": "4nxdih",
+          "detail": ""
         },
         {
-          "status": "unanswered",
-          "detail": "HTTP 404",
+          "status": "consistent",
           "requested": [
             "4nxdih"
           ],
-          "served": null
+          "served": "4nxdih",
+          "detail": ""
         }
       ],
-      "verdict": "unknown"
+      "verdict": "ok"
     },
     {
       "id": "r_757efae6a997118cd170",
@@ -12873,28 +12874,28 @@
           "detail": ""
         },
         {
-          "status": "consistent",
+          "status": "unanswered",
+          "detail": "URLError",
           "requested": [
             "720p"
           ],
-          "served": "720p",
-          "detail": ""
+          "served": null
         },
         {
-          "status": "consistent",
+          "status": "unanswered",
+          "detail": "URLError",
           "requested": [
             "720p"
           ],
-          "served": "720p",
-          "detail": ""
+          "served": null
         },
         {
-          "status": "consistent",
+          "status": "unanswered",
+          "detail": "URLError",
           "requested": [
             "720p"
           ],
-          "served": "720p",
-          "detail": ""
+          "served": null
         },
         {
           "status": "consistent",
@@ -13063,20 +13064,20 @@
       "url": "http://8.138.7.223/tv/cwjd.php",
       "samples": [
         {
-          "status": "unanswered",
-          "detail": "URLError",
+          "status": "consistent",
           "requested": [
             "cwjd"
           ],
-          "served": null
+          "served": "cbn_xp_cwjd",
+          "detail": ""
         },
         {
-          "status": "unanswered",
-          "detail": "URLError",
+          "status": "consistent",
           "requested": [
             "cwjd"
           ],
-          "served": null
+          "served": "cbn_xp_cwjd",
+          "detail": ""
         },
         {
           "status": "consistent",
@@ -13437,13 +13438,13 @@
           "detail": ""
         },
         {
-          "status": "mismatch",
+          "status": "consistent",
           "requested": [
             "zbdq5",
             "jlws"
           ],
-          "served": "105",
-          "detail": "served 105"
+          "served": "jlws",
+          "detail": ""
         },
         {
           "status": "consistent",
@@ -13464,7 +13465,7 @@
           "detail": ""
         }
       ],
-      "verdict": "watch"
+      "verdict": "ok"
     },
     {
       "id": "r_8b1820513b66340e194c",
@@ -13671,16 +13672,16 @@
           "detail": ""
         },
         {
-          "status": "unverifiable",
-          "requested": [],
-          "served": "be3fdf07606145739ab2c4b80fe0136a",
-          "detail": ""
-        },
-        {
           "status": "unanswered",
           "detail": "URLError",
           "requested": [],
           "served": null
+        },
+        {
+          "status": "unverifiable",
+          "requested": [],
+          "served": "be3fdf07606145739ab2c4b80fe0136a",
+          "detail": ""
         },
         {
           "status": "unverifiable",
@@ -13696,20 +13697,20 @@
       "url": "http://hzcm-live.media.hugd.com/613c47f0ab0d4eaa98b21378d0db6ded/0051d31c9dd543a7825eea4e49675b2a.m3u8?auth_key=2277598059-0a5ebfa1c0dc4671b42a60810fc37039-0-fa625b7d1feab612062453c12e3c8887",
       "samples": [
         {
-          "status": "unanswered",
-          "detail": "URLError",
+          "status": "unverifiable",
           "requested": [
             "2277598059-0a5ebfa1c0dc4671b42a60810fc37039-0-fa625b7d1feab612062453c12e3c8887"
           ],
-          "served": null
+          "served": "0051d31c9dd543a7825eea4e49675b2a",
+          "detail": ""
         },
         {
-          "status": "unanswered",
-          "detail": "URLError",
+          "status": "unverifiable",
           "requested": [
             "2277598059-0a5ebfa1c0dc4671b42a60810fc37039-0-fa625b7d1feab612062453c12e3c8887"
           ],
-          "served": null
+          "served": "0051d31c9dd543a7825eea4e49675b2a",
+          "detail": ""
         },
         {
           "status": "unverifiable",
@@ -13837,20 +13838,20 @@
       "url": "http://zjtv-wshls.homecdn.com/live/2aa16.m3u8",
       "samples": [
         {
-          "status": "unanswered",
-          "detail": "URLError",
+          "status": "consistent",
           "requested": [
             "2aa16"
           ],
-          "served": null
+          "served": "2aa16",
+          "detail": ""
         },
         {
-          "status": "unanswered",
-          "detail": "URLError",
+          "status": "consistent",
           "requested": [
             "2aa16"
           ],
-          "served": null
+          "served": "2aa16",
+          "detail": ""
         },
         {
           "status": "consistent",
@@ -14130,28 +14131,28 @@
           "detail": "served stream-696852254802838354_"
         },
         {
-          "status": "unanswered",
-          "detail": "HTTP 429",
+          "status": "mismatch",
           "requested": [
             "cctv13"
           ],
-          "served": null
+          "served": "stream-696852254802838354_",
+          "detail": "served stream-696852254802838354_"
         },
         {
-          "status": "unanswered",
-          "detail": "HTTP 429",
+          "status": "mismatch",
           "requested": [
             "cctv13"
           ],
-          "served": null
+          "served": "stream-696852254802838354_",
+          "detail": "served stream-696852254802838354_"
         },
         {
-          "status": "unanswered",
-          "detail": "HTTP 429",
+          "status": "mismatch",
           "requested": [
             "cctv13"
           ],
-          "served": null
+          "served": "stream-696852254802838354_",
+          "detail": "served stream-696852254802838354_"
         }
       ],
       "verdict": "watch"
@@ -14302,12 +14303,12 @@
       "url": "https://1yp7hc5p.live.sxmty.com/live/hls/bff8529922344209985b6e49baa9555a/efa2543628fc4a7ea93d3d6c975f77dc-1.m3u8",
       "samples": [
         {
-          "status": "consistent",
+          "status": "unanswered",
+          "detail": "URLError",
           "requested": [
             "efa2543628fc4a7ea93d3d6c975f77dc-1"
           ],
-          "served": "efa2543628fc4a7ea93d3d6c975f77dc-1",
-          "detail": ""
+          "served": null
         },
         {
           "status": "consistent",
@@ -14484,7 +14485,7 @@
           "requested": [
             "cctv6"
           ],
-          "served": "cctv6",
+          "served": "cctv6md",
           "detail": ""
         },
         {
@@ -14492,7 +14493,7 @@
           "requested": [
             "cctv6"
           ],
-          "served": "cctv6",
+          "served": "cctv6md",
           "detail": ""
         },
         {
@@ -14500,7 +14501,7 @@
           "requested": [
             "cctv6"
           ],
-          "served": "cctv6",
+          "served": "cctv6md",
           "detail": ""
         },
         {
@@ -14508,7 +14509,7 @@
           "requested": [
             "cctv6"
           ],
-          "served": "cctv6",
+          "served": "cctv6md",
           "detail": ""
         },
         {
@@ -14516,7 +14517,7 @@
           "requested": [
             "cctv6"
           ],
-          "served": "cctv6",
+          "served": "cctv6md",
           "detail": ""
         }
       ],
@@ -14812,13 +14813,13 @@
           "detail": ""
         },
         {
-          "status": "mismatch",
+          "status": "consistent",
           "requested": [
             "dsjc",
             "testpub"
           ],
-          "served": "mkt",
-          "detail": "served mkt"
+          "served": "dsjc",
+          "detail": ""
         },
         {
           "status": "consistent",
@@ -14839,27 +14840,27 @@
           "detail": ""
         }
       ],
-      "verdict": "watch"
+      "verdict": "ok"
     },
     {
       "id": "r_9799322b1eba2db40f28",
       "url": "http://hzcm-live.media.hugd.com/1e6b554b9ab74513958c0e1ffe664d22/9acaa7634309494cb29a85eb12136607.m3u8?auth_key=2272900830-9a2389b8bf4e49d580d4ad807423d326-0-ea78a5c7a678c436263582d368f5009e",
       "samples": [
         {
-          "status": "unanswered",
-          "detail": "URLError",
+          "status": "unverifiable",
           "requested": [
             "2272900830-9a2389b8bf4e49d580d4ad807423d326-0-ea78a5c7a678c436263582d368f5009e"
           ],
-          "served": null
+          "served": "9acaa7634309494cb29a85eb12136607",
+          "detail": ""
         },
         {
-          "status": "unanswered",
-          "detail": "URLError",
+          "status": "unverifiable",
           "requested": [
             "2272900830-9a2389b8bf4e49d580d4ad807423d326-0-ea78a5c7a678c436263582d368f5009e"
           ],
-          "served": null
+          "served": "9acaa7634309494cb29a85eb12136607",
+          "detail": ""
         },
         {
           "status": "unverifiable",
@@ -15588,47 +15589,47 @@
       "url": "http://r.jdshipin.com/ZQ4kN",
       "samples": [
         {
-          "status": "unanswered",
-          "detail": "HTTP 404",
+          "status": "mismatch",
           "requested": [
             "zq4kn"
           ],
-          "served": null
+          "served": "mzt",
+          "detail": "served mzt"
         },
         {
-          "status": "unanswered",
-          "detail": "HTTP 404",
+          "status": "mismatch",
           "requested": [
             "zq4kn"
           ],
-          "served": null
+          "served": "mzt",
+          "detail": "served mzt"
         },
         {
-          "status": "unanswered",
-          "detail": "HTTP 404",
+          "status": "mismatch",
           "requested": [
             "zq4kn"
           ],
-          "served": null
+          "served": "mzt",
+          "detail": "served mzt"
         },
         {
-          "status": "unanswered",
-          "detail": "HTTP 404",
+          "status": "mismatch",
           "requested": [
             "zq4kn"
           ],
-          "served": null
+          "served": "mzt",
+          "detail": "served mzt"
         },
         {
-          "status": "unanswered",
-          "detail": "HTTP 404",
+          "status": "mismatch",
           "requested": [
             "zq4kn"
           ],
-          "served": null
+          "served": "mzt",
+          "detail": "served mzt"
         }
       ],
-      "verdict": "unknown"
+      "verdict": "watch"
     },
     {
       "id": "r_9fdf9cb5a90b66fa9eb4",
@@ -15978,40 +15979,40 @@
           "detail": ""
         },
         {
-          "status": "consistent",
-          "requested": [
-            "zbdq5",
-            "tjtv5"
-          ],
-          "served": "tjtv5",
-          "detail": ""
-        },
-        {
-          "status": "consistent",
-          "requested": [
-            "zbdq5",
-            "tjtv5"
-          ],
-          "served": "tjtv5",
-          "detail": ""
-        },
-        {
-          "status": "consistent",
-          "requested": [
-            "zbdq5",
-            "tjtv5"
-          ],
-          "served": "tjtv5",
-          "detail": ""
-        },
-        {
           "status": "mismatch",
           "requested": [
             "zbdq5",
             "tjtv5"
           ],
-          "served": "102",
-          "detail": "served 102"
+          "served": "yss",
+          "detail": "served yss"
+        },
+        {
+          "status": "consistent",
+          "requested": [
+            "zbdq5",
+            "tjtv5"
+          ],
+          "served": "tjtv5",
+          "detail": ""
+        },
+        {
+          "status": "consistent",
+          "requested": [
+            "zbdq5",
+            "tjtv5"
+          ],
+          "served": "tjtv5",
+          "detail": ""
+        },
+        {
+          "status": "consistent",
+          "requested": [
+            "zbdq5",
+            "tjtv5"
+          ],
+          "served": "tjtv5",
+          "detail": ""
         }
       ],
       "verdict": "watch"
@@ -16908,13 +16909,13 @@
           "detail": ""
         },
         {
-          "status": "consistent",
+          "status": "mismatch",
           "requested": [
             "zbdq5",
             "fyzq"
           ],
-          "served": "fyzq",
-          "detail": ""
+          "served": "byt",
+          "detail": "served byt"
         },
         {
           "status": "consistent",
@@ -16944,7 +16945,7 @@
           "detail": ""
         }
       ],
-      "verdict": "ok"
+      "verdict": "watch"
     },
     {
       "id": "r_ae201e4dffdd2d876aed",
@@ -17438,22 +17439,22 @@
           "detail": ""
         },
         {
-          "status": "consistent",
+          "status": "unanswered",
+          "detail": "HTTP 429",
           "requested": [
             "tl",
             "dycj"
           ],
-          "served": "dycjkeyhl",
-          "detail": ""
+          "served": null
         },
         {
-          "status": "consistent",
+          "status": "unanswered",
+          "detail": "HTTP 429",
           "requested": [
             "tl",
             "dycj"
           ],
-          "served": "dycjkeyhl",
-          "detail": ""
+          "served": null
         }
       ],
       "verdict": "ok"
@@ -17661,47 +17662,47 @@
       "url": "http://69.30.245.50/live/cctv7.m3u8",
       "samples": [
         {
-          "status": "consistent",
+          "status": "unanswered",
+          "detail": "URLError",
           "requested": [
             "cctv7"
           ],
-          "served": "cctv7",
-          "detail": ""
+          "served": null
         },
         {
-          "status": "consistent",
+          "status": "unanswered",
+          "detail": "URLError",
           "requested": [
             "cctv7"
           ],
-          "served": "cctv7",
-          "detail": ""
+          "served": null
         },
         {
-          "status": "consistent",
+          "status": "unanswered",
+          "detail": "URLError",
           "requested": [
             "cctv7"
           ],
-          "served": "cctv7",
-          "detail": ""
+          "served": null
         },
         {
-          "status": "consistent",
+          "status": "unanswered",
+          "detail": "URLError",
           "requested": [
             "cctv7"
           ],
-          "served": "cctv7",
-          "detail": ""
+          "served": null
         },
         {
-          "status": "consistent",
+          "status": "unanswered",
+          "detail": "URLError",
           "requested": [
             "cctv7"
           ],
-          "served": "cctv7",
-          "detail": ""
+          "served": null
         }
       ],
-      "verdict": "ok"
+      "verdict": "unknown"
     },
     {
       "id": "r_b95dd3c14f37b957566a",
@@ -17745,12 +17746,12 @@
       "url": "http://198.204.228.26/live/cetv3.m3u8",
       "samples": [
         {
-          "status": "mismatch",
+          "status": "consistent",
           "requested": [
             "cetv3"
           ],
-          "served": "105",
-          "detail": "served 105"
+          "served": "cetv3",
+          "detail": ""
         },
         {
           "status": "consistent",
@@ -17785,7 +17786,7 @@
           "detail": ""
         }
       ],
-      "verdict": "watch"
+      "verdict": "ok"
     },
     {
       "id": "r_b9cf8a45244345639939",
@@ -18319,52 +18320,52 @@
       "url": "http://php.jdshipin.com/TVOD/iptv.php?id=xinghe",
       "samples": [
         {
-          "status": "consistent",
+          "status": "unanswered",
+          "detail": "HTTP 404",
           "requested": [
             "iptv",
             "xinghe"
           ],
-          "served": "xinghe",
-          "detail": ""
+          "served": null
         },
         {
-          "status": "consistent",
+          "status": "unanswered",
+          "detail": "HTTP 404",
           "requested": [
             "iptv",
             "xinghe"
           ],
-          "served": "xinghe",
-          "detail": ""
+          "served": null
         },
         {
-          "status": "consistent",
+          "status": "unanswered",
+          "detail": "HTTP 404",
           "requested": [
             "iptv",
             "xinghe"
           ],
-          "served": "xinghe",
-          "detail": ""
+          "served": null
         },
         {
-          "status": "consistent",
+          "status": "unanswered",
+          "detail": "HTTP 404",
           "requested": [
             "iptv",
             "xinghe"
           ],
-          "served": "xinghe",
-          "detail": ""
+          "served": null
         },
         {
-          "status": "consistent",
+          "status": "unanswered",
+          "detail": "HTTP 404",
           "requested": [
             "iptv",
             "xinghe"
           ],
-          "served": "xinghe",
-          "detail": ""
+          "served": null
         }
       ],
-      "verdict": "ok"
+      "verdict": "unknown"
     },
     {
       "id": "r_bff5d26e58f347801289",
@@ -19390,20 +19391,20 @@
       "url": "http://hzcm-live.media.hugd.com/3f5fa7d64c7c46a38c6bd8ad35e836cc/65128273761b4731ae53729ea6dcf932.m3u8?auth_key=2277598215-9d21c15111244bea8d298c361d31a72e-0-d031198f58d44b0e91ba2e3f3b188865",
       "samples": [
         {
-          "status": "unanswered",
-          "detail": "URLError",
+          "status": "unverifiable",
           "requested": [
             "2277598215-9d21c15111244bea8d298c361d31a72e-0-d031198f58d44b0e91ba2e3f3b188865"
           ],
-          "served": null
+          "served": "65128273761b4731ae53729ea6dcf932",
+          "detail": ""
         },
         {
-          "status": "unanswered",
-          "detail": "URLError",
+          "status": "unverifiable",
           "requested": [
             "2277598215-9d21c15111244bea8d298c361d31a72e-0-d031198f58d44b0e91ba2e3f3b188865"
           ],
-          "served": null
+          "served": "65128273761b4731ae53729ea6dcf932",
+          "detail": ""
         },
         {
           "status": "unverifiable",
@@ -20063,20 +20064,12 @@
       "url": "http://74.91.26.218:82/live/cctv11hd.m3u8",
       "samples": [
         {
-          "status": "mismatch",
+          "status": "consistent",
           "requested": [
             "cctv11"
           ],
-          "served": "byt",
-          "detail": "served byt"
-        },
-        {
-          "status": "mismatch",
-          "requested": [
-            "cctv11"
-          ],
-          "served": "byt",
-          "detail": "served byt"
+          "served": "cctv11md",
+          "detail": ""
         },
         {
           "status": "consistent",
@@ -20085,6 +20078,14 @@
           ],
           "served": "cctv11md",
           "detail": ""
+        },
+        {
+          "status": "mismatch",
+          "requested": [
+            "cctv11"
+          ],
+          "served": "yss",
+          "detail": "served yss"
         },
         {
           "status": "consistent",
@@ -20204,47 +20205,47 @@
       "url": "http://69.30.245.50/live/cctv10.m3u8",
       "samples": [
         {
-          "status": "consistent",
+          "status": "mismatch",
           "requested": [
             "cctv10"
           ],
-          "served": "cctv10",
-          "detail": ""
+          "served": "102",
+          "detail": "served 102"
         },
         {
-          "status": "consistent",
+          "status": "unanswered",
+          "detail": "URLError",
           "requested": [
             "cctv10"
           ],
-          "served": "cctv10",
-          "detail": ""
+          "served": null
         },
         {
-          "status": "consistent",
+          "status": "unanswered",
+          "detail": "URLError",
           "requested": [
             "cctv10"
           ],
-          "served": "cctv10",
-          "detail": ""
+          "served": null
         },
         {
-          "status": "consistent",
+          "status": "unanswered",
+          "detail": "URLError",
           "requested": [
             "cctv10"
           ],
-          "served": "cctv10",
-          "detail": ""
+          "served": null
         },
         {
-          "status": "consistent",
+          "status": "unanswered",
+          "detail": "URLError",
           "requested": [
             "cctv10"
           ],
-          "served": "cctv10",
-          "detail": ""
+          "served": null
         }
       ],
-      "verdict": "ok"
+      "verdict": "watch"
     },
     {
       "id": "r_d8ddef7c956632781f21",
@@ -20564,22 +20565,22 @@
           "detail": "served yypdjlctzb_"
         },
         {
-          "status": "mismatch",
+          "status": "unanswered",
+          "detail": "HTTP 429",
           "requested": [
             "tl",
             "cgtnjl"
           ],
-          "served": "yypdjlctzb_",
-          "detail": "served yypdjlctzb_"
+          "served": null
         },
         {
-          "status": "mismatch",
+          "status": "unanswered",
+          "detail": "HTTP 429",
           "requested": [
             "tl",
             "cgtnjl"
           ],
-          "served": "yypdjlctzb_",
-          "detail": "served yypdjlctzb_"
+          "served": null
         },
         {
           "status": "unanswered",
@@ -20654,14 +20655,6 @@
       "url": "https://chibrics.mediacdn.ru/cdn/brics/chinese/playlist.m3u8",
       "samples": [
         {
-          "status": "unanswered",
-          "detail": "HTTP 504",
-          "requested": [
-            "playlist"
-          ],
-          "served": null
-        },
-        {
           "status": "consistent",
           "requested": [
             "playlist"
@@ -20686,12 +20679,20 @@
           "detail": ""
         },
         {
-          "status": "unanswered",
-          "detail": "URLError",
+          "status": "consistent",
           "requested": [
             "playlist"
           ],
-          "served": null
+          "served": "playlist",
+          "detail": ""
+        },
+        {
+          "status": "consistent",
+          "requested": [
+            "playlist"
+          ],
+          "served": "playlist",
+          "detail": ""
         }
       ],
       "verdict": "ok"
@@ -20717,20 +20718,20 @@
           "detail": ""
         },
         {
-          "status": "unanswered",
-          "detail": "URLError",
-          "requested": [
-            "live"
-          ],
-          "served": null
-        },
-        {
           "status": "consistent",
           "requested": [
             "live"
           ],
           "served": "live",
           "detail": ""
+        },
+        {
+          "status": "unanswered",
+          "detail": "URLError",
+          "requested": [
+            "live"
+          ],
+          "served": null
         },
         {
           "status": "consistent",
@@ -21309,13 +21310,13 @@
         },
         {
           "status": "unanswered",
-          "detail": "URLError",
+          "detail": "TimeoutError",
           "requested": [],
           "served": null
         },
         {
           "status": "unanswered",
-          "detail": "URLError",
+          "detail": "TimeoutError",
           "requested": [],
           "served": null
         },
@@ -21741,20 +21742,20 @@
           "detail": ""
         },
         {
-          "status": "consistent",
+          "status": "unanswered",
+          "detail": "URLError",
           "requested": [
             "live"
           ],
-          "served": "live",
-          "detail": ""
+          "served": null
         },
         {
-          "status": "consistent",
+          "status": "unanswered",
+          "detail": "URLError",
           "requested": [
             "live"
           ],
-          "served": "live",
-          "detail": ""
+          "served": null
         },
         {
           "status": "unanswered",
@@ -22279,12 +22280,20 @@
       "url": "https://liveout.btzx.com.cn/62ds9e/6o77s4.m3u8?zxinjd",
       "samples": [
         {
-          "status": "unanswered",
-          "detail": "HTTP 404",
+          "status": "consistent",
           "requested": [
             "6o77s4"
           ],
-          "served": null
+          "served": "6o77s4",
+          "detail": ""
+        },
+        {
+          "status": "consistent",
+          "requested": [
+            "6o77s4"
+          ],
+          "served": "6o77s4",
+          "detail": ""
         },
         {
           "status": "unanswered",
@@ -22303,23 +22312,15 @@
           "served": null
         },
         {
-          "status": "unanswered",
-          "detail": "HTTP 404",
+          "status": "consistent",
           "requested": [
             "6o77s4"
           ],
-          "served": null
-        },
-        {
-          "status": "unanswered",
-          "detail": "HTTP 404",
-          "requested": [
-            "6o77s4"
-          ],
-          "served": null
+          "served": "6o77s4",
+          "detail": ""
         }
       ],
-      "verdict": "unknown"
+      "verdict": "ok"
     },
     {
       "id": "r_ee7c7def2b1e96fe4848",
@@ -22584,13 +22585,13 @@
           "detail": ""
         },
         {
-          "status": "consistent",
+          "status": "mismatch",
           "requested": [
             "zbdq5",
             "nxss"
           ],
-          "served": "nxss",
-          "detail": ""
+          "served": "mkt",
+          "detail": "served mkt"
         },
         {
           "status": "consistent",
@@ -22611,7 +22612,7 @@
           "detail": ""
         }
       ],
-      "verdict": "ok"
+      "verdict": "watch"
     },
     {
       "id": "r_f12655675b0f402104f0",
@@ -22794,13 +22795,13 @@
           "detail": ""
         },
         {
-          "status": "mismatch",
+          "status": "consistent",
           "requested": [
             "xjws",
             "testpub"
           ],
-          "served": "102",
-          "detail": "served 102"
+          "served": "xjws",
+          "detail": ""
         },
         {
           "status": "consistent",
@@ -22821,7 +22822,7 @@
           "detail": ""
         }
       ],
-      "verdict": "watch"
+      "verdict": "ok"
     },
     {
       "id": "r_f45b6a1eb7a6bb80ec28",
@@ -23932,7 +23933,7 @@
           "requested": [
             "cctv2"
           ],
-          "served": "cctv2",
+          "served": "cctv2md",
           "detail": ""
         },
         {
@@ -23940,7 +23941,7 @@
           "requested": [
             "cctv2"
           ],
-          "served": "cctv2",
+          "served": "cctv2md",
           "detail": ""
         },
         {
@@ -23948,7 +23949,7 @@
           "requested": [
             "cctv2"
           ],
-          "served": "cctv2",
+          "served": "cctv2md",
           "detail": ""
         },
         {
@@ -23956,7 +23957,7 @@
           "requested": [
             "cctv2"
           ],
-          "served": "cctv2",
+          "served": "cctv2md",
           "detail": ""
         },
         {
@@ -23964,7 +23965,7 @@
           "requested": [
             "cctv2"
           ],
-          "served": "cctv2",
+          "served": "cctv2md",
           "detail": ""
         },
         {
@@ -23972,7 +23973,7 @@
           "requested": [
             "cctv2"
           ],
-          "served": "cctv2",
+          "served": "cctv2md",
           "detail": ""
         },
         {
@@ -23980,7 +23981,7 @@
           "requested": [
             "cctv2"
           ],
-          "served": "cctv2",
+          "served": "cctv2md",
           "detail": ""
         },
         {
@@ -23988,7 +23989,7 @@
           "requested": [
             "cctv2"
           ],
-          "served": "cctv2",
+          "served": "cctv2md",
           "detail": ""
         }
       ],
@@ -24110,12 +24111,12 @@
           "detail": ""
         },
         {
-          "status": "mismatch",
+          "status": "consistent",
           "requested": [
             "hnws"
           ],
-          "served": "yss",
-          "detail": "served yss"
+          "served": "hnws",
+          "detail": ""
         },
         {
           "status": "consistent",
@@ -24142,7 +24143,7 @@
           "detail": ""
         }
       ],
-      "verdict": "suspect"
+      "verdict": "clean"
     },
     {
       "id": "r_026129dff5f41b56c6c1",
@@ -24308,13 +24309,13 @@
           "detail": ""
         },
         {
-          "status": "consistent",
+          "status": "mismatch",
           "requested": [
             "gfjs",
             "testpub"
           ],
-          "served": "gfjs",
-          "detail": ""
+          "served": "105",
+          "detail": "served 105"
         },
         {
           "status": "consistent",
@@ -24371,7 +24372,7 @@
           "detail": ""
         }
       ],
-      "verdict": "clean"
+      "verdict": "suspect"
     },
     {
       "id": "r_0805c61bb2dec6da2cd8",
@@ -24631,12 +24632,12 @@
           "detail": ""
         },
         {
-          "status": "consistent",
+          "status": "mismatch",
           "requested": [
             "cqws"
           ],
-          "served": "cqws",
-          "detail": ""
+          "served": "yss",
+          "detail": "served yss"
         },
         {
           "status": "consistent",
@@ -24671,7 +24672,7 @@
           "detail": ""
         }
       ],
-      "verdict": "clean"
+      "verdict": "suspect"
     },
     {
       "id": "r_121928518e307d9a4b2d",
@@ -24687,13 +24688,13 @@
           "detail": ""
         },
         {
-          "status": "mismatch",
+          "status": "consistent",
           "requested": [
             "cctv17",
             "test20251009"
           ],
-          "served": "102",
-          "detail": "served 102"
+          "served": "cctv17md",
+          "detail": ""
         },
         {
           "status": "consistent",
@@ -24750,7 +24751,7 @@
           "detail": ""
         }
       ],
-      "verdict": "suspect"
+      "verdict": "clean"
     },
     {
       "id": "r_12f782ae425df5cdc582",
@@ -24884,23 +24885,23 @@
           "detail": ""
         },
         {
-          "status": "mismatch",
+          "status": "consistent",
           "requested": [
             "xjws"
           ],
-          "served": "yss",
-          "detail": "served yss"
+          "served": "xjws",
+          "detail": ""
         },
         {
-          "status": "mismatch",
+          "status": "consistent",
           "requested": [
             "xjws"
           ],
-          "served": "105",
-          "detail": "served 105"
+          "served": "xjws",
+          "detail": ""
         }
       ],
-      "verdict": "suspect"
+      "verdict": "clean"
     },
     {
       "id": "r_14d602feb550c39c49ee",
@@ -24990,7 +24991,7 @@
           "requested": [
             "cctv3"
           ],
-          "served": "cctv3",
+          "served": "cctv3md",
           "detail": ""
         },
         {
@@ -24998,7 +24999,7 @@
           "requested": [
             "cctv3"
           ],
-          "served": "cctv3",
+          "served": "cctv3md",
           "detail": ""
         },
         {
@@ -25006,7 +25007,7 @@
           "requested": [
             "cctv3"
           ],
-          "served": "cctv3",
+          "served": "cctv3md",
           "detail": ""
         },
         {
@@ -25014,7 +25015,7 @@
           "requested": [
             "cctv3"
           ],
-          "served": "cctv3",
+          "served": "cctv3md",
           "detail": ""
         },
         {
@@ -25022,7 +25023,7 @@
           "requested": [
             "cctv3"
           ],
-          "served": "cctv3",
+          "served": "cctv3md",
           "detail": ""
         },
         {
@@ -25030,7 +25031,7 @@
           "requested": [
             "cctv3"
           ],
-          "served": "cctv3",
+          "served": "cctv3md",
           "detail": ""
         },
         {
@@ -25038,7 +25039,7 @@
           "requested": [
             "cctv3"
           ],
-          "served": "cctv3",
+          "served": "cctv3md",
           "detail": ""
         },
         {
@@ -25046,7 +25047,7 @@
           "requested": [
             "cctv3"
           ],
-          "served": "cctv3",
+          "served": "cctv3md",
           "detail": ""
         }
       ],
@@ -25084,49 +25085,49 @@
           "detail": ""
         },
         {
-          "status": "consistent",
-          "requested": [
-            "dnws",
-            "testpub"
-          ],
-          "served": "dnws",
-          "detail": ""
-        },
-        {
-          "status": "consistent",
-          "requested": [
-            "dnws",
-            "testpub"
-          ],
-          "served": "dnws",
-          "detail": ""
-        },
-        {
-          "status": "consistent",
-          "requested": [
-            "dnws",
-            "testpub"
-          ],
-          "served": "dnws",
-          "detail": ""
-        },
-        {
-          "status": "consistent",
-          "requested": [
-            "dnws",
-            "testpub"
-          ],
-          "served": "dnws",
-          "detail": ""
-        },
-        {
           "status": "mismatch",
           "requested": [
             "dnws",
             "testpub"
           ],
-          "served": "byt",
-          "detail": "served byt"
+          "served": "102",
+          "detail": "served 102"
+        },
+        {
+          "status": "consistent",
+          "requested": [
+            "dnws",
+            "testpub"
+          ],
+          "served": "dnws",
+          "detail": ""
+        },
+        {
+          "status": "consistent",
+          "requested": [
+            "dnws",
+            "testpub"
+          ],
+          "served": "dnws",
+          "detail": ""
+        },
+        {
+          "status": "consistent",
+          "requested": [
+            "dnws",
+            "testpub"
+          ],
+          "served": "dnws",
+          "detail": ""
+        },
+        {
+          "status": "consistent",
+          "requested": [
+            "dnws",
+            "testpub"
+          ],
+          "served": "dnws",
+          "detail": ""
         }
       ],
       "verdict": "suspect"
@@ -25144,12 +25145,12 @@
           "detail": ""
         },
         {
-          "status": "mismatch",
+          "status": "consistent",
           "requested": [
             "dnws"
           ],
-          "served": "mkt",
-          "detail": "served mkt"
+          "served": "dnws",
+          "detail": ""
         },
         {
           "status": "consistent",
@@ -25200,7 +25201,7 @@
           "detail": ""
         }
       ],
-      "verdict": "suspect"
+      "verdict": "clean"
     },
     {
       "id": "r_19f8e5b971d296a79d72",
@@ -25216,13 +25217,13 @@
           "detail": ""
         },
         {
-          "status": "consistent",
+          "status": "mismatch",
           "requested": [
             "zbdq5",
             "cctv1"
           ],
-          "served": "cctv1md",
-          "detail": ""
+          "served": "yss",
+          "detail": "served yss"
         },
         {
           "status": "consistent",
@@ -25270,16 +25271,16 @@
           "detail": ""
         },
         {
-          "status": "consistent",
+          "status": "mismatch",
           "requested": [
             "zbdq5",
             "cctv1"
           ],
-          "served": "cctv1md",
-          "detail": ""
+          "served": "102",
+          "detail": "served 102"
         }
       ],
-      "verdict": "clean"
+      "verdict": "suspect"
     },
     {
       "id": "r_1af3166b87b3fcae8135",
@@ -25369,7 +25370,7 @@
           "requested": [
             "cctv5"
           ],
-          "served": "cctv5",
+          "served": "cctv5md",
           "detail": ""
         },
         {
@@ -25377,7 +25378,7 @@
           "requested": [
             "cctv5"
           ],
-          "served": "cctv5",
+          "served": "cctv5md",
           "detail": ""
         },
         {
@@ -25385,7 +25386,23 @@
           "requested": [
             "cctv5"
           ],
-          "served": "cctv5",
+          "served": "cctv5md",
+          "detail": ""
+        },
+        {
+          "status": "mismatch",
+          "requested": [
+            "cctv5"
+          ],
+          "served": "byt",
+          "detail": "served byt"
+        },
+        {
+          "status": "consistent",
+          "requested": [
+            "cctv5"
+          ],
+          "served": "cctv5md",
           "detail": ""
         },
         {
@@ -25393,7 +25410,7 @@
           "requested": [
             "cctv5"
           ],
-          "served": "cctv5",
+          "served": "cctv5md",
           "detail": ""
         },
         {
@@ -25401,7 +25418,7 @@
           "requested": [
             "cctv5"
           ],
-          "served": "cctv5",
+          "served": "cctv5md",
           "detail": ""
         },
         {
@@ -25409,27 +25426,11 @@
           "requested": [
             "cctv5"
           ],
-          "served": "cctv5",
-          "detail": ""
-        },
-        {
-          "status": "consistent",
-          "requested": [
-            "cctv5"
-          ],
-          "served": "cctv5",
-          "detail": ""
-        },
-        {
-          "status": "consistent",
-          "requested": [
-            "cctv5"
-          ],
-          "served": "cctv5",
+          "served": "cctv5md",
           "detail": ""
         }
       ],
-      "verdict": "clean"
+      "verdict": "suspect"
     },
     {
       "id": "r_1d2c0ce26db2696d4543",
@@ -25484,12 +25485,12 @@
           "detail": ""
         },
         {
-          "status": "mismatch",
+          "status": "consistent",
           "requested": [
             "ysjp"
           ],
-          "served": "105",
-          "detail": "served 105"
+          "served": "ysjp",
+          "detail": ""
         },
         {
           "status": "consistent",
@@ -25500,7 +25501,7 @@
           "detail": ""
         }
       ],
-      "verdict": "suspect"
+      "verdict": "clean"
     },
     {
       "id": "r_1f578fe6eef020ca9096",
@@ -25931,13 +25932,13 @@
           "detail": ""
         },
         {
-          "status": "consistent",
+          "status": "mismatch",
           "requested": [
             "cctv14",
             "test20251009"
           ],
-          "served": "cctv14md",
-          "detail": ""
+          "served": "byt",
+          "detail": "served byt"
         },
         {
           "status": "consistent",
@@ -25958,7 +25959,7 @@
           "detail": ""
         }
       ],
-      "verdict": "clean"
+      "verdict": "suspect"
     },
     {
       "id": "r_2cda082346e6cb28d82b",
@@ -26090,13 +26091,13 @@
           "detail": ""
         },
         {
-          "status": "consistent",
+          "status": "mismatch",
           "requested": [
             "cetv1",
             "testpub"
           ],
-          "served": "cetv1",
-          "detail": ""
+          "served": "yss",
+          "detail": "served yss"
         },
         {
           "status": "consistent",
@@ -26108,7 +26109,7 @@
           "detail": ""
         }
       ],
-      "verdict": "clean"
+      "verdict": "suspect"
     },
     {
       "id": "r_30792b90b1f189629fcb",
@@ -26171,15 +26172,15 @@
           "served": null
         },
         {
-          "status": "mismatch",
+          "status": "unanswered",
+          "detail": "URLError",
           "requested": [
             "cctv11"
           ],
-          "served": "mkt",
-          "detail": "served mkt"
+          "served": null
         }
       ],
-      "verdict": "suspect"
+      "verdict": "unknown"
     },
     {
       "id": "r_32939f9302141b2e142b",
@@ -26292,13 +26293,13 @@
           "detail": ""
         },
         {
-          "status": "consistent",
+          "status": "mismatch",
           "requested": [
             "gxgj",
             "testpub"
           ],
-          "served": "gxgj",
-          "detail": ""
+          "served": "byt",
+          "detail": "served byt"
         },
         {
           "status": "consistent",
@@ -26337,7 +26338,7 @@
           "detail": ""
         }
       ],
-      "verdict": "clean"
+      "verdict": "suspect"
     },
     {
       "id": "r_357725d7cc1b7b2a9ae9",
@@ -26955,13 +26956,13 @@
           "detail": ""
         },
         {
-          "status": "mismatch",
+          "status": "consistent",
           "requested": [
             "fyjc",
             "testpub"
           ],
-          "served": "mkt",
-          "detail": "served mkt"
+          "served": "fyjc",
+          "detail": ""
         },
         {
           "status": "consistent",
@@ -27000,7 +27001,7 @@
           "detail": ""
         }
       ],
-      "verdict": "suspect"
+      "verdict": "clean"
     },
     {
       "id": "r_44a120b59213db26b257",
@@ -27063,15 +27064,15 @@
           "detail": ""
         },
         {
-          "status": "mismatch",
+          "status": "consistent",
           "requested": [
             "bjws"
           ],
-          "served": "byt",
-          "detail": "served byt"
+          "served": "bjws",
+          "detail": ""
         }
       ],
-      "verdict": "suspect"
+      "verdict": "clean"
     },
     {
       "id": "r_470e496b93cc30f18059",
@@ -27339,12 +27340,12 @@
           "detail": ""
         },
         {
-          "status": "consistent",
+          "status": "mismatch",
           "requested": [
             "ynws"
           ],
-          "served": "ynws",
-          "detail": ""
+          "served": "mkt",
+          "detail": "served mkt"
         },
         {
           "status": "consistent",
@@ -27363,56 +27364,56 @@
           "detail": ""
         }
       ],
-      "verdict": "clean"
+      "verdict": "suspect"
     },
     {
       "id": "r_4d9e35fbfd37d9fe7811",
       "url": "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv13hd",
       "samples": [
         {
-          "status": "consistent",
-          "requested": [
-            "zbdq5",
-            "cctv13"
-          ],
-          "served": "cctv13",
-          "detail": ""
-        },
-        {
-          "status": "consistent",
-          "requested": [
-            "zbdq5",
-            "cctv13"
-          ],
-          "served": "cctv13",
-          "detail": ""
-        },
-        {
-          "status": "consistent",
-          "requested": [
-            "zbdq5",
-            "cctv13"
-          ],
-          "served": "cctv13",
-          "detail": ""
-        },
-        {
-          "status": "consistent",
-          "requested": [
-            "zbdq5",
-            "cctv13"
-          ],
-          "served": "cctv13",
-          "detail": ""
-        },
-        {
           "status": "mismatch",
           "requested": [
             "zbdq5",
             "cctv13"
           ],
-          "served": "102",
-          "detail": "served 102"
+          "served": "mkt",
+          "detail": "served mkt"
+        },
+        {
+          "status": "consistent",
+          "requested": [
+            "zbdq5",
+            "cctv13"
+          ],
+          "served": "cctv13md",
+          "detail": ""
+        },
+        {
+          "status": "consistent",
+          "requested": [
+            "zbdq5",
+            "cctv13"
+          ],
+          "served": "cctv13md",
+          "detail": ""
+        },
+        {
+          "status": "consistent",
+          "requested": [
+            "zbdq5",
+            "cctv13"
+          ],
+          "served": "cctv13",
+          "detail": ""
+        },
+        {
+          "status": "consistent",
+          "requested": [
+            "zbdq5",
+            "cctv13"
+          ],
+          "served": "cctv13",
+          "detail": ""
         },
         {
           "status": "consistent",
@@ -27449,13 +27450,13 @@
       "url": "http://38.75.136.137:98/gslb/dsdqpub/tjwshd.m3u8?auth=testpub",
       "samples": [
         {
-          "status": "consistent",
+          "status": "mismatch",
           "requested": [
             "tjws",
             "testpub"
           ],
-          "served": "tjws",
-          "detail": ""
+          "served": "yss",
+          "detail": "served yss"
         },
         {
           "status": "consistent",
@@ -27467,13 +27468,13 @@
           "detail": ""
         },
         {
-          "status": "consistent",
+          "status": "mismatch",
           "requested": [
             "tjws",
             "testpub"
           ],
-          "served": "tjws",
-          "detail": ""
+          "served": "yss",
+          "detail": "served yss"
         },
         {
           "status": "consistent",
@@ -27521,7 +27522,7 @@
           "detail": ""
         }
       ],
-      "verdict": "clean"
+      "verdict": "suspect"
     },
     {
       "id": "r_5132266659c9c5b36835",
@@ -27625,13 +27626,13 @@
           "detail": ""
         },
         {
-          "status": "mismatch",
+          "status": "consistent",
           "requested": [
             "cctv13",
             "test20251009"
           ],
-          "served": "byt",
-          "detail": "served byt"
+          "served": "cctv13md",
+          "detail": ""
         },
         {
           "status": "consistent",
@@ -27679,7 +27680,7 @@
           "detail": ""
         }
       ],
-      "verdict": "suspect"
+      "verdict": "clean"
     },
     {
       "id": "r_552cc6f9776f1c44c007",
@@ -28184,15 +28185,15 @@
           "detail": ""
         },
         {
-          "status": "consistent",
+          "status": "mismatch",
           "requested": [
             "cctv7"
           ],
-          "served": "cctv7",
-          "detail": ""
+          "served": "mkt",
+          "detail": "served mkt"
         }
       ],
-      "verdict": "clean"
+      "verdict": "suspect"
     },
     {
       "id": "r_5d7a37646a9774ddc817",
@@ -28253,13 +28254,13 @@
           "detail": ""
         },
         {
-          "status": "consistent",
+          "status": "mismatch",
           "requested": [
             "gsws",
             "testpub"
           ],
-          "served": "gsws",
-          "detail": ""
+          "served": "mkt",
+          "detail": "served mkt"
         },
         {
           "status": "consistent",
@@ -28271,7 +28272,7 @@
           "detail": ""
         }
       ],
-      "verdict": "clean"
+      "verdict": "suspect"
     },
     {
       "id": "r_5dccd8b257bde4e428c9",
@@ -28436,12 +28437,12 @@
           "detail": ""
         },
         {
-          "status": "consistent",
+          "status": "mismatch",
           "requested": [
             "dfws"
           ],
-          "served": "dfws",
-          "detail": ""
+          "served": "byt",
+          "detail": "served byt"
         },
         {
           "status": "consistent",
@@ -28468,12 +28469,12 @@
           "detail": ""
         },
         {
-          "status": "consistent",
+          "status": "mismatch",
           "requested": [
             "dfws"
           ],
-          "served": "dfws",
-          "detail": ""
+          "served": "byt",
+          "detail": "served byt"
         },
         {
           "status": "consistent",
@@ -28492,19 +28493,19 @@
           "detail": ""
         }
       ],
-      "verdict": "clean"
+      "verdict": "suspect"
     },
     {
       "id": "r_5f805cb92db7c295e8c4",
       "url": "http://204.12.221.218:8181/3m1080p/hews.m3u8",
       "samples": [
         {
-          "status": "mismatch",
+          "status": "unanswered",
+          "detail": "URLError",
           "requested": [
             "hews"
           ],
-          "served": "mkt",
-          "detail": "served mkt"
+          "served": null
         },
         {
           "status": "unanswered",
@@ -28563,7 +28564,7 @@
           "served": null
         }
       ],
-      "verdict": "suspect"
+      "verdict": "unknown"
     },
     {
       "id": "r_5fba10c1b1b0e3f1a975",
@@ -28870,71 +28871,71 @@
       "url": "http://198.204.228.26/live/cctv14hd.m3u8",
       "samples": [
         {
-          "status": "consistent",
+          "status": "unanswered",
+          "detail": "URLError",
           "requested": [
             "cctv14"
           ],
-          "served": "cctv14md",
-          "detail": ""
+          "served": null
         },
         {
-          "status": "consistent",
+          "status": "unanswered",
+          "detail": "URLError",
           "requested": [
             "cctv14"
           ],
-          "served": "cctv14md",
-          "detail": ""
+          "served": null
         },
         {
-          "status": "consistent",
+          "status": "unanswered",
+          "detail": "URLError",
           "requested": [
             "cctv14"
           ],
-          "served": "cctv14md",
-          "detail": ""
+          "served": null
         },
         {
-          "status": "consistent",
+          "status": "unanswered",
+          "detail": "URLError",
           "requested": [
             "cctv14"
           ],
-          "served": "cctv14md",
-          "detail": ""
+          "served": null
         },
         {
-          "status": "consistent",
+          "status": "unanswered",
+          "detail": "URLError",
           "requested": [
             "cctv14"
           ],
-          "served": "cctv14md",
-          "detail": ""
+          "served": null
         },
         {
-          "status": "consistent",
+          "status": "unanswered",
+          "detail": "URLError",
           "requested": [
             "cctv14"
           ],
-          "served": "cctv14md",
-          "detail": ""
+          "served": null
         },
         {
-          "status": "consistent",
+          "status": "unanswered",
+          "detail": "URLError",
           "requested": [
             "cctv14"
           ],
-          "served": "cctv14md",
-          "detail": ""
+          "served": null
         },
         {
-          "status": "consistent",
+          "status": "unanswered",
+          "detail": "URLError",
           "requested": [
             "cctv14"
           ],
-          "served": "cctv14md",
-          "detail": ""
+          "served": null
         }
       ],
-      "verdict": "clean"
+      "verdict": "unknown"
     },
     {
       "id": "r_6655e2784e9177744010",
@@ -28950,13 +28951,13 @@
           "detail": ""
         },
         {
-          "status": "mismatch",
+          "status": "consistent",
           "requested": [
             "hjjc",
             "testpub"
           ],
-          "served": "102",
-          "detail": "served 102"
+          "served": "hjjc",
+          "detail": ""
         },
         {
           "status": "consistent",
@@ -29013,7 +29014,7 @@
           "detail": ""
         }
       ],
-      "verdict": "suspect"
+      "verdict": "clean"
     },
     {
       "id": "r_682d26b6a33b55f84d30",
@@ -29091,71 +29092,71 @@
       "url": "http://198.204.228.26/live/cctv15hd.m3u8",
       "samples": [
         {
-          "status": "consistent",
+          "status": "unanswered",
+          "detail": "URLError",
           "requested": [
             "cctv15"
           ],
-          "served": "cctv15md",
-          "detail": ""
+          "served": null
         },
         {
-          "status": "consistent",
+          "status": "unanswered",
+          "detail": "URLError",
           "requested": [
             "cctv15"
           ],
-          "served": "cctv15md",
-          "detail": ""
+          "served": null
         },
         {
-          "status": "consistent",
+          "status": "unanswered",
+          "detail": "URLError",
           "requested": [
             "cctv15"
           ],
-          "served": "cctv15md",
-          "detail": ""
+          "served": null
         },
         {
-          "status": "consistent",
+          "status": "unanswered",
+          "detail": "URLError",
           "requested": [
             "cctv15"
           ],
-          "served": "cctv15md",
-          "detail": ""
+          "served": null
         },
         {
-          "status": "consistent",
+          "status": "unanswered",
+          "detail": "URLError",
           "requested": [
             "cctv15"
           ],
-          "served": "cctv15md",
-          "detail": ""
+          "served": null
         },
         {
-          "status": "consistent",
+          "status": "unanswered",
+          "detail": "URLError",
           "requested": [
             "cctv15"
           ],
-          "served": "cctv15md",
-          "detail": ""
+          "served": null
         },
         {
-          "status": "consistent",
+          "status": "unanswered",
+          "detail": "URLError",
           "requested": [
             "cctv15"
           ],
-          "served": "cctv15md",
-          "detail": ""
+          "served": null
         },
         {
-          "status": "consistent",
+          "status": "unanswered",
+          "detail": "URLError",
           "requested": [
             "cctv15"
           ],
-          "served": "cctv15md",
-          "detail": ""
+          "served": null
         }
       ],
-      "verdict": "clean"
+      "verdict": "unknown"
     },
     {
       "id": "r_6a43e4c8ea2e3d95da20",
@@ -29320,28 +29321,28 @@
       "url": "http://107.150.60.122/live/zjwshd.m3u8",
       "samples": [
         {
-          "status": "consistent",
-          "requested": [
-            "zjws"
-          ],
-          "served": "zjws",
-          "detail": ""
-        },
-        {
-          "status": "consistent",
-          "requested": [
-            "zjws"
-          ],
-          "served": "zjws",
-          "detail": ""
-        },
-        {
           "status": "mismatch",
           "requested": [
             "zjws"
           ],
           "served": "102",
           "detail": "served 102"
+        },
+        {
+          "status": "consistent",
+          "requested": [
+            "zjws"
+          ],
+          "served": "zjws",
+          "detail": ""
+        },
+        {
+          "status": "consistent",
+          "requested": [
+            "zjws"
+          ],
+          "served": "zjws",
+          "detail": ""
         },
         {
           "status": "consistent",
@@ -29423,12 +29424,12 @@
           "detail": ""
         },
         {
-          "status": "consistent",
+          "status": "mismatch",
           "requested": [
             "ahws"
           ],
-          "served": "ahws",
-          "detail": ""
+          "served": "mkt",
+          "detail": "served mkt"
         },
         {
           "status": "consistent",
@@ -29455,7 +29456,7 @@
           "detail": ""
         }
       ],
-      "verdict": "clean"
+      "verdict": "suspect"
     },
     {
       "id": "r_70c7ad423977e39e106a",
@@ -29652,12 +29653,12 @@
           "detail": ""
         },
         {
-          "status": "mismatch",
+          "status": "consistent",
           "requested": [
             "hbws"
           ],
-          "served": "yss",
-          "detail": "served yss"
+          "served": "hbws",
+          "detail": ""
         },
         {
           "status": "consistent",
@@ -29684,7 +29685,7 @@
           "detail": ""
         }
       ],
-      "verdict": "suspect"
+      "verdict": "clean"
     },
     {
       "id": "r_7580415a81bcdebff445",
@@ -29956,13 +29957,13 @@
           "detail": ""
         },
         {
-          "status": "mismatch",
+          "status": "consistent",
           "requested": [
             "cctv4k",
             "testpub"
           ],
-          "served": "yss",
-          "detail": "served yss"
+          "served": "cctv4k",
+          "detail": ""
         },
         {
           "status": "consistent",
@@ -29992,20 +29993,20 @@
           "detail": ""
         }
       ],
-      "verdict": "suspect"
+      "verdict": "clean"
     },
     {
       "id": "r_7f6007723963b7ccf074",
       "url": "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=gdwshd",
       "samples": [
         {
-          "status": "consistent",
+          "status": "mismatch",
           "requested": [
             "zbdq5",
             "gdws"
           ],
-          "served": "gdws",
-          "detail": ""
+          "served": "byt",
+          "detail": "served byt"
         },
         {
           "status": "consistent",
@@ -30071,7 +30072,7 @@
           "detail": ""
         }
       ],
-      "verdict": "clean"
+      "verdict": "suspect"
     },
     {
       "id": "r_80476c800f712380961c",
@@ -30220,13 +30221,13 @@
       "url": "http://38.75.136.137:98/gslb/dsdqpub/ystq.m3u8?auth=testpub",
       "samples": [
         {
-          "status": "mismatch",
+          "status": "consistent",
           "requested": [
             "ystq",
             "testpub"
           ],
-          "served": "yss",
-          "detail": "served yss"
+          "served": "ystq",
+          "detail": ""
         },
         {
           "status": "consistent",
@@ -30292,7 +30293,7 @@
           "detail": ""
         }
       ],
-      "verdict": "suspect"
+      "verdict": "clean"
     },
     {
       "id": "r_835418913020f755f8de",
@@ -30524,7 +30525,7 @@
           "requested": [
             "cctv15"
           ],
-          "served": "cctv15",
+          "served": "cctv15md",
           "detail": ""
         },
         {
@@ -30532,7 +30533,7 @@
           "requested": [
             "cctv15"
           ],
-          "served": "cctv15",
+          "served": "cctv15md",
           "detail": ""
         },
         {
@@ -30540,7 +30541,7 @@
           "requested": [
             "cctv15"
           ],
-          "served": "cctv15",
+          "served": "cctv15md",
           "detail": ""
         },
         {
@@ -30548,7 +30549,7 @@
           "requested": [
             "cctv15"
           ],
-          "served": "cctv15",
+          "served": "cctv15md",
           "detail": ""
         },
         {
@@ -30556,7 +30557,7 @@
           "requested": [
             "cctv15"
           ],
-          "served": "cctv15",
+          "served": "cctv15md",
           "detail": ""
         },
         {
@@ -30564,7 +30565,7 @@
           "requested": [
             "cctv15"
           ],
-          "served": "cctv15",
+          "served": "cctv15md",
           "detail": ""
         },
         {
@@ -30572,7 +30573,7 @@
           "requested": [
             "cctv15"
           ],
-          "served": "cctv15",
+          "served": "cctv15md",
           "detail": ""
         },
         {
@@ -30580,7 +30581,7 @@
           "requested": [
             "cctv15"
           ],
-          "served": "cctv15",
+          "served": "cctv15md",
           "detail": ""
         }
       ],
@@ -30786,13 +30787,13 @@
           "detail": ""
         },
         {
-          "status": "mismatch",
+          "status": "consistent",
           "requested": [
             "gefwq",
             "testpub"
           ],
-          "served": "yss",
-          "detail": "served yss"
+          "served": "gefwq",
+          "detail": ""
         },
         {
           "status": "consistent",
@@ -30813,7 +30814,7 @@
           "detail": ""
         }
       ],
-      "verdict": "suspect"
+      "verdict": "clean"
     },
     {
       "id": "r_93d702071111a0bc24b8",
@@ -30926,13 +30927,13 @@
           "detail": ""
         },
         {
-          "status": "mismatch",
+          "status": "consistent",
           "requested": [
             "tjtv5",
             "testpub"
           ],
-          "served": "102",
-          "detail": "served 102"
+          "served": "tjtv5",
+          "detail": ""
         },
         {
           "status": "consistent",
@@ -30971,7 +30972,7 @@
           "detail": ""
         }
       ],
-      "verdict": "suspect"
+      "verdict": "clean"
     },
     {
       "id": "r_95154ffdf7fffbc8154f",
@@ -31057,12 +31058,12 @@
           "detail": ""
         },
         {
-          "status": "consistent",
+          "status": "mismatch",
           "requested": [
             "ahws"
           ],
-          "served": "ahws",
-          "detail": ""
+          "served": "102",
+          "detail": "served 102"
         },
         {
           "status": "consistent",
@@ -31113,7 +31114,7 @@
           "detail": ""
         }
       ],
-      "verdict": "clean"
+      "verdict": "suspect"
     },
     {
       "id": "r_961330789198a15a6f3a",
@@ -31199,14 +31200,6 @@
       "url": "http://107.150.60.122/live/nxws.m3u8",
       "samples": [
         {
-          "status": "mismatch",
-          "requested": [
-            "nxws"
-          ],
-          "served": "yss",
-          "detail": "served yss"
-        },
-        {
           "status": "consistent",
           "requested": [
             "nxws"
@@ -31247,12 +31240,20 @@
           "detail": ""
         },
         {
-          "status": "mismatch",
+          "status": "consistent",
           "requested": [
             "nxws"
           ],
-          "served": "105",
-          "detail": "served 105"
+          "served": "nxws",
+          "detail": ""
+        },
+        {
+          "status": "consistent",
+          "requested": [
+            "nxws"
+          ],
+          "served": "nxws",
+          "detail": ""
         },
         {
           "status": "consistent",
@@ -31263,7 +31264,7 @@
           "detail": ""
         }
       ],
-      "verdict": "suspect"
+      "verdict": "clean"
     },
     {
       "id": "r_9b55371424d86e5ee9b7",
@@ -31341,12 +31342,12 @@
       "url": "http://107.150.60.122/live/gxxw.m3u8",
       "samples": [
         {
-          "status": "mismatch",
+          "status": "consistent",
           "requested": [
             "gxxw"
           ],
-          "served": "102",
-          "detail": "served 102"
+          "served": "gxxw",
+          "detail": ""
         },
         {
           "status": "consistent",
@@ -31405,7 +31406,7 @@
           "detail": ""
         }
       ],
-      "verdict": "suspect"
+      "verdict": "clean"
     },
     {
       "id": "r_9bb1a0501b40946034c7",
@@ -31452,12 +31453,12 @@
           "detail": ""
         },
         {
-          "status": "mismatch",
+          "status": "consistent",
           "requested": [
             "cctv10"
           ],
-          "served": "yss",
-          "detail": "served yss"
+          "served": "cctv10md",
+          "detail": ""
         },
         {
           "status": "consistent",
@@ -31476,7 +31477,7 @@
           "detail": ""
         }
       ],
-      "verdict": "suspect"
+      "verdict": "clean"
     },
     {
       "id": "r_9bfa07f50cd946584311",
@@ -31578,20 +31579,20 @@
           "detail": ""
         },
         {
-          "status": "mismatch",
-          "requested": [
-            "xzws"
-          ],
-          "served": "mkt",
-          "detail": "served mkt"
-        },
-        {
           "status": "consistent",
           "requested": [
             "xzws"
           ],
           "served": "xzws",
           "detail": ""
+        },
+        {
+          "status": "mismatch",
+          "requested": [
+            "xzws"
+          ],
+          "served": "yss",
+          "detail": "served yss"
         },
         {
           "status": "consistent",
@@ -31870,52 +31871,52 @@
           "detail": ""
         },
         {
-          "status": "consistent",
-          "requested": [
-            "cctv9"
-          ],
-          "served": "cctv9md",
-          "detail": ""
-        },
-        {
-          "status": "consistent",
-          "requested": [
-            "cctv9"
-          ],
-          "served": "cctv9md",
-          "detail": ""
-        },
-        {
-          "status": "consistent",
-          "requested": [
-            "cctv9"
-          ],
-          "served": "cctv9md",
-          "detail": ""
-        },
-        {
-          "status": "consistent",
-          "requested": [
-            "cctv9"
-          ],
-          "served": "cctv9md",
-          "detail": ""
-        },
-        {
-          "status": "consistent",
-          "requested": [
-            "cctv9"
-          ],
-          "served": "cctv9md",
-          "detail": ""
-        },
-        {
           "status": "mismatch",
           "requested": [
             "cctv9"
           ],
           "served": "yss",
           "detail": "served yss"
+        },
+        {
+          "status": "consistent",
+          "requested": [
+            "cctv9"
+          ],
+          "served": "cctv9md",
+          "detail": ""
+        },
+        {
+          "status": "consistent",
+          "requested": [
+            "cctv9"
+          ],
+          "served": "cctv9md",
+          "detail": ""
+        },
+        {
+          "status": "consistent",
+          "requested": [
+            "cctv9"
+          ],
+          "served": "cctv9md",
+          "detail": ""
+        },
+        {
+          "status": "consistent",
+          "requested": [
+            "cctv9"
+          ],
+          "served": "cctv9md",
+          "detail": ""
+        },
+        {
+          "status": "consistent",
+          "requested": [
+            "cctv9"
+          ],
+          "served": "cctv9md",
+          "detail": ""
         }
       ],
       "verdict": "suspect"
@@ -31941,12 +31942,12 @@
           "detail": ""
         },
         {
-          "status": "consistent",
+          "status": "mismatch",
           "requested": [
             "sdws"
           ],
-          "served": "sdws",
-          "detail": ""
+          "served": "byt",
+          "detail": "served byt"
         },
         {
           "status": "consistent",
@@ -31989,7 +31990,7 @@
           "detail": ""
         }
       ],
-      "verdict": "clean"
+      "verdict": "suspect"
     },
     {
       "id": "r_a88548d460dfa7aebc7a",
@@ -32094,13 +32095,13 @@
           "detail": ""
         },
         {
-          "status": "mismatch",
+          "status": "consistent",
           "requested": [
             "zbdq5",
             "nmgws"
           ],
-          "served": "byt",
-          "detail": "served byt"
+          "served": "nmgws",
+          "detail": ""
         },
         {
           "status": "consistent",
@@ -32139,7 +32140,7 @@
           "detail": ""
         }
       ],
-      "verdict": "suspect"
+      "verdict": "clean"
     },
     {
       "id": "r_aca548c0e1857f765a21",
@@ -32173,13 +32174,13 @@
           "detail": ""
         },
         {
-          "status": "consistent",
+          "status": "mismatch",
           "requested": [
             "gxxw",
             "testpub"
           ],
-          "served": "gxxw",
-          "detail": ""
+          "served": "byt",
+          "detail": "served byt"
         },
         {
           "status": "consistent",
@@ -32218,7 +32219,7 @@
           "detail": ""
         }
       ],
-      "verdict": "clean"
+      "verdict": "suspect"
     },
     {
       "id": "r_acd51595a1c2c9d24a48",
@@ -32304,60 +32305,60 @@
       "url": "http://192.151.150.154/live/ynwshd.m3u8",
       "samples": [
         {
-          "status": "consistent",
-          "requested": [
-            "ynws"
-          ],
-          "served": "ynws",
-          "detail": ""
-        },
-        {
-          "status": "consistent",
-          "requested": [
-            "ynws"
-          ],
-          "served": "ynws",
-          "detail": ""
-        },
-        {
-          "status": "consistent",
-          "requested": [
-            "ynws"
-          ],
-          "served": "ynws",
-          "detail": ""
-        },
-        {
-          "status": "consistent",
-          "requested": [
-            "ynws"
-          ],
-          "served": "ynws",
-          "detail": ""
-        },
-        {
-          "status": "consistent",
-          "requested": [
-            "ynws"
-          ],
-          "served": "ynws",
-          "detail": ""
-        },
-        {
-          "status": "consistent",
-          "requested": [
-            "ynws"
-          ],
-          "served": "ynws",
-          "detail": ""
-        },
-        {
           "status": "mismatch",
           "requested": [
             "ynws"
           ],
           "served": "mkt",
           "detail": "served mkt"
+        },
+        {
+          "status": "consistent",
+          "requested": [
+            "ynws"
+          ],
+          "served": "ynws",
+          "detail": ""
+        },
+        {
+          "status": "consistent",
+          "requested": [
+            "ynws"
+          ],
+          "served": "ynws",
+          "detail": ""
+        },
+        {
+          "status": "consistent",
+          "requested": [
+            "ynws"
+          ],
+          "served": "ynws",
+          "detail": ""
+        },
+        {
+          "status": "consistent",
+          "requested": [
+            "ynws"
+          ],
+          "served": "ynws",
+          "detail": ""
+        },
+        {
+          "status": "consistent",
+          "requested": [
+            "ynws"
+          ],
+          "served": "ynws",
+          "detail": ""
+        },
+        {
+          "status": "consistent",
+          "requested": [
+            "ynws"
+          ],
+          "served": "ynws",
+          "detail": ""
         },
         {
           "status": "consistent",
@@ -32393,13 +32394,13 @@
           "detail": ""
         },
         {
-          "status": "mismatch",
+          "status": "consistent",
           "requested": [
             "sjdl",
             "testpub"
           ],
-          "served": "mkt",
-          "detail": "served mkt"
+          "served": "sjdl",
+          "detail": ""
         },
         {
           "status": "consistent",
@@ -32447,7 +32448,7 @@
           "detail": ""
         }
       ],
-      "verdict": "suspect"
+      "verdict": "clean"
     },
     {
       "id": "r_b1c025ca902c941a1c63",
@@ -32589,15 +32590,15 @@
           "detail": ""
         },
         {
-          "status": "consistent",
+          "status": "mismatch",
           "requested": [
             "hljws"
           ],
-          "served": "hljws",
-          "detail": ""
+          "served": "byt",
+          "detail": "served byt"
         }
       ],
-      "verdict": "clean"
+      "verdict": "suspect"
     },
     {
       "id": "r_b85ccca639a39bef3d03",
@@ -32731,12 +32732,12 @@
           "detail": ""
         },
         {
-          "status": "consistent",
+          "status": "mismatch",
           "requested": [
             "cctv6"
           ],
-          "served": "cctv6md",
-          "detail": ""
+          "served": "byt",
+          "detail": "served byt"
         },
         {
           "status": "consistent",
@@ -32747,7 +32748,7 @@
           "detail": ""
         }
       ],
-      "verdict": "clean"
+      "verdict": "suspect"
     },
     {
       "id": "r_b905e9ef3fcff75a198e",
@@ -33007,12 +33008,12 @@
           "detail": ""
         },
         {
-          "status": "mismatch",
+          "status": "consistent",
           "requested": [
             "lnws"
           ],
-          "served": "yss",
-          "detail": "served yss"
+          "served": "lnws",
+          "detail": ""
         },
         {
           "status": "consistent",
@@ -33047,78 +33048,78 @@
           "detail": ""
         }
       ],
-      "verdict": "suspect"
+      "verdict": "clean"
     },
     {
       "id": "r_c629df4db08badc49cf6",
       "url": "http://198.204.228.26/live/cctv6hd.m3u8",
       "samples": [
         {
-          "status": "consistent",
+          "status": "unanswered",
+          "detail": "URLError",
           "requested": [
             "cctv6"
           ],
-          "served": "cctv6md",
-          "detail": ""
+          "served": null
         },
         {
-          "status": "consistent",
+          "status": "unanswered",
+          "detail": "URLError",
           "requested": [
             "cctv6"
           ],
-          "served": "cctv6md",
-          "detail": ""
+          "served": null
         },
         {
-          "status": "consistent",
+          "status": "unanswered",
+          "detail": "URLError",
           "requested": [
             "cctv6"
           ],
-          "served": "cctv6md",
-          "detail": ""
+          "served": null
         },
         {
-          "status": "consistent",
+          "status": "unanswered",
+          "detail": "URLError",
           "requested": [
             "cctv6"
           ],
-          "served": "cctv6md",
-          "detail": ""
+          "served": null
         },
         {
-          "status": "consistent",
+          "status": "unanswered",
+          "detail": "URLError",
           "requested": [
             "cctv6"
           ],
-          "served": "cctv6md",
-          "detail": ""
+          "served": null
         },
         {
-          "status": "consistent",
+          "status": "unanswered",
+          "detail": "URLError",
           "requested": [
             "cctv6"
           ],
-          "served": "cctv6md",
-          "detail": ""
+          "served": null
         },
         {
-          "status": "consistent",
+          "status": "unanswered",
+          "detail": "URLError",
           "requested": [
             "cctv6"
           ],
-          "served": "cctv6md",
-          "detail": ""
+          "served": null
         },
         {
-          "status": "consistent",
+          "status": "unanswered",
+          "detail": "URLError",
           "requested": [
             "cctv6"
           ],
-          "served": "cctv6md",
-          "detail": ""
+          "served": null
         }
       ],
-      "verdict": "clean"
+      "verdict": "unknown"
     },
     {
       "id": "r_c634fbc6ab2be20d1169",
@@ -33173,12 +33174,12 @@
           "detail": ""
         },
         {
-          "status": "consistent",
+          "status": "mismatch",
           "requested": [
             "haws"
           ],
-          "served": "haws",
-          "detail": ""
+          "served": "102",
+          "detail": "served 102"
         },
         {
           "status": "consistent",
@@ -33189,7 +33190,7 @@
           "detail": ""
         }
       ],
-      "verdict": "clean"
+      "verdict": "suspect"
     },
     {
       "id": "r_c84667efa88d8f1c28db",
@@ -33220,12 +33221,12 @@
           "detail": ""
         },
         {
-          "status": "consistent",
+          "status": "mismatch",
           "requested": [
             "qhws"
           ],
-          "served": "qhws",
-          "detail": ""
+          "served": "105",
+          "detail": "served 105"
         },
         {
           "status": "consistent",
@@ -33252,15 +33253,15 @@
           "detail": ""
         },
         {
-          "status": "consistent",
+          "status": "mismatch",
           "requested": [
             "qhws"
           ],
-          "served": "qhws",
-          "detail": ""
+          "served": "yss",
+          "detail": "served yss"
         }
       ],
-      "verdict": "clean"
+      "verdict": "suspect"
     },
     {
       "id": "r_c9e01d18720bedad54b4",
@@ -33692,13 +33693,13 @@
           "detail": ""
         },
         {
-          "status": "mismatch",
+          "status": "consistent",
           "requested": [
             "zbdq5",
             "cctv17"
           ],
-          "served": "byt",
-          "detail": "served byt"
+          "served": "cctv17",
+          "detail": ""
         },
         {
           "status": "consistent",
@@ -33710,7 +33711,7 @@
           "detail": ""
         }
       ],
-      "verdict": "suspect"
+      "verdict": "clean"
     },
     {
       "id": "r_d35ad5c622f69a713b0d",
@@ -33875,71 +33876,71 @@
       "url": "http://198.204.228.26/live/cctv1hd.m3u8",
       "samples": [
         {
-          "status": "consistent",
+          "status": "unanswered",
+          "detail": "URLError",
           "requested": [
             "cctv1"
           ],
-          "served": "cctv1md",
-          "detail": ""
+          "served": null
         },
         {
-          "status": "consistent",
+          "status": "unanswered",
+          "detail": "URLError",
           "requested": [
             "cctv1"
           ],
-          "served": "cctv1md",
-          "detail": ""
+          "served": null
         },
         {
-          "status": "consistent",
+          "status": "unanswered",
+          "detail": "URLError",
           "requested": [
             "cctv1"
           ],
-          "served": "cctv1md",
-          "detail": ""
+          "served": null
         },
         {
-          "status": "consistent",
+          "status": "unanswered",
+          "detail": "URLError",
           "requested": [
             "cctv1"
           ],
-          "served": "cctv1md",
-          "detail": ""
+          "served": null
         },
         {
-          "status": "consistent",
+          "status": "unanswered",
+          "detail": "URLError",
           "requested": [
             "cctv1"
           ],
-          "served": "cctv1md",
-          "detail": ""
+          "served": null
         },
         {
-          "status": "consistent",
+          "status": "unanswered",
+          "detail": "URLError",
           "requested": [
             "cctv1"
           ],
-          "served": "cctv1md",
-          "detail": ""
+          "served": null
         },
         {
-          "status": "consistent",
+          "status": "unanswered",
+          "detail": "URLError",
           "requested": [
             "cctv1"
           ],
-          "served": "cctv1md",
-          "detail": ""
+          "served": null
         },
         {
-          "status": "consistent",
+          "status": "unanswered",
+          "detail": "URLError",
           "requested": [
             "cctv1"
           ],
-          "served": "cctv1md",
-          "detail": ""
+          "served": null
         }
       ],
-      "verdict": "clean"
+      "verdict": "unknown"
     },
     {
       "id": "r_dd5ba1351b7589053f57",
@@ -33964,13 +33965,13 @@
           "detail": ""
         },
         {
-          "status": "consistent",
+          "status": "mismatch",
           "requested": [
             "zbdq5",
             "szws"
           ],
-          "served": "szws",
-          "detail": ""
+          "served": "mkt",
+          "detail": "served mkt"
         },
         {
           "status": "consistent",
@@ -34018,7 +34019,7 @@
           "detail": ""
         }
       ],
-      "verdict": "clean"
+      "verdict": "suspect"
     },
     {
       "id": "r_ddacef198a20390c1735",
@@ -34113,13 +34114,13 @@
           "served": null
         },
         {
-          "status": "unanswered",
-          "detail": "HTTP 423",
+          "status": "mismatch",
           "requested": [
             "1905",
             "liveoyy31h24h48ne"
           ],
-          "served": null
+          "served": "aad",
+          "detail": "served aad"
         },
         {
           "status": "unanswered",
@@ -34201,13 +34202,13 @@
           "detail": ""
         },
         {
-          "status": "mismatch",
+          "status": "consistent",
           "requested": [
             "zjws",
             "testpub"
           ],
-          "served": "byt",
-          "detail": "served byt"
+          "served": "zjws",
+          "detail": ""
         },
         {
           "status": "consistent",
@@ -34255,7 +34256,7 @@
           "detail": ""
         }
       ],
-      "verdict": "suspect"
+      "verdict": "clean"
     },
     {
       "id": "r_e07f9e2e83326802cc59",
@@ -34338,7 +34339,7 @@
             "zbdq5",
             "hnws"
           ],
-          "served": "hnws",
+          "served": "hnwsmd",
           "detail": ""
         },
         {
@@ -34347,41 +34348,74 @@
             "zbdq5",
             "hnws"
           ],
-          "served": "hnws",
+          "served": "hnwsmd",
           "detail": ""
         },
+        {
+          "status": "consistent",
+          "requested": [
+            "zbdq5",
+            "hnws"
+          ],
+          "served": "hnwsmd",
+          "detail": ""
+        },
+        {
+          "status": "consistent",
+          "requested": [
+            "zbdq5",
+            "hnws"
+          ],
+          "served": "hnwsmd",
+          "detail": ""
+        },
+        {
+          "status": "consistent",
+          "requested": [
+            "zbdq5",
+            "hnws"
+          ],
+          "served": "hnwsmd",
+          "detail": ""
+        },
+        {
+          "status": "consistent",
+          "requested": [
+            "zbdq5",
+            "hnws"
+          ],
+          "served": "hnwsmd",
+          "detail": ""
+        },
+        {
+          "status": "consistent",
+          "requested": [
+            "zbdq5",
+            "hnws"
+          ],
+          "served": "hnwsmd",
+          "detail": ""
+        },
+        {
+          "status": "consistent",
+          "requested": [
+            "zbdq5",
+            "hnws"
+          ],
+          "served": "hnwsmd",
+          "detail": ""
+        }
+      ],
+      "verdict": "clean"
+    },
+    {
+      "id": "r_e87357339a09a44d6db3",
+      "url": "http://198.204.228.26/live/cctv2hd.m3u8",
+      "samples": [
         {
           "status": "mismatch",
           "requested": [
-            "zbdq5",
-            "hnws"
-          ],
-          "served": "byt",
-          "detail": "served byt"
-        },
-        {
-          "status": "consistent",
-          "requested": [
-            "zbdq5",
-            "hnws"
-          ],
-          "served": "hnws",
-          "detail": ""
-        },
-        {
-          "status": "consistent",
-          "requested": [
-            "zbdq5",
-            "hnws"
-          ],
-          "served": "hnws",
-          "detail": ""
-        },
-        {
-          "status": "mismatch",
-          "requested": [
-            "zbdq5",
-            "hnws"
+            "cctv2"
           ],
           "served": "mkt",
           "detail": "served mkt"
@@ -34389,39 +34423,6 @@
         {
           "status": "consistent",
           "requested": [
-            "zbdq5",
-            "hnws"
-          ],
-          "served": "hnws",
-          "detail": ""
-        },
-        {
-          "status": "consistent",
-          "requested": [
-            "zbdq5",
-            "hnws"
-          ],
-          "served": "hnws",
-          "detail": ""
-        }
-      ],
-      "verdict": "suspect"
-    },
-    {
-      "id": "r_e87357339a09a44d6db3",
-      "url": "http://198.204.228.26/live/cctv2hd.m3u8",
-      "samples": [
-        {
-          "status": "consistent",
-          "requested": [
-            "cctv2"
-          ],
-          "served": "cctv2md",
-          "detail": ""
-        },
-        {
-          "status": "consistent",
-          "requested": [
             "cctv2"
           ],
           "served": "cctv2md",
@@ -34476,7 +34477,7 @@
           "detail": ""
         }
       ],
-      "verdict": "clean"
+      "verdict": "suspect"
     },
     {
       "id": "r_e880a13dccac98a17ca7",
@@ -34736,14 +34737,6 @@
           "detail": ""
         },
         {
-          "status": "mismatch",
-          "requested": [
-            "cctv9"
-          ],
-          "served": "mkt",
-          "detail": "served mkt"
-        },
-        {
           "status": "consistent",
           "requested": [
             "cctv9"
@@ -34760,12 +34753,20 @@
           "detail": ""
         },
         {
-          "status": "mismatch",
+          "status": "consistent",
           "requested": [
             "cctv9"
           ],
-          "served": "mkt",
-          "detail": "served mkt"
+          "served": "cctv9md",
+          "detail": ""
+        },
+        {
+          "status": "consistent",
+          "requested": [
+            "cctv9"
+          ],
+          "served": "cctv9md",
+          "detail": ""
         },
         {
           "status": "consistent",
@@ -34776,20 +34777,20 @@
           "detail": ""
         }
       ],
-      "verdict": "suspect"
+      "verdict": "clean"
     },
     {
       "id": "r_f6dc6bd57908d8fbfc48",
       "url": "http://38.75.136.137:98/gslb/dsdqbv/cctv10hd.m3u8?auth=test20251009",
       "samples": [
         {
-          "status": "consistent",
+          "status": "mismatch",
           "requested": [
             "cctv10",
             "test20251009"
           ],
-          "served": "cctv10md",
-          "detail": ""
+          "served": "105",
+          "detail": "served 105"
         },
         {
           "status": "consistent",
@@ -34819,13 +34820,13 @@
           "detail": ""
         },
         {
-          "status": "consistent",
+          "status": "mismatch",
           "requested": [
             "cctv10",
             "test20251009"
           ],
-          "served": "cctv10md",
-          "detail": ""
+          "served": "102",
+          "detail": "served 102"
         },
         {
           "status": "consistent",
@@ -34855,7 +34856,7 @@
           "detail": ""
         }
       ],
-      "verdict": "clean"
+      "verdict": "suspect"
     },
     {
       "id": "r_fb61b2ac166286cbc341",
@@ -34937,7 +34938,7 @@
           "requested": [
             "cctv4"
           ],
-          "served": "cctv4",
+          "served": "cctv4md",
           "detail": ""
         },
         {
@@ -34945,7 +34946,7 @@
           "requested": [
             "cctv4"
           ],
-          "served": "cctv4",
+          "served": "cctv4md",
           "detail": ""
         },
         {
@@ -34953,7 +34954,7 @@
           "requested": [
             "cctv4"
           ],
-          "served": "cctv4",
+          "served": "cctv4md",
           "detail": ""
         },
         {
@@ -34961,7 +34962,7 @@
           "requested": [
             "cctv4"
           ],
-          "served": "cctv4",
+          "served": "cctv4md",
           "detail": ""
         },
         {
@@ -34969,7 +34970,7 @@
           "requested": [
             "cctv4"
           ],
-          "served": "cctv4",
+          "served": "cctv4md",
           "detail": ""
         },
         {
@@ -34977,7 +34978,7 @@
           "requested": [
             "cctv4"
           ],
-          "served": "cctv4",
+          "served": "cctv4md",
           "detail": ""
         },
         {
@@ -34985,7 +34986,7 @@
           "requested": [
             "cctv4"
           ],
-          "served": "cctv4",
+          "served": "cctv4md",
           "detail": ""
         },
         {
@@ -34993,7 +34994,7 @@
           "requested": [
             "cctv4"
           ],
-          "served": "cctv4",
+          "served": "cctv4md",
           "detail": ""
         }
       ],
@@ -35044,12 +35045,12 @@
           "detail": ""
         },
         {
-          "status": "consistent",
+          "status": "mismatch",
           "requested": [
             "snws"
           ],
-          "served": "snws",
-          "detail": ""
+          "served": "mkt",
+          "detail": "served mkt"
         },
         {
           "status": "consistent",
@@ -35068,7 +35069,7 @@
           "detail": ""
         }
       ],
-      "verdict": "clean"
+      "verdict": "suspect"
     },
     {
       "id": "r_fe9847e8211c9bcbdbe0",
@@ -35102,13 +35103,13 @@
           "detail": ""
         },
         {
-          "status": "consistent",
+          "status": "mismatch",
           "requested": [
             "lnws",
             "testpub"
           ],
-          "served": "lnws",
-          "detail": ""
+          "served": "102",
+          "detail": "served 102"
         },
         {
           "status": "consistent",
@@ -35147,7 +35148,7 @@
           "detail": ""
         }
       ],
-      "verdict": "clean"
+      "verdict": "suspect"
     },
     {
       "id": "r_feef87baa4b4285b802e",
@@ -35194,12 +35195,12 @@
           "detail": ""
         },
         {
-          "status": "mismatch",
+          "status": "consistent",
           "requested": [
             "cctv7"
           ],
-          "served": "byt",
-          "detail": "served byt"
+          "served": "cctv7md",
+          "detail": ""
         },
         {
           "status": "consistent",
@@ -35218,7 +35219,7 @@
           "detail": ""
         }
       ],
-      "verdict": "suspect"
+      "verdict": "clean"
     }
   ],
   "confirmation": [
@@ -35231,7 +35232,7 @@
           "requested": [
             "cctv2"
           ],
-          "served": "cctv2",
+          "served": "cctv2md",
           "detail": ""
         },
         {
@@ -35239,7 +35240,7 @@
           "requested": [
             "cctv2"
           ],
-          "served": "cctv2",
+          "served": "cctv2md",
           "detail": ""
         },
         {
@@ -35247,7 +35248,7 @@
           "requested": [
             "cctv2"
           ],
-          "served": "cctv2",
+          "served": "cctv2md",
           "detail": ""
         },
         {
@@ -35255,7 +35256,7 @@
           "requested": [
             "cctv2"
           ],
-          "served": "cctv2",
+          "served": "cctv2md",
           "detail": ""
         },
         {
@@ -35263,7 +35264,7 @@
           "requested": [
             "cctv2"
           ],
-          "served": "cctv2",
+          "served": "cctv2md",
           "detail": ""
         },
         {
@@ -35271,7 +35272,7 @@
           "requested": [
             "cctv2"
           ],
-          "served": "cctv2",
+          "served": "cctv2md",
           "detail": ""
         },
         {
@@ -35279,7 +35280,7 @@
           "requested": [
             "cctv2"
           ],
-          "served": "cctv2",
+          "served": "cctv2md",
           "detail": ""
         },
         {
@@ -35287,7 +35288,7 @@
           "requested": [
             "cctv2"
           ],
-          "served": "cctv2",
+          "served": "cctv2md",
           "detail": ""
         }
       ],
@@ -35409,12 +35410,12 @@
           "detail": ""
         },
         {
-          "status": "mismatch",
+          "status": "consistent",
           "requested": [
             "hnws"
           ],
-          "served": "yss",
-          "detail": "served yss"
+          "served": "hnws",
+          "detail": ""
         },
         {
           "status": "consistent",
@@ -35441,7 +35442,7 @@
           "detail": ""
         }
       ],
-      "verdict": "suspect"
+      "verdict": "clean"
     },
     {
       "id": "r_026129dff5f41b56c6c1",
@@ -35607,13 +35608,13 @@
           "detail": ""
         },
         {
-          "status": "consistent",
+          "status": "mismatch",
           "requested": [
             "gfjs",
             "testpub"
           ],
-          "served": "gfjs",
-          "detail": ""
+          "served": "105",
+          "detail": "served 105"
         },
         {
           "status": "consistent",
@@ -35670,7 +35671,7 @@
           "detail": ""
         }
       ],
-      "verdict": "clean"
+      "verdict": "suspect"
     },
     {
       "id": "r_0805c61bb2dec6da2cd8",
@@ -35930,12 +35931,12 @@
           "detail": ""
         },
         {
-          "status": "consistent",
+          "status": "mismatch",
           "requested": [
             "cqws"
           ],
-          "served": "cqws",
-          "detail": ""
+          "served": "yss",
+          "detail": "served yss"
         },
         {
           "status": "consistent",
@@ -35970,7 +35971,7 @@
           "detail": ""
         }
       ],
-      "verdict": "clean"
+      "verdict": "suspect"
     },
     {
       "id": "r_121928518e307d9a4b2d",
@@ -35986,13 +35987,13 @@
           "detail": ""
         },
         {
-          "status": "mismatch",
+          "status": "consistent",
           "requested": [
             "cctv17",
             "test20251009"
           ],
-          "served": "102",
-          "detail": "served 102"
+          "served": "cctv17md",
+          "detail": ""
         },
         {
           "status": "consistent",
@@ -36049,7 +36050,7 @@
           "detail": ""
         }
       ],
-      "verdict": "suspect"
+      "verdict": "clean"
     },
     {
       "id": "r_12f782ae425df5cdc582",
@@ -36183,23 +36184,23 @@
           "detail": ""
         },
         {
-          "status": "mismatch",
+          "status": "consistent",
           "requested": [
             "xjws"
           ],
-          "served": "yss",
-          "detail": "served yss"
+          "served": "xjws",
+          "detail": ""
         },
         {
-          "status": "mismatch",
+          "status": "consistent",
           "requested": [
             "xjws"
           ],
-          "served": "105",
-          "detail": "served 105"
+          "served": "xjws",
+          "detail": ""
         }
       ],
-      "verdict": "suspect"
+      "verdict": "clean"
     },
     {
       "id": "r_14d602feb550c39c49ee",
@@ -36289,7 +36290,7 @@
           "requested": [
             "cctv3"
           ],
-          "served": "cctv3",
+          "served": "cctv3md",
           "detail": ""
         },
         {
@@ -36297,7 +36298,7 @@
           "requested": [
             "cctv3"
           ],
-          "served": "cctv3",
+          "served": "cctv3md",
           "detail": ""
         },
         {
@@ -36305,7 +36306,7 @@
           "requested": [
             "cctv3"
           ],
-          "served": "cctv3",
+          "served": "cctv3md",
           "detail": ""
         },
         {
@@ -36313,7 +36314,7 @@
           "requested": [
             "cctv3"
           ],
-          "served": "cctv3",
+          "served": "cctv3md",
           "detail": ""
         },
         {
@@ -36321,7 +36322,7 @@
           "requested": [
             "cctv3"
           ],
-          "served": "cctv3",
+          "served": "cctv3md",
           "detail": ""
         },
         {
@@ -36329,7 +36330,7 @@
           "requested": [
             "cctv3"
           ],
-          "served": "cctv3",
+          "served": "cctv3md",
           "detail": ""
         },
         {
@@ -36337,7 +36338,7 @@
           "requested": [
             "cctv3"
           ],
-          "served": "cctv3",
+          "served": "cctv3md",
           "detail": ""
         },
         {
@@ -36345,7 +36346,7 @@
           "requested": [
             "cctv3"
           ],
-          "served": "cctv3",
+          "served": "cctv3md",
           "detail": ""
         }
       ],
@@ -36383,49 +36384,49 @@
           "detail": ""
         },
         {
-          "status": "consistent",
-          "requested": [
-            "dnws",
-            "testpub"
-          ],
-          "served": "dnws",
-          "detail": ""
-        },
-        {
-          "status": "consistent",
-          "requested": [
-            "dnws",
-            "testpub"
-          ],
-          "served": "dnws",
-          "detail": ""
-        },
-        {
-          "status": "consistent",
-          "requested": [
-            "dnws",
-            "testpub"
-          ],
-          "served": "dnws",
-          "detail": ""
-        },
-        {
-          "status": "consistent",
-          "requested": [
-            "dnws",
-            "testpub"
-          ],
-          "served": "dnws",
-          "detail": ""
-        },
-        {
           "status": "mismatch",
           "requested": [
             "dnws",
             "testpub"
           ],
-          "served": "byt",
-          "detail": "served byt"
+          "served": "102",
+          "detail": "served 102"
+        },
+        {
+          "status": "consistent",
+          "requested": [
+            "dnws",
+            "testpub"
+          ],
+          "served": "dnws",
+          "detail": ""
+        },
+        {
+          "status": "consistent",
+          "requested": [
+            "dnws",
+            "testpub"
+          ],
+          "served": "dnws",
+          "detail": ""
+        },
+        {
+          "status": "consistent",
+          "requested": [
+            "dnws",
+            "testpub"
+          ],
+          "served": "dnws",
+          "detail": ""
+        },
+        {
+          "status": "consistent",
+          "requested": [
+            "dnws",
+            "testpub"
+          ],
+          "served": "dnws",
+          "detail": ""
         }
       ],
       "verdict": "suspect"
@@ -36443,12 +36444,12 @@
           "detail": ""
         },
         {
-          "status": "mismatch",
+          "status": "consistent",
           "requested": [
             "dnws"
           ],
-          "served": "mkt",
-          "detail": "served mkt"
+          "served": "dnws",
+          "detail": ""
         },
         {
           "status": "consistent",
@@ -36499,7 +36500,7 @@
           "detail": ""
         }
       ],
-      "verdict": "suspect"
+      "verdict": "clean"
     },
     {
       "id": "r_19f8e5b971d296a79d72",
@@ -36515,13 +36516,13 @@
           "detail": ""
         },
         {
-          "status": "consistent",
+          "status": "mismatch",
           "requested": [
             "zbdq5",
             "cctv1"
           ],
-          "served": "cctv1md",
-          "detail": ""
+          "served": "yss",
+          "detail": "served yss"
         },
         {
           "status": "consistent",
@@ -36569,16 +36570,16 @@
           "detail": ""
         },
         {
-          "status": "consistent",
+          "status": "mismatch",
           "requested": [
             "zbdq5",
             "cctv1"
           ],
-          "served": "cctv1md",
-          "detail": ""
+          "served": "102",
+          "detail": "served 102"
         }
       ],
-      "verdict": "clean"
+      "verdict": "suspect"
     },
     {
       "id": "r_1af3166b87b3fcae8135",
@@ -36668,7 +36669,7 @@
           "requested": [
             "cctv5"
           ],
-          "served": "cctv5",
+          "served": "cctv5md",
           "detail": ""
         },
         {
@@ -36676,7 +36677,7 @@
           "requested": [
             "cctv5"
           ],
-          "served": "cctv5",
+          "served": "cctv5md",
           "detail": ""
         },
         {
@@ -36684,7 +36685,23 @@
           "requested": [
             "cctv5"
           ],
-          "served": "cctv5",
+          "served": "cctv5md",
+          "detail": ""
+        },
+        {
+          "status": "mismatch",
+          "requested": [
+            "cctv5"
+          ],
+          "served": "byt",
+          "detail": "served byt"
+        },
+        {
+          "status": "consistent",
+          "requested": [
+            "cctv5"
+          ],
+          "served": "cctv5md",
           "detail": ""
         },
         {
@@ -36692,7 +36709,7 @@
           "requested": [
             "cctv5"
           ],
-          "served": "cctv5",
+          "served": "cctv5md",
           "detail": ""
         },
         {
@@ -36700,7 +36717,7 @@
           "requested": [
             "cctv5"
           ],
-          "served": "cctv5",
+          "served": "cctv5md",
           "detail": ""
         },
         {
@@ -36708,27 +36725,11 @@
           "requested": [
             "cctv5"
           ],
-          "served": "cctv5",
-          "detail": ""
-        },
-        {
-          "status": "consistent",
-          "requested": [
-            "cctv5"
-          ],
-          "served": "cctv5",
-          "detail": ""
-        },
-        {
-          "status": "consistent",
-          "requested": [
-            "cctv5"
-          ],
-          "served": "cctv5",
+          "served": "cctv5md",
           "detail": ""
         }
       ],
-      "verdict": "clean"
+      "verdict": "suspect"
     },
     {
       "id": "r_1d2c0ce26db2696d4543",
@@ -36783,12 +36784,12 @@
           "detail": ""
         },
         {
-          "status": "mismatch",
+          "status": "consistent",
           "requested": [
             "ysjp"
           ],
-          "served": "105",
-          "detail": "served 105"
+          "served": "ysjp",
+          "detail": ""
         },
         {
           "status": "consistent",
@@ -36799,7 +36800,7 @@
           "detail": ""
         }
       ],
-      "verdict": "suspect"
+      "verdict": "clean"
     },
     {
       "id": "r_1f578fe6eef020ca9096",
@@ -37230,13 +37231,13 @@
           "detail": ""
         },
         {
-          "status": "consistent",
+          "status": "mismatch",
           "requested": [
             "cctv14",
             "test20251009"
           ],
-          "served": "cctv14md",
-          "detail": ""
+          "served": "byt",
+          "detail": "served byt"
         },
         {
           "status": "consistent",
@@ -37257,7 +37258,7 @@
           "detail": ""
         }
       ],
-      "verdict": "clean"
+      "verdict": "suspect"
     },
     {
       "id": "r_2cda082346e6cb28d82b",
@@ -37389,13 +37390,13 @@
           "detail": ""
         },
         {
-          "status": "consistent",
+          "status": "mismatch",
           "requested": [
             "cetv1",
             "testpub"
           ],
-          "served": "cetv1",
-          "detail": ""
+          "served": "yss",
+          "detail": "served yss"
         },
         {
           "status": "consistent",
@@ -37407,7 +37408,7 @@
           "detail": ""
         }
       ],
-      "verdict": "clean"
+      "verdict": "suspect"
     },
     {
       "id": "r_30792b90b1f189629fcb",
@@ -37470,15 +37471,15 @@
           "served": null
         },
         {
-          "status": "mismatch",
+          "status": "unanswered",
+          "detail": "URLError",
           "requested": [
             "cctv11"
           ],
-          "served": "mkt",
-          "detail": "served mkt"
+          "served": null
         }
       ],
-      "verdict": "suspect"
+      "verdict": "unknown"
     },
     {
       "id": "r_32939f9302141b2e142b",
@@ -37591,13 +37592,13 @@
           "detail": ""
         },
         {
-          "status": "consistent",
+          "status": "mismatch",
           "requested": [
             "gxgj",
             "testpub"
           ],
-          "served": "gxgj",
-          "detail": ""
+          "served": "byt",
+          "detail": "served byt"
         },
         {
           "status": "consistent",
@@ -37636,7 +37637,7 @@
           "detail": ""
         }
       ],
-      "verdict": "clean"
+      "verdict": "suspect"
     },
     {
       "id": "r_357725d7cc1b7b2a9ae9",
@@ -38254,13 +38255,13 @@
           "detail": ""
         },
         {
-          "status": "mismatch",
+          "status": "consistent",
           "requested": [
             "fyjc",
             "testpub"
           ],
-          "served": "mkt",
-          "detail": "served mkt"
+          "served": "fyjc",
+          "detail": ""
         },
         {
           "status": "consistent",
@@ -38299,7 +38300,7 @@
           "detail": ""
         }
       ],
-      "verdict": "suspect"
+      "verdict": "clean"
     },
     {
       "id": "r_44a120b59213db26b257",
@@ -38362,15 +38363,15 @@
           "detail": ""
         },
         {
-          "status": "mismatch",
+          "status": "consistent",
           "requested": [
             "bjws"
           ],
-          "served": "byt",
-          "detail": "served byt"
+          "served": "bjws",
+          "detail": ""
         }
       ],
-      "verdict": "suspect"
+      "verdict": "clean"
     },
     {
       "id": "r_470e496b93cc30f18059",
@@ -38638,12 +38639,12 @@
           "detail": ""
         },
         {
-          "status": "consistent",
+          "status": "mismatch",
           "requested": [
             "ynws"
           ],
-          "served": "ynws",
-          "detail": ""
+          "served": "mkt",
+          "detail": "served mkt"
         },
         {
           "status": "consistent",
@@ -38662,56 +38663,56 @@
           "detail": ""
         }
       ],
-      "verdict": "clean"
+      "verdict": "suspect"
     },
     {
       "id": "r_4d9e35fbfd37d9fe7811",
       "url": "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv13hd",
       "samples": [
         {
-          "status": "consistent",
-          "requested": [
-            "zbdq5",
-            "cctv13"
-          ],
-          "served": "cctv13",
-          "detail": ""
-        },
-        {
-          "status": "consistent",
-          "requested": [
-            "zbdq5",
-            "cctv13"
-          ],
-          "served": "cctv13",
-          "detail": ""
-        },
-        {
-          "status": "consistent",
-          "requested": [
-            "zbdq5",
-            "cctv13"
-          ],
-          "served": "cctv13",
-          "detail": ""
-        },
-        {
-          "status": "consistent",
-          "requested": [
-            "zbdq5",
-            "cctv13"
-          ],
-          "served": "cctv13",
-          "detail": ""
-        },
-        {
           "status": "mismatch",
           "requested": [
             "zbdq5",
             "cctv13"
           ],
-          "served": "102",
-          "detail": "served 102"
+          "served": "mkt",
+          "detail": "served mkt"
+        },
+        {
+          "status": "consistent",
+          "requested": [
+            "zbdq5",
+            "cctv13"
+          ],
+          "served": "cctv13md",
+          "detail": ""
+        },
+        {
+          "status": "consistent",
+          "requested": [
+            "zbdq5",
+            "cctv13"
+          ],
+          "served": "cctv13md",
+          "detail": ""
+        },
+        {
+          "status": "consistent",
+          "requested": [
+            "zbdq5",
+            "cctv13"
+          ],
+          "served": "cctv13",
+          "detail": ""
+        },
+        {
+          "status": "consistent",
+          "requested": [
+            "zbdq5",
+            "cctv13"
+          ],
+          "served": "cctv13",
+          "detail": ""
         },
         {
           "status": "consistent",
@@ -38748,13 +38749,13 @@
       "url": "http://38.75.136.137:98/gslb/dsdqpub/tjwshd.m3u8?auth=testpub",
       "samples": [
         {
-          "status": "consistent",
+          "status": "mismatch",
           "requested": [
             "tjws",
             "testpub"
           ],
-          "served": "tjws",
-          "detail": ""
+          "served": "yss",
+          "detail": "served yss"
         },
         {
           "status": "consistent",
@@ -38766,13 +38767,13 @@
           "detail": ""
         },
         {
-          "status": "consistent",
+          "status": "mismatch",
           "requested": [
             "tjws",
             "testpub"
           ],
-          "served": "tjws",
-          "detail": ""
+          "served": "yss",
+          "detail": "served yss"
         },
         {
           "status": "consistent",
@@ -38820,7 +38821,7 @@
           "detail": ""
         }
       ],
-      "verdict": "clean"
+      "verdict": "suspect"
     },
     {
       "id": "r_5132266659c9c5b36835",
@@ -38924,13 +38925,13 @@
           "detail": ""
         },
         {
-          "status": "mismatch",
+          "status": "consistent",
           "requested": [
             "cctv13",
             "test20251009"
           ],
-          "served": "byt",
-          "detail": "served byt"
+          "served": "cctv13md",
+          "detail": ""
         },
         {
           "status": "consistent",
@@ -38978,7 +38979,7 @@
           "detail": ""
         }
       ],
-      "verdict": "suspect"
+      "verdict": "clean"
     },
     {
       "id": "r_552cc6f9776f1c44c007",
@@ -39483,15 +39484,15 @@
           "detail": ""
         },
         {
-          "status": "consistent",
+          "status": "mismatch",
           "requested": [
             "cctv7"
           ],
-          "served": "cctv7",
-          "detail": ""
+          "served": "mkt",
+          "detail": "served mkt"
         }
       ],
-      "verdict": "clean"
+      "verdict": "suspect"
     },
     {
       "id": "r_5d7a37646a9774ddc817",
@@ -39552,13 +39553,13 @@
           "detail": ""
         },
         {
-          "status": "consistent",
+          "status": "mismatch",
           "requested": [
             "gsws",
             "testpub"
           ],
-          "served": "gsws",
-          "detail": ""
+          "served": "mkt",
+          "detail": "served mkt"
         },
         {
           "status": "consistent",
@@ -39570,7 +39571,7 @@
           "detail": ""
         }
       ],
-      "verdict": "clean"
+      "verdict": "suspect"
     },
     {
       "id": "r_5dccd8b257bde4e428c9",
@@ -39735,12 +39736,12 @@
           "detail": ""
         },
         {
-          "status": "consistent",
+          "status": "mismatch",
           "requested": [
             "dfws"
           ],
-          "served": "dfws",
-          "detail": ""
+          "served": "byt",
+          "detail": "served byt"
         },
         {
           "status": "consistent",
@@ -39767,12 +39768,12 @@
           "detail": ""
         },
         {
-          "status": "consistent",
+          "status": "mismatch",
           "requested": [
             "dfws"
           ],
-          "served": "dfws",
-          "detail": ""
+          "served": "byt",
+          "detail": "served byt"
         },
         {
           "status": "consistent",
@@ -39791,19 +39792,19 @@
           "detail": ""
         }
       ],
-      "verdict": "clean"
+      "verdict": "suspect"
     },
     {
       "id": "r_5f805cb92db7c295e8c4",
       "url": "http://204.12.221.218:8181/3m1080p/hews.m3u8",
       "samples": [
         {
-          "status": "mismatch",
+          "status": "unanswered",
+          "detail": "URLError",
           "requested": [
             "hews"
           ],
-          "served": "mkt",
-          "detail": "served mkt"
+          "served": null
         },
         {
           "status": "unanswered",
@@ -39862,7 +39863,7 @@
           "served": null
         }
       ],
-      "verdict": "suspect"
+      "verdict": "unknown"
     },
     {
       "id": "r_5fba10c1b1b0e3f1a975",
@@ -40169,71 +40170,71 @@
       "url": "http://198.204.228.26/live/cctv14hd.m3u8",
       "samples": [
         {
-          "status": "consistent",
+          "status": "unanswered",
+          "detail": "URLError",
           "requested": [
             "cctv14"
           ],
-          "served": "cctv14md",
-          "detail": ""
+          "served": null
         },
         {
-          "status": "consistent",
+          "status": "unanswered",
+          "detail": "URLError",
           "requested": [
             "cctv14"
           ],
-          "served": "cctv14md",
-          "detail": ""
+          "served": null
         },
         {
-          "status": "consistent",
+          "status": "unanswered",
+          "detail": "URLError",
           "requested": [
             "cctv14"
           ],
-          "served": "cctv14md",
-          "detail": ""
+          "served": null
         },
         {
-          "status": "consistent",
+          "status": "unanswered",
+          "detail": "URLError",
           "requested": [
             "cctv14"
           ],
-          "served": "cctv14md",
-          "detail": ""
+          "served": null
         },
         {
-          "status": "consistent",
+          "status": "unanswered",
+          "detail": "URLError",
           "requested": [
             "cctv14"
           ],
-          "served": "cctv14md",
-          "detail": ""
+          "served": null
         },
         {
-          "status": "consistent",
+          "status": "unanswered",
+          "detail": "URLError",
           "requested": [
             "cctv14"
           ],
-          "served": "cctv14md",
-          "detail": ""
+          "served": null
         },
         {
-          "status": "consistent",
+          "status": "unanswered",
+          "detail": "URLError",
           "requested": [
             "cctv14"
           ],
-          "served": "cctv14md",
-          "detail": ""
+          "served": null
         },
         {
-          "status": "consistent",
+          "status": "unanswered",
+          "detail": "URLError",
           "requested": [
             "cctv14"
           ],
-          "served": "cctv14md",
-          "detail": ""
+          "served": null
         }
       ],
-      "verdict": "clean"
+      "verdict": "unknown"
     },
     {
       "id": "r_6655e2784e9177744010",
@@ -40249,13 +40250,13 @@
           "detail": ""
         },
         {
-          "status": "mismatch",
+          "status": "consistent",
           "requested": [
             "hjjc",
             "testpub"
           ],
-          "served": "102",
-          "detail": "served 102"
+          "served": "hjjc",
+          "detail": ""
         },
         {
           "status": "consistent",
@@ -40312,7 +40313,7 @@
           "detail": ""
         }
       ],
-      "verdict": "suspect"
+      "verdict": "clean"
     },
     {
       "id": "r_682d26b6a33b55f84d30",
@@ -40390,71 +40391,71 @@
       "url": "http://198.204.228.26/live/cctv15hd.m3u8",
       "samples": [
         {
-          "status": "consistent",
+          "status": "unanswered",
+          "detail": "URLError",
           "requested": [
             "cctv15"
           ],
-          "served": "cctv15md",
-          "detail": ""
+          "served": null
         },
         {
-          "status": "consistent",
+          "status": "unanswered",
+          "detail": "URLError",
           "requested": [
             "cctv15"
           ],
-          "served": "cctv15md",
-          "detail": ""
+          "served": null
         },
         {
-          "status": "consistent",
+          "status": "unanswered",
+          "detail": "URLError",
           "requested": [
             "cctv15"
           ],
-          "served": "cctv15md",
-          "detail": ""
+          "served": null
         },
         {
-          "status": "consistent",
+          "status": "unanswered",
+          "detail": "URLError",
           "requested": [
             "cctv15"
           ],
-          "served": "cctv15md",
-          "detail": ""
+          "served": null
         },
         {
-          "status": "consistent",
+          "status": "unanswered",
+          "detail": "URLError",
           "requested": [
             "cctv15"
           ],
-          "served": "cctv15md",
-          "detail": ""
+          "served": null
         },
         {
-          "status": "consistent",
+          "status": "unanswered",
+          "detail": "URLError",
           "requested": [
             "cctv15"
           ],
-          "served": "cctv15md",
-          "detail": ""
+          "served": null
         },
         {
-          "status": "consistent",
+          "status": "unanswered",
+          "detail": "URLError",
           "requested": [
             "cctv15"
           ],
-          "served": "cctv15md",
-          "detail": ""
+          "served": null
         },
         {
-          "status": "consistent",
+          "status": "unanswered",
+          "detail": "URLError",
           "requested": [
             "cctv15"
           ],
-          "served": "cctv15md",
-          "detail": ""
+          "served": null
         }
       ],
-      "verdict": "clean"
+      "verdict": "unknown"
     },
     {
       "id": "r_6a43e4c8ea2e3d95da20",
@@ -40619,28 +40620,28 @@
       "url": "http://107.150.60.122/live/zjwshd.m3u8",
       "samples": [
         {
-          "status": "consistent",
-          "requested": [
-            "zjws"
-          ],
-          "served": "zjws",
-          "detail": ""
-        },
-        {
-          "status": "consistent",
-          "requested": [
-            "zjws"
-          ],
-          "served": "zjws",
-          "detail": ""
-        },
-        {
           "status": "mismatch",
           "requested": [
             "zjws"
           ],
           "served": "102",
           "detail": "served 102"
+        },
+        {
+          "status": "consistent",
+          "requested": [
+            "zjws"
+          ],
+          "served": "zjws",
+          "detail": ""
+        },
+        {
+          "status": "consistent",
+          "requested": [
+            "zjws"
+          ],
+          "served": "zjws",
+          "detail": ""
         },
         {
           "status": "consistent",
@@ -40722,12 +40723,12 @@
           "detail": ""
         },
         {
-          "status": "consistent",
+          "status": "mismatch",
           "requested": [
             "ahws"
           ],
-          "served": "ahws",
-          "detail": ""
+          "served": "mkt",
+          "detail": "served mkt"
         },
         {
           "status": "consistent",
@@ -40754,7 +40755,7 @@
           "detail": ""
         }
       ],
-      "verdict": "clean"
+      "verdict": "suspect"
     },
     {
       "id": "r_70c7ad423977e39e106a",
@@ -40951,12 +40952,12 @@
           "detail": ""
         },
         {
-          "status": "mismatch",
+          "status": "consistent",
           "requested": [
             "hbws"
           ],
-          "served": "yss",
-          "detail": "served yss"
+          "served": "hbws",
+          "detail": ""
         },
         {
           "status": "consistent",
@@ -40983,7 +40984,7 @@
           "detail": ""
         }
       ],
-      "verdict": "suspect"
+      "verdict": "clean"
     },
     {
       "id": "r_7580415a81bcdebff445",
@@ -41255,13 +41256,13 @@
           "detail": ""
         },
         {
-          "status": "mismatch",
+          "status": "consistent",
           "requested": [
             "cctv4k",
             "testpub"
           ],
-          "served": "yss",
-          "detail": "served yss"
+          "served": "cctv4k",
+          "detail": ""
         },
         {
           "status": "consistent",
@@ -41291,20 +41292,20 @@
           "detail": ""
         }
       ],
-      "verdict": "suspect"
+      "verdict": "clean"
     },
     {
       "id": "r_7f6007723963b7ccf074",
       "url": "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=gdwshd",
       "samples": [
         {
-          "status": "consistent",
+          "status": "mismatch",
           "requested": [
             "zbdq5",
             "gdws"
           ],
-          "served": "gdws",
-          "detail": ""
+          "served": "byt",
+          "detail": "served byt"
         },
         {
           "status": "consistent",
@@ -41370,7 +41371,7 @@
           "detail": ""
         }
       ],
-      "verdict": "clean"
+      "verdict": "suspect"
     },
     {
       "id": "r_80476c800f712380961c",
@@ -41519,13 +41520,13 @@
       "url": "http://38.75.136.137:98/gslb/dsdqpub/ystq.m3u8?auth=testpub",
       "samples": [
         {
-          "status": "mismatch",
+          "status": "consistent",
           "requested": [
             "ystq",
             "testpub"
           ],
-          "served": "yss",
-          "detail": "served yss"
+          "served": "ystq",
+          "detail": ""
         },
         {
           "status": "consistent",
@@ -41591,7 +41592,7 @@
           "detail": ""
         }
       ],
-      "verdict": "suspect"
+      "verdict": "clean"
     },
     {
       "id": "r_835418913020f755f8de",
@@ -41823,7 +41824,7 @@
           "requested": [
             "cctv15"
           ],
-          "served": "cctv15",
+          "served": "cctv15md",
           "detail": ""
         },
         {
@@ -41831,7 +41832,7 @@
           "requested": [
             "cctv15"
           ],
-          "served": "cctv15",
+          "served": "cctv15md",
           "detail": ""
         },
         {
@@ -41839,7 +41840,7 @@
           "requested": [
             "cctv15"
           ],
-          "served": "cctv15",
+          "served": "cctv15md",
           "detail": ""
         },
         {
@@ -41847,7 +41848,7 @@
           "requested": [
             "cctv15"
           ],
-          "served": "cctv15",
+          "served": "cctv15md",
           "detail": ""
         },
         {
@@ -41855,7 +41856,7 @@
           "requested": [
             "cctv15"
           ],
-          "served": "cctv15",
+          "served": "cctv15md",
           "detail": ""
         },
         {
@@ -41863,7 +41864,7 @@
           "requested": [
             "cctv15"
           ],
-          "served": "cctv15",
+          "served": "cctv15md",
           "detail": ""
         },
         {
@@ -41871,7 +41872,7 @@
           "requested": [
             "cctv15"
           ],
-          "served": "cctv15",
+          "served": "cctv15md",
           "detail": ""
         },
         {
@@ -41879,7 +41880,7 @@
           "requested": [
             "cctv15"
           ],
-          "served": "cctv15",
+          "served": "cctv15md",
           "detail": ""
         }
       ],
@@ -42085,13 +42086,13 @@
           "detail": ""
         },
         {
-          "status": "mismatch",
+          "status": "consistent",
           "requested": [
             "gefwq",
             "testpub"
           ],
-          "served": "yss",
-          "detail": "served yss"
+          "served": "gefwq",
+          "detail": ""
         },
         {
           "status": "consistent",
@@ -42112,7 +42113,7 @@
           "detail": ""
         }
       ],
-      "verdict": "suspect"
+      "verdict": "clean"
     },
     {
       "id": "r_93d702071111a0bc24b8",
@@ -42225,13 +42226,13 @@
           "detail": ""
         },
         {
-          "status": "mismatch",
+          "status": "consistent",
           "requested": [
             "tjtv5",
             "testpub"
           ],
-          "served": "102",
-          "detail": "served 102"
+          "served": "tjtv5",
+          "detail": ""
         },
         {
           "status": "consistent",
@@ -42270,7 +42271,7 @@
           "detail": ""
         }
       ],
-      "verdict": "suspect"
+      "verdict": "clean"
     },
     {
       "id": "r_95154ffdf7fffbc8154f",
@@ -42356,12 +42357,12 @@
           "detail": ""
         },
         {
-          "status": "consistent",
+          "status": "mismatch",
           "requested": [
             "ahws"
           ],
-          "served": "ahws",
-          "detail": ""
+          "served": "102",
+          "detail": "served 102"
         },
         {
           "status": "consistent",
@@ -42412,7 +42413,7 @@
           "detail": ""
         }
       ],
-      "verdict": "clean"
+      "verdict": "suspect"
     },
     {
       "id": "r_961330789198a15a6f3a",
@@ -42498,14 +42499,6 @@
       "url": "http://107.150.60.122/live/nxws.m3u8",
       "samples": [
         {
-          "status": "mismatch",
-          "requested": [
-            "nxws"
-          ],
-          "served": "yss",
-          "detail": "served yss"
-        },
-        {
           "status": "consistent",
           "requested": [
             "nxws"
@@ -42546,12 +42539,20 @@
           "detail": ""
         },
         {
-          "status": "mismatch",
+          "status": "consistent",
           "requested": [
             "nxws"
           ],
-          "served": "105",
-          "detail": "served 105"
+          "served": "nxws",
+          "detail": ""
+        },
+        {
+          "status": "consistent",
+          "requested": [
+            "nxws"
+          ],
+          "served": "nxws",
+          "detail": ""
         },
         {
           "status": "consistent",
@@ -42562,7 +42563,7 @@
           "detail": ""
         }
       ],
-      "verdict": "suspect"
+      "verdict": "clean"
     },
     {
       "id": "r_9b55371424d86e5ee9b7",
@@ -42640,12 +42641,12 @@
       "url": "http://107.150.60.122/live/gxxw.m3u8",
       "samples": [
         {
-          "status": "mismatch",
+          "status": "consistent",
           "requested": [
             "gxxw"
           ],
-          "served": "102",
-          "detail": "served 102"
+          "served": "gxxw",
+          "detail": ""
         },
         {
           "status": "consistent",
@@ -42704,7 +42705,7 @@
           "detail": ""
         }
       ],
-      "verdict": "suspect"
+      "verdict": "clean"
     },
     {
       "id": "r_9bb1a0501b40946034c7",
@@ -42751,12 +42752,12 @@
           "detail": ""
         },
         {
-          "status": "mismatch",
+          "status": "consistent",
           "requested": [
             "cctv10"
           ],
-          "served": "yss",
-          "detail": "served yss"
+          "served": "cctv10md",
+          "detail": ""
         },
         {
           "status": "consistent",
@@ -42775,7 +42776,7 @@
           "detail": ""
         }
       ],
-      "verdict": "suspect"
+      "verdict": "clean"
     },
     {
       "id": "r_9bfa07f50cd946584311",
@@ -42877,20 +42878,20 @@
           "detail": ""
         },
         {
-          "status": "mismatch",
-          "requested": [
-            "xzws"
-          ],
-          "served": "mkt",
-          "detail": "served mkt"
-        },
-        {
           "status": "consistent",
           "requested": [
             "xzws"
           ],
           "served": "xzws",
           "detail": ""
+        },
+        {
+          "status": "mismatch",
+          "requested": [
+            "xzws"
+          ],
+          "served": "yss",
+          "detail": "served yss"
         },
         {
           "status": "consistent",
@@ -43169,52 +43170,52 @@
           "detail": ""
         },
         {
-          "status": "consistent",
-          "requested": [
-            "cctv9"
-          ],
-          "served": "cctv9md",
-          "detail": ""
-        },
-        {
-          "status": "consistent",
-          "requested": [
-            "cctv9"
-          ],
-          "served": "cctv9md",
-          "detail": ""
-        },
-        {
-          "status": "consistent",
-          "requested": [
-            "cctv9"
-          ],
-          "served": "cctv9md",
-          "detail": ""
-        },
-        {
-          "status": "consistent",
-          "requested": [
-            "cctv9"
-          ],
-          "served": "cctv9md",
-          "detail": ""
-        },
-        {
-          "status": "consistent",
-          "requested": [
-            "cctv9"
-          ],
-          "served": "cctv9md",
-          "detail": ""
-        },
-        {
           "status": "mismatch",
           "requested": [
             "cctv9"
           ],
           "served": "yss",
           "detail": "served yss"
+        },
+        {
+          "status": "consistent",
+          "requested": [
+            "cctv9"
+          ],
+          "served": "cctv9md",
+          "detail": ""
+        },
+        {
+          "status": "consistent",
+          "requested": [
+            "cctv9"
+          ],
+          "served": "cctv9md",
+          "detail": ""
+        },
+        {
+          "status": "consistent",
+          "requested": [
+            "cctv9"
+          ],
+          "served": "cctv9md",
+          "detail": ""
+        },
+        {
+          "status": "consistent",
+          "requested": [
+            "cctv9"
+          ],
+          "served": "cctv9md",
+          "detail": ""
+        },
+        {
+          "status": "consistent",
+          "requested": [
+            "cctv9"
+          ],
+          "served": "cctv9md",
+          "detail": ""
         }
       ],
       "verdict": "suspect"
@@ -43240,12 +43241,12 @@
           "detail": ""
         },
         {
-          "status": "consistent",
+          "status": "mismatch",
           "requested": [
             "sdws"
           ],
-          "served": "sdws",
-          "detail": ""
+          "served": "byt",
+          "detail": "served byt"
         },
         {
           "status": "consistent",
@@ -43288,7 +43289,7 @@
           "detail": ""
         }
       ],
-      "verdict": "clean"
+      "verdict": "suspect"
     },
     {
       "id": "r_a88548d460dfa7aebc7a",
@@ -43393,13 +43394,13 @@
           "detail": ""
         },
         {
-          "status": "mismatch",
+          "status": "consistent",
           "requested": [
             "zbdq5",
             "nmgws"
           ],
-          "served": "byt",
-          "detail": "served byt"
+          "served": "nmgws",
+          "detail": ""
         },
         {
           "status": "consistent",
@@ -43438,7 +43439,7 @@
           "detail": ""
         }
       ],
-      "verdict": "suspect"
+      "verdict": "clean"
     },
     {
       "id": "r_aca548c0e1857f765a21",
@@ -43472,13 +43473,13 @@
           "detail": ""
         },
         {
-          "status": "consistent",
+          "status": "mismatch",
           "requested": [
             "gxxw",
             "testpub"
           ],
-          "served": "gxxw",
-          "detail": ""
+          "served": "byt",
+          "detail": "served byt"
         },
         {
           "status": "consistent",
@@ -43517,7 +43518,7 @@
           "detail": ""
         }
       ],
-      "verdict": "clean"
+      "verdict": "suspect"
     },
     {
       "id": "r_acd51595a1c2c9d24a48",
@@ -43603,60 +43604,60 @@
       "url": "http://192.151.150.154/live/ynwshd.m3u8",
       "samples": [
         {
-          "status": "consistent",
-          "requested": [
-            "ynws"
-          ],
-          "served": "ynws",
-          "detail": ""
-        },
-        {
-          "status": "consistent",
-          "requested": [
-            "ynws"
-          ],
-          "served": "ynws",
-          "detail": ""
-        },
-        {
-          "status": "consistent",
-          "requested": [
-            "ynws"
-          ],
-          "served": "ynws",
-          "detail": ""
-        },
-        {
-          "status": "consistent",
-          "requested": [
-            "ynws"
-          ],
-          "served": "ynws",
-          "detail": ""
-        },
-        {
-          "status": "consistent",
-          "requested": [
-            "ynws"
-          ],
-          "served": "ynws",
-          "detail": ""
-        },
-        {
-          "status": "consistent",
-          "requested": [
-            "ynws"
-          ],
-          "served": "ynws",
-          "detail": ""
-        },
-        {
           "status": "mismatch",
           "requested": [
             "ynws"
           ],
           "served": "mkt",
           "detail": "served mkt"
+        },
+        {
+          "status": "consistent",
+          "requested": [
+            "ynws"
+          ],
+          "served": "ynws",
+          "detail": ""
+        },
+        {
+          "status": "consistent",
+          "requested": [
+            "ynws"
+          ],
+          "served": "ynws",
+          "detail": ""
+        },
+        {
+          "status": "consistent",
+          "requested": [
+            "ynws"
+          ],
+          "served": "ynws",
+          "detail": ""
+        },
+        {
+          "status": "consistent",
+          "requested": [
+            "ynws"
+          ],
+          "served": "ynws",
+          "detail": ""
+        },
+        {
+          "status": "consistent",
+          "requested": [
+            "ynws"
+          ],
+          "served": "ynws",
+          "detail": ""
+        },
+        {
+          "status": "consistent",
+          "requested": [
+            "ynws"
+          ],
+          "served": "ynws",
+          "detail": ""
         },
         {
           "status": "consistent",
@@ -43692,13 +43693,13 @@
           "detail": ""
         },
         {
-          "status": "mismatch",
+          "status": "consistent",
           "requested": [
             "sjdl",
             "testpub"
           ],
-          "served": "mkt",
-          "detail": "served mkt"
+          "served": "sjdl",
+          "detail": ""
         },
         {
           "status": "consistent",
@@ -43746,7 +43747,7 @@
           "detail": ""
         }
       ],
-      "verdict": "suspect"
+      "verdict": "clean"
     },
     {
       "id": "r_b1c025ca902c941a1c63",
@@ -43888,15 +43889,15 @@
           "detail": ""
         },
         {
-          "status": "consistent",
+          "status": "mismatch",
           "requested": [
             "hljws"
           ],
-          "served": "hljws",
-          "detail": ""
+          "served": "byt",
+          "detail": "served byt"
         }
       ],
-      "verdict": "clean"
+      "verdict": "suspect"
     },
     {
       "id": "r_b85ccca639a39bef3d03",
@@ -44030,12 +44031,12 @@
           "detail": ""
         },
         {
-          "status": "consistent",
+          "status": "mismatch",
           "requested": [
             "cctv6"
           ],
-          "served": "cctv6md",
-          "detail": ""
+          "served": "byt",
+          "detail": "served byt"
         },
         {
           "status": "consistent",
@@ -44046,7 +44047,7 @@
           "detail": ""
         }
       ],
-      "verdict": "clean"
+      "verdict": "suspect"
     },
     {
       "id": "r_b905e9ef3fcff75a198e",
@@ -44306,12 +44307,12 @@
           "detail": ""
         },
         {
-          "status": "mismatch",
+          "status": "consistent",
           "requested": [
             "lnws"
           ],
-          "served": "yss",
-          "detail": "served yss"
+          "served": "lnws",
+          "detail": ""
         },
         {
           "status": "consistent",
@@ -44346,78 +44347,78 @@
           "detail": ""
         }
       ],
-      "verdict": "suspect"
+      "verdict": "clean"
     },
     {
       "id": "r_c629df4db08badc49cf6",
       "url": "http://198.204.228.26/live/cctv6hd.m3u8",
       "samples": [
         {
-          "status": "consistent",
+          "status": "unanswered",
+          "detail": "URLError",
           "requested": [
             "cctv6"
           ],
-          "served": "cctv6md",
-          "detail": ""
+          "served": null
         },
         {
-          "status": "consistent",
+          "status": "unanswered",
+          "detail": "URLError",
           "requested": [
             "cctv6"
           ],
-          "served": "cctv6md",
-          "detail": ""
+          "served": null
         },
         {
-          "status": "consistent",
+          "status": "unanswered",
+          "detail": "URLError",
           "requested": [
             "cctv6"
           ],
-          "served": "cctv6md",
-          "detail": ""
+          "served": null
         },
         {
-          "status": "consistent",
+          "status": "unanswered",
+          "detail": "URLError",
           "requested": [
             "cctv6"
           ],
-          "served": "cctv6md",
-          "detail": ""
+          "served": null
         },
         {
-          "status": "consistent",
+          "status": "unanswered",
+          "detail": "URLError",
           "requested": [
             "cctv6"
           ],
-          "served": "cctv6md",
-          "detail": ""
+          "served": null
         },
         {
-          "status": "consistent",
+          "status": "unanswered",
+          "detail": "URLError",
           "requested": [
             "cctv6"
           ],
-          "served": "cctv6md",
-          "detail": ""
+          "served": null
         },
         {
-          "status": "consistent",
+          "status": "unanswered",
+          "detail": "URLError",
           "requested": [
             "cctv6"
           ],
-          "served": "cctv6md",
-          "detail": ""
+          "served": null
         },
         {
-          "status": "consistent",
+          "status": "unanswered",
+          "detail": "URLError",
           "requested": [
             "cctv6"
           ],
-          "served": "cctv6md",
-          "detail": ""
+          "served": null
         }
       ],
-      "verdict": "clean"
+      "verdict": "unknown"
     },
     {
       "id": "r_c634fbc6ab2be20d1169",
@@ -44472,12 +44473,12 @@
           "detail": ""
         },
         {
-          "status": "consistent",
+          "status": "mismatch",
           "requested": [
             "haws"
           ],
-          "served": "haws",
-          "detail": ""
+          "served": "102",
+          "detail": "served 102"
         },
         {
           "status": "consistent",
@@ -44488,7 +44489,7 @@
           "detail": ""
         }
       ],
-      "verdict": "clean"
+      "verdict": "suspect"
     },
     {
       "id": "r_c84667efa88d8f1c28db",
@@ -44519,12 +44520,12 @@
           "detail": ""
         },
         {
-          "status": "consistent",
+          "status": "mismatch",
           "requested": [
             "qhws"
           ],
-          "served": "qhws",
-          "detail": ""
+          "served": "105",
+          "detail": "served 105"
         },
         {
           "status": "consistent",
@@ -44551,15 +44552,15 @@
           "detail": ""
         },
         {
-          "status": "consistent",
+          "status": "mismatch",
           "requested": [
             "qhws"
           ],
-          "served": "qhws",
-          "detail": ""
+          "served": "yss",
+          "detail": "served yss"
         }
       ],
-      "verdict": "clean"
+      "verdict": "suspect"
     },
     {
       "id": "r_c9e01d18720bedad54b4",
@@ -44991,13 +44992,13 @@
           "detail": ""
         },
         {
-          "status": "mismatch",
+          "status": "consistent",
           "requested": [
             "zbdq5",
             "cctv17"
           ],
-          "served": "byt",
-          "detail": "served byt"
+          "served": "cctv17",
+          "detail": ""
         },
         {
           "status": "consistent",
@@ -45009,7 +45010,7 @@
           "detail": ""
         }
       ],
-      "verdict": "suspect"
+      "verdict": "clean"
     },
     {
       "id": "r_d35ad5c622f69a713b0d",
@@ -45174,71 +45175,71 @@
       "url": "http://198.204.228.26/live/cctv1hd.m3u8",
       "samples": [
         {
-          "status": "consistent",
+          "status": "unanswered",
+          "detail": "URLError",
           "requested": [
             "cctv1"
           ],
-          "served": "cctv1md",
-          "detail": ""
+          "served": null
         },
         {
-          "status": "consistent",
+          "status": "unanswered",
+          "detail": "URLError",
           "requested": [
             "cctv1"
           ],
-          "served": "cctv1md",
-          "detail": ""
+          "served": null
         },
         {
-          "status": "consistent",
+          "status": "unanswered",
+          "detail": "URLError",
           "requested": [
             "cctv1"
           ],
-          "served": "cctv1md",
-          "detail": ""
+          "served": null
         },
         {
-          "status": "consistent",
+          "status": "unanswered",
+          "detail": "URLError",
           "requested": [
             "cctv1"
           ],
-          "served": "cctv1md",
-          "detail": ""
+          "served": null
         },
         {
-          "status": "consistent",
+          "status": "unanswered",
+          "detail": "URLError",
           "requested": [
             "cctv1"
           ],
-          "served": "cctv1md",
-          "detail": ""
+          "served": null
         },
         {
-          "status": "consistent",
+          "status": "unanswered",
+          "detail": "URLError",
           "requested": [
             "cctv1"
           ],
-          "served": "cctv1md",
-          "detail": ""
+          "served": null
         },
         {
-          "status": "consistent",
+          "status": "unanswered",
+          "detail": "URLError",
           "requested": [
             "cctv1"
           ],
-          "served": "cctv1md",
-          "detail": ""
+          "served": null
         },
         {
-          "status": "consistent",
+          "status": "unanswered",
+          "detail": "URLError",
           "requested": [
             "cctv1"
           ],
-          "served": "cctv1md",
-          "detail": ""
+          "served": null
         }
       ],
-      "verdict": "clean"
+      "verdict": "unknown"
     },
     {
       "id": "r_dd5ba1351b7589053f57",
@@ -45263,13 +45264,13 @@
           "detail": ""
         },
         {
-          "status": "consistent",
+          "status": "mismatch",
           "requested": [
             "zbdq5",
             "szws"
           ],
-          "served": "szws",
-          "detail": ""
+          "served": "mkt",
+          "detail": "served mkt"
         },
         {
           "status": "consistent",
@@ -45317,7 +45318,7 @@
           "detail": ""
         }
       ],
-      "verdict": "clean"
+      "verdict": "suspect"
     },
     {
       "id": "r_ddacef198a20390c1735",
@@ -45412,13 +45413,13 @@
           "served": null
         },
         {
-          "status": "unanswered",
-          "detail": "HTTP 423",
+          "status": "mismatch",
           "requested": [
             "1905",
             "liveoyy31h24h48ne"
           ],
-          "served": null
+          "served": "aad",
+          "detail": "served aad"
         },
         {
           "status": "unanswered",
@@ -45500,13 +45501,13 @@
           "detail": ""
         },
         {
-          "status": "mismatch",
+          "status": "consistent",
           "requested": [
             "zjws",
             "testpub"
           ],
-          "served": "byt",
-          "detail": "served byt"
+          "served": "zjws",
+          "detail": ""
         },
         {
           "status": "consistent",
@@ -45554,7 +45555,7 @@
           "detail": ""
         }
       ],
-      "verdict": "suspect"
+      "verdict": "clean"
     },
     {
       "id": "r_e07f9e2e83326802cc59",
@@ -45637,7 +45638,7 @@
             "zbdq5",
             "hnws"
           ],
-          "served": "hnws",
+          "served": "hnwsmd",
           "detail": ""
         },
         {
@@ -45646,41 +45647,74 @@
             "zbdq5",
             "hnws"
           ],
-          "served": "hnws",
+          "served": "hnwsmd",
           "detail": ""
         },
+        {
+          "status": "consistent",
+          "requested": [
+            "zbdq5",
+            "hnws"
+          ],
+          "served": "hnwsmd",
+          "detail": ""
+        },
+        {
+          "status": "consistent",
+          "requested": [
+            "zbdq5",
+            "hnws"
+          ],
+          "served": "hnwsmd",
+          "detail": ""
+        },
+        {
+          "status": "consistent",
+          "requested": [
+            "zbdq5",
+            "hnws"
+          ],
+          "served": "hnwsmd",
+          "detail": ""
+        },
+        {
+          "status": "consistent",
+          "requested": [
+            "zbdq5",
+            "hnws"
+          ],
+          "served": "hnwsmd",
+          "detail": ""
+        },
+        {
+          "status": "consistent",
+          "requested": [
+            "zbdq5",
+            "hnws"
+          ],
+          "served": "hnwsmd",
+          "detail": ""
+        },
+        {
+          "status": "consistent",
+          "requested": [
+            "zbdq5",
+            "hnws"
+          ],
+          "served": "hnwsmd",
+          "detail": ""
+        }
+      ],
+      "verdict": "clean"
+    },
+    {
+      "id": "r_e87357339a09a44d6db3",
+      "url": "http://198.204.228.26/live/cctv2hd.m3u8",
+      "samples": [
         {
           "status": "mismatch",
           "requested": [
-            "zbdq5",
-            "hnws"
-          ],
-          "served": "byt",
-          "detail": "served byt"
-        },
-        {
-          "status": "consistent",
-          "requested": [
-            "zbdq5",
-            "hnws"
-          ],
-          "served": "hnws",
-          "detail": ""
-        },
-        {
-          "status": "consistent",
-          "requested": [
-            "zbdq5",
-            "hnws"
-          ],
-          "served": "hnws",
-          "detail": ""
-        },
-        {
-          "status": "mismatch",
-          "requested": [
-            "zbdq5",
-            "hnws"
+            "cctv2"
           ],
           "served": "mkt",
           "detail": "served mkt"
@@ -45688,39 +45722,6 @@
         {
           "status": "consistent",
           "requested": [
-            "zbdq5",
-            "hnws"
-          ],
-          "served": "hnws",
-          "detail": ""
-        },
-        {
-          "status": "consistent",
-          "requested": [
-            "zbdq5",
-            "hnws"
-          ],
-          "served": "hnws",
-          "detail": ""
-        }
-      ],
-      "verdict": "suspect"
-    },
-    {
-      "id": "r_e87357339a09a44d6db3",
-      "url": "http://198.204.228.26/live/cctv2hd.m3u8",
-      "samples": [
-        {
-          "status": "consistent",
-          "requested": [
-            "cctv2"
-          ],
-          "served": "cctv2md",
-          "detail": ""
-        },
-        {
-          "status": "consistent",
-          "requested": [
             "cctv2"
           ],
           "served": "cctv2md",
@@ -45775,7 +45776,7 @@
           "detail": ""
         }
       ],
-      "verdict": "clean"
+      "verdict": "suspect"
     },
     {
       "id": "r_e880a13dccac98a17ca7",
@@ -46035,14 +46036,6 @@
           "detail": ""
         },
         {
-          "status": "mismatch",
-          "requested": [
-            "cctv9"
-          ],
-          "served": "mkt",
-          "detail": "served mkt"
-        },
-        {
           "status": "consistent",
           "requested": [
             "cctv9"
@@ -46059,12 +46052,20 @@
           "detail": ""
         },
         {
-          "status": "mismatch",
+          "status": "consistent",
           "requested": [
             "cctv9"
           ],
-          "served": "mkt",
-          "detail": "served mkt"
+          "served": "cctv9md",
+          "detail": ""
+        },
+        {
+          "status": "consistent",
+          "requested": [
+            "cctv9"
+          ],
+          "served": "cctv9md",
+          "detail": ""
         },
         {
           "status": "consistent",
@@ -46075,20 +46076,20 @@
           "detail": ""
         }
       ],
-      "verdict": "suspect"
+      "verdict": "clean"
     },
     {
       "id": "r_f6dc6bd57908d8fbfc48",
       "url": "http://38.75.136.137:98/gslb/dsdqbv/cctv10hd.m3u8?auth=test20251009",
       "samples": [
         {
-          "status": "consistent",
+          "status": "mismatch",
           "requested": [
             "cctv10",
             "test20251009"
           ],
-          "served": "cctv10md",
-          "detail": ""
+          "served": "105",
+          "detail": "served 105"
         },
         {
           "status": "consistent",
@@ -46118,13 +46119,13 @@
           "detail": ""
         },
         {
-          "status": "consistent",
+          "status": "mismatch",
           "requested": [
             "cctv10",
             "test20251009"
           ],
-          "served": "cctv10md",
-          "detail": ""
+          "served": "102",
+          "detail": "served 102"
         },
         {
           "status": "consistent",
@@ -46154,7 +46155,7 @@
           "detail": ""
         }
       ],
-      "verdict": "clean"
+      "verdict": "suspect"
     },
     {
       "id": "r_fb61b2ac166286cbc341",
@@ -46236,7 +46237,7 @@
           "requested": [
             "cctv4"
           ],
-          "served": "cctv4",
+          "served": "cctv4md",
           "detail": ""
         },
         {
@@ -46244,7 +46245,7 @@
           "requested": [
             "cctv4"
           ],
-          "served": "cctv4",
+          "served": "cctv4md",
           "detail": ""
         },
         {
@@ -46252,7 +46253,7 @@
           "requested": [
             "cctv4"
           ],
-          "served": "cctv4",
+          "served": "cctv4md",
           "detail": ""
         },
         {
@@ -46260,7 +46261,7 @@
           "requested": [
             "cctv4"
           ],
-          "served": "cctv4",
+          "served": "cctv4md",
           "detail": ""
         },
         {
@@ -46268,7 +46269,7 @@
           "requested": [
             "cctv4"
           ],
-          "served": "cctv4",
+          "served": "cctv4md",
           "detail": ""
         },
         {
@@ -46276,7 +46277,7 @@
           "requested": [
             "cctv4"
           ],
-          "served": "cctv4",
+          "served": "cctv4md",
           "detail": ""
         },
         {
@@ -46284,7 +46285,7 @@
           "requested": [
             "cctv4"
           ],
-          "served": "cctv4",
+          "served": "cctv4md",
           "detail": ""
         },
         {
@@ -46292,7 +46293,7 @@
           "requested": [
             "cctv4"
           ],
-          "served": "cctv4",
+          "served": "cctv4md",
           "detail": ""
         }
       ],
@@ -46343,12 +46344,12 @@
           "detail": ""
         },
         {
-          "status": "consistent",
+          "status": "mismatch",
           "requested": [
             "snws"
           ],
-          "served": "snws",
-          "detail": ""
+          "served": "mkt",
+          "detail": "served mkt"
         },
         {
           "status": "consistent",
@@ -46367,7 +46368,7 @@
           "detail": ""
         }
       ],
-      "verdict": "clean"
+      "verdict": "suspect"
     },
     {
       "id": "r_fe9847e8211c9bcbdbe0",
@@ -46401,13 +46402,13 @@
           "detail": ""
         },
         {
-          "status": "consistent",
+          "status": "mismatch",
           "requested": [
             "lnws",
             "testpub"
           ],
-          "served": "lnws",
-          "detail": ""
+          "served": "102",
+          "detail": "served 102"
         },
         {
           "status": "consistent",
@@ -46446,7 +46447,7 @@
           "detail": ""
         }
       ],
-      "verdict": "clean"
+      "verdict": "suspect"
     },
     {
       "id": "r_feef87baa4b4285b802e",
@@ -46493,12 +46494,12 @@
           "detail": ""
         },
         {
-          "status": "mismatch",
+          "status": "consistent",
           "requested": [
             "cctv7"
           ],
-          "served": "byt",
-          "detail": "served byt"
+          "served": "cctv7md",
+          "detail": ""
         },
         {
           "status": "consistent",
@@ -46517,7 +46518,7 @@
           "detail": ""
         }
       ],
-      "verdict": "suspect"
+      "verdict": "clean"
     }
   ]
 }

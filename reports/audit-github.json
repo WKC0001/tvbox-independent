@@ -1,372 +1,394 @@
 {
   "network": "github",
-  "checked_at": 1796705616,
+  "checked_at": 1796752654,
   "sites": [],
   "routes": [
     {
-      "id": "r_582c7cf609a6aa167c9d",
+      "id": "r_d897727c5c7f135005fe",
       "ok": true,
       "level": [
         "media-segment"
       ],
-      "ms": 1366,
+      "ms": 1242,
       "decode_tested": false
     },
     {
-      "id": "r_f7665900c95ce413f781",
+      "id": "r_8b1820513b66340e194c",
       "ok": true,
       "level": [
         "media-segment"
       ],
-      "ms": 504,
+      "ms": 374,
       "decode_tested": false
     },
     {
-      "id": "r_0f5a62561c5516a3eb42",
+      "id": "r_2b7441b255d637e08f59",
       "ok": true,
       "level": [
         "media-segment"
       ],
-      "ms": 447,
+      "ms": 1316,
       "decode_tested": false
     },
     {
-      "id": "r_32d7e3cf9e962ec81fab",
+      "id": "r_c9496475727714e7a3f8",
       "ok": true,
       "level": [
         "media-segment"
       ],
-      "ms": 479,
+      "ms": 416,
       "decode_tested": false
     },
     {
-      "id": "r_75c94b233cb38730c558",
+      "id": "r_1b052a2de6e9daf82ab9",
       "ok": true,
       "level": [
         "media-segment"
       ],
-      "ms": 1753,
+      "ms": 381,
       "decode_tested": false
     },
     {
-      "id": "r_f45b6a1eb7a6bb80ec28",
+      "id": "r_0b1f599b5908989d2952",
       "ok": true,
       "level": [
         "media-segment"
       ],
-      "ms": 472,
+      "ms": 451,
       "decode_tested": false
     },
     {
-      "id": "r_65dcbf96f4bf8de73daf",
+      "id": "r_e136ab2140cca624955b",
+      "ok": true,
+      "level": [
+        "master",
+        "media-bytes"
+      ],
+      "ms": 5499,
+      "decode_tested": false
+    },
+    {
+      "id": "r_a0e582d6d5b9cdca8e6b",
       "ok": true,
       "level": [
         "media-segment"
       ],
-      "ms": 1673,
+      "ms": 1672,
       "decode_tested": false
     },
     {
-      "id": "r_b75329a9dcabbc17e46d",
-      "ok": true,
-      "level": [
-        "media-segment"
-      ],
-      "ms": 421,
-      "decode_tested": false
-    },
-    {
-      "id": "r_a3be980f1748e1a25387",
-      "ok": true,
-      "level": [
-        "media-segment"
-      ],
-      "ms": 484,
-      "decode_tested": false
-    },
-    {
-      "id": "r_0f14bb6e60cfa5dcc2e0",
+      "id": "r_5a4849e8ae36e84f7d34",
       "ok": true,
       "level": [
         "master",
         "media-segment"
       ],
-      "ms": 971,
+      "ms": 1544,
       "decode_tested": false
     },
     {
-      "id": "r_4caf3997b273503c5dd6",
-      "ok": true,
-      "level": [
-        "media-segment"
-      ],
-      "ms": 4563,
-      "decode_tested": false
-    },
-    {
-      "id": "r_e85f40cd0b83fa6edd9c",
+      "id": "r_cdda008563c450c294e1",
       "ok": true,
       "level": [
         "master",
         "media-segment"
       ],
-      "ms": 1127,
+      "ms": 395,
       "decode_tested": false
     },
     {
-      "id": "r_7d2acd85d7643ebff73b",
+      "id": "r_189c74acb8a39ff8d490",
       "ok": true,
       "level": [
         "media-segment"
       ],
-      "ms": 1386,
+      "ms": 1265,
       "decode_tested": false
     },
     {
-      "id": "r_a46f4978ecfe16332e27",
-      "ok": false,
-      "reason": "HTTP success without recognizable media bytes",
-      "decode_tested": false
-    },
-    {
-      "id": "r_74000d4f08e4744070ac",
+      "id": "r_37b58ab04af49ed3d52e",
       "ok": true,
       "level": [
+        "master",
+        "initialization",
         "media-segment"
       ],
-      "ms": 1744,
+      "ms": 1467,
       "decode_tested": false
     },
     {
-      "id": "r_19affacab04494867aa2",
-      "ok": true,
-      "level": [
-        "media-segment"
-      ],
-      "ms": 12815,
-      "decode_tested": false
-    },
-    {
-      "id": "r_06a734332258f6c7c7b0",
+      "id": "r_bf87dd8ced0aa2f497d5",
       "ok": true,
       "level": [
         "master",
         "media-segment"
       ],
-      "ms": 5279,
+      "ms": 1305,
       "decode_tested": false
     },
     {
-      "id": "r_b615bd9bb1d4aae9e760",
+      "id": "r_219a2c0ad35ccd5d0b66",
+      "ok": true,
+      "level": [
+        "media-segment"
+      ],
+      "ms": 582,
+      "decode_tested": false
+    },
+    {
+      "id": "r_df74217be71c4a3f694b",
       "ok": true,
       "level": [
         "master",
         "media-segment"
       ],
-      "ms": 5361,
+      "ms": 3418,
       "decode_tested": false
     },
     {
-      "id": "r_4274b89becbc4e931c05",
-      "ok": true,
-      "level": [
-        "media-segment"
-      ],
-      "ms": 3355,
-      "decode_tested": false
-    },
-    {
-      "id": "r_1713cc0b68748391ce5b",
-      "ok": true,
-      "level": [
-        "media-segment"
-      ],
-      "ms": 5060,
-      "decode_tested": false
-    },
-    {
-      "id": "r_79d5672c0e01460c1faf",
-      "ok": true,
-      "level": [
-        "media-segment"
-      ],
-      "ms": 2571,
-      "decode_tested": false
-    },
-    {
-      "id": "r_9887dd8ae51397e2cf5f",
-      "ok": true,
-      "level": [
-        "media-segment"
-      ],
-      "ms": 2798,
-      "decode_tested": false
-    },
-    {
-      "id": "r_a5257cd1a65009a14180",
-      "ok": false,
-      "reason": "timed out",
-      "decode_tested": false
-    },
-    {
-      "id": "r_8eea8e046363ad8fa183",
-      "ok": false,
-      "reason": "timed out",
-      "decode_tested": false
-    },
-    {
-      "id": "r_ee7c7def2b1e96fe4848",
-      "ok": false,
-      "reason": "timed out",
-      "decode_tested": false
-    },
-    {
-      "id": "r_c0b5a1a8a3c141e03278",
-      "ok": true,
-      "level": [
-        "media-segment"
-      ],
-      "ms": 1640,
-      "decode_tested": false
-    },
-    {
-      "id": "r_5fb965423351402852ed",
-      "ok": true,
-      "level": [
-        "media-segment"
-      ],
-      "ms": 1415,
-      "decode_tested": false
-    },
-    {
-      "id": "r_9ed2f02bd449b9ce7db9",
-      "ok": false,
-      "reason": "The read operation timed out",
-      "decode_tested": false
-    },
-    {
-      "id": "r_d834139d0ef060b596a0",
-      "ok": true,
-      "level": [
-        "media-segment"
-      ],
-      "ms": 4052,
-      "decode_tested": false
-    },
-    {
-      "id": "r_4b7785e2bd30e40c2b99",
-      "ok": true,
-      "level": [
-        "master",
-        "media-segment"
-      ],
-      "ms": 10389,
-      "decode_tested": false
-    },
-    {
-      "id": "r_ed536f0de776c270ed33",
-      "ok": true,
-      "level": [
-        "media-segment"
-      ],
-      "ms": 4586,
-      "decode_tested": false
-    },
-    {
-      "id": "r_ecf79c13e1e3f3d4c7d2",
-      "ok": false,
-      "reason": "<urlopen error timed out>",
-      "decode_tested": false
-    },
-    {
-      "id": "r_11d2bb180e0d5bc5a954",
-      "ok": true,
-      "level": [
-        "media-segment"
-      ],
-      "ms": 4332,
-      "decode_tested": false
-    },
-    {
-      "id": "r_017a5373c24c88bc0ef7",
-      "ok": true,
-      "level": [
-        "media-segment"
-      ],
-      "ms": 3526,
-      "decode_tested": false
-    },
-    {
-      "id": "r_9b446d05c8c931a7de52",
-      "ok": true,
-      "level": [
-        "media-segment"
-      ],
-      "ms": 3343,
-      "decode_tested": false
-    },
-    {
-      "id": "r_6dc4870cbc3fda4095f2",
-      "ok": true,
-      "level": [
-        "media-segment"
-      ],
-      "ms": 3138,
-      "decode_tested": false
-    },
-    {
-      "id": "r_a453eccd3a96ea2a254d",
-      "ok": true,
-      "level": [
-        "media-segment"
-      ],
-      "ms": 1428,
-      "decode_tested": false
-    },
-    {
-      "id": "r_d86385ce7924bc6d904e",
+      "id": "r_c542c6475d03ea6d5775",
       "ok": false,
       "reason": "<urlopen error [Errno 111] Connection refused>",
       "decode_tested": false
     },
     {
-      "id": "r_de333e1a19f8eac1206c",
+      "id": "r_ec9d8a320f6396f0a29c",
       "ok": true,
       "level": [
         "media-segment"
       ],
-      "ms": 605,
+      "ms": 2942,
       "decode_tested": false
     },
     {
-      "id": "r_7cebf8d625f898001c76",
+      "id": "r_f036d1dd10a365b3e229",
+      "ok": true,
+      "level": [
+        "media-segment"
+      ],
+      "ms": 2588,
+      "decode_tested": false
+    },
+    {
+      "id": "r_43f58e18d7b706f4247c",
+      "ok": true,
+      "level": [
+        "media-segment"
+      ],
+      "ms": 2454,
+      "decode_tested": false
+    },
+    {
+      "id": "r_ece69a00fc083ffa02c2",
+      "ok": true,
+      "level": [
+        "media-segment"
+      ],
+      "ms": 2959,
+      "decode_tested": false
+    },
+    {
+      "id": "r_cd82da9a18fae5ef8033",
+      "ok": true,
+      "level": [
+        "media-segment"
+      ],
+      "ms": 1849,
+      "decode_tested": false
+    },
+    {
+      "id": "r_81bc401311c34b23d378",
+      "ok": true,
+      "level": [
+        "media-segment"
+      ],
+      "ms": 8205,
+      "decode_tested": false
+    },
+    {
+      "id": "r_6623406d30e38ea9f521",
+      "ok": true,
+      "level": [
+        "media-segment"
+      ],
+      "ms": 9246,
+      "decode_tested": false
+    },
+    {
+      "id": "r_0f0d604bd328677e7b5d",
+      "ok": true,
+      "level": [
+        "media-segment"
+      ],
+      "ms": 7822,
+      "decode_tested": false
+    },
+    {
+      "id": "r_10568d30b4a05d9acb4a",
+      "ok": true,
+      "level": [
+        "media-segment"
+      ],
+      "ms": 246,
+      "decode_tested": false
+    },
+    {
+      "id": "r_dcb1dc4dbf439a7db940",
       "ok": false,
-      "reason": "invalid HLS media segment",
+      "reason": "<urlopen error [SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1035)>",
       "decode_tested": false
     },
     {
-      "id": "r_cc2f7c56262a7eb85cfd",
+      "id": "r_a5b58ff76d82f519f182",
       "ok": true,
       "level": [
         "media-segment"
       ],
-      "ms": 4640,
+      "ms": 1469,
       "decode_tested": false
     },
     {
-      "id": "r_0f65c7cb074dc1bb366a",
+      "id": "r_f12655675b0f402104f0",
+      "ok": false,
+      "reason": "HTTP Error 404: Not Found",
+      "decode_tested": false
+    },
+    {
+      "id": "r_8d8671ab609ea7450186",
       "ok": true,
       "level": [
         "media-segment"
       ],
-      "ms": 1763,
+      "ms": 3776,
+      "decode_tested": false
+    },
+    {
+      "id": "r_9db617580abde2f47c64",
+      "ok": true,
+      "level": [
+        "media-segment"
+      ],
+      "ms": 2213,
+      "decode_tested": false
+    },
+    {
+      "id": "r_fde55685501c69b0eb59",
+      "ok": true,
+      "level": [
+        "media-segment"
+      ],
+      "ms": 2169,
+      "decode_tested": false
+    },
+    {
+      "id": "r_7cfa8066cd13ba936557",
+      "ok": true,
+      "level": [
+        "master",
+        "media-segment"
+      ],
+      "ms": 12519,
+      "decode_tested": false
+    },
+    {
+      "id": "r_95d53890d59173dd606e",
+      "ok": true,
+      "level": [
+        "master",
+        "media-segment"
+      ],
+      "ms": 6408,
+      "decode_tested": false
+    },
+    {
+      "id": "r_9a48b17152bb254b00d2",
+      "ok": true,
+      "level": [
+        "media-segment"
+      ],
+      "ms": 661,
+      "decode_tested": false
+    },
+    {
+      "id": "r_c59bafefa6e75d2a3a17",
+      "ok": true,
+      "level": [
+        "media-segment"
+      ],
+      "ms": 3647,
+      "decode_tested": false
+    },
+    {
+      "id": "r_2b1b3477c38b594605b1",
+      "ok": true,
+      "level": [
+        "media-segment"
+      ],
+      "ms": 2150,
+      "decode_tested": false
+    },
+    {
+      "id": "r_3b655a5b6efd25a6db26",
+      "ok": true,
+      "level": [
+        "media-segment"
+      ],
+      "ms": 1354,
+      "decode_tested": false
+    },
+    {
+      "id": "r_b2e278d427923cdf583f",
+      "ok": true,
+      "level": [
+        "master",
+        "media-segment"
+      ],
+      "ms": 1534,
+      "decode_tested": false
+    },
+    {
+      "id": "r_c8216a0789a4aef8cee4",
+      "ok": true,
+      "level": [
+        "master",
+        "media-segment"
+      ],
+      "ms": 3361,
+      "decode_tested": false
+    },
+    {
+      "id": "r_a1df349a58c7a4ecb190",
+      "ok": true,
+      "level": [
+        "master",
+        "media-segment"
+      ],
+      "ms": 1095,
+      "decode_tested": false
+    },
+    {
+      "id": "r_d00b782a844b78f5ff50",
+      "ok": true,
+      "level": [
+        "media-segment"
+      ],
+      "ms": 1235,
+      "decode_tested": false
+    },
+    {
+      "id": "r_1500aa7c5e38c0da8a31",
+      "ok": true,
+      "level": [
+        "media-segment"
+      ],
+      "ms": 2463,
       "decode_tested": false
     }
   ],
   "anomaly": {
     "flag": false,
-    "healthy_now": 1901,
-    "healthy_prev": 1897,
-    "drop": -0.002
+    "healthy_now": 1903,
+    "healthy_prev": 1901,
+    "drop": -0.001
   }
 }

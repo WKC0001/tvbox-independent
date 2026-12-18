@@ -16,7 +16,7 @@
     },
     "github": {
       "id": "cms_dbzytv",
-      "checked_at": 1797458841,
+      "checked_at": 1797634534,
       "accepted": false,
       "name": "豆瓣 | 采集",
       "reason": "<urlopen error [Errno -2] Name or service not known>"
@@ -39,7 +39,7 @@
     },
     "github": {
       "id": "cms_apiniuniuzyme",
-      "checked_at": 1797458841,
+      "checked_at": 1797634534,
       "accepted": false,
       "name": "牛牛 | 采集",
       "reason": "CMS response was not JSON after 3 attempts: Expecting value: line 1 column 1 (char 0)"
@@ -62,7 +62,7 @@
     },
     "github": {
       "id": "cms_zuidazyme",
-      "checked_at": 1797458841,
+      "checked_at": 1797634534,
       "accepted": false,
       "name": "最大 | 采集",
       "reason": "Search ignored nonmatching keyword"
@@ -502,11 +502,11 @@
     },
     "github": {
       "id": "cms_wwwmdzyapicom",
-      "checked_at": 1797458841,
+      "checked_at": 1797634534,
       "accepted": true,
       "name": "魔都 | 采集",
       "api": "https://www.mdzyapi.com/api.php/provide/vod/",
-      "latency_ms": 516,
+      "latency_ms": 436,
       "types": {
         "1": {
           "name": "国产动漫",
@@ -650,7 +650,12 @@
         }
       },
       "media_hosts": [
+        "play.modujx10.com",
         "play.modujx11.com",
+        "play.modujx12.com",
+        "play.modujx13.com",
+        "play.modujx14.com",
+        "play.modujx15.com",
         "play.modujx16.com",
         "play.modujx17.com"
       ],
@@ -693,27 +698,27 @@
       ],
       "safe_sample_count": 80,
       "blocked_item_count": 0,
-      "sample_title": "溺爱男友养成法 ～从性关系到成为本命女孩的故事～",
+      "sample_title": "黑帮恋事多",
       "media_checks": [
         {
-          "url": "https://play.modujx17.com/20260930/DQUPyQtX/index.m3u8",
+          "url": "https://play.modujx17.com/20261031/ES0wqwG7/index.m3u8",
           "ok": true,
           "level": [
             "master",
             "media-segment"
           ],
-          "ms": 1267,
+          "ms": 1516,
           "decode_tested": false
         }
       ],
       "verification": "metadata + exact search + details + HLS media bytes; not exhaustive visual review",
       "last_success": {
         "id": "cms_wwwmdzyapicom",
-        "checked_at": 1797458841,
+        "checked_at": 1797634534,
         "accepted": true,
         "name": "魔都 | 采集",
         "api": "https://www.mdzyapi.com/api.php/provide/vod/",
-        "latency_ms": 516,
+        "latency_ms": 436,
         "types": {
           "1": {
             "name": "国产动漫",
@@ -857,7 +862,12 @@
           }
         },
         "media_hosts": [
+          "play.modujx10.com",
           "play.modujx11.com",
+          "play.modujx12.com",
+          "play.modujx13.com",
+          "play.modujx14.com",
+          "play.modujx15.com",
           "play.modujx16.com",
           "play.modujx17.com"
         ],
@@ -900,16 +910,16 @@
         ],
         "safe_sample_count": 80,
         "blocked_item_count": 0,
-        "sample_title": "溺爱男友养成法 ～从性关系到成为本命女孩的故事～",
+        "sample_title": "黑帮恋事多",
         "media_checks": [
           {
-            "url": "https://play.modujx17.com/20260930/DQUPyQtX/index.m3u8",
+            "url": "https://play.modujx17.com/20261031/ES0wqwG7/index.m3u8",
             "ok": true,
             "level": [
               "master",
               "media-segment"
             ],
-            "ms": 1267,
+            "ms": 1516,
             "decode_tested": false
           }
         ],
@@ -1105,7 +1115,7 @@
     },
     "github": {
       "id": "cms_p2100net",
-      "checked_at": 1797458842,
+      "checked_at": 1797634536,
       "accepted": false,
       "name": "飘零 ⚠勿信广告",
       "reason": "HTTP Error 403: Forbidden"
@@ -1597,7 +1607,7 @@
     },
     "github": {
       "id": "cms_haohuazycom",
-      "checked_at": 1797458842,
+      "checked_at": 1797634536,
       "accepted": false,
       "name": "豪华 | 采集",
       "reason": "Media sample failed: Remote end closed connection without response",
@@ -2320,7 +2330,7 @@
     },
     "github": {
       "id": "cms_huyazynet",
-      "checked_at": 1797458844,
+      "checked_at": 1797634538,
       "accepted": false,
       "name": "虎牙 | 采集",
       "reason": "Media sample failed: Remote end closed connection without response",
@@ -2566,7 +2576,7 @@
     },
     "github": {
       "id": "cms_cjyayazynet",
-      "checked_at": 1797458845,
+      "checked_at": 1797634539,
       "accepted": false,
       "name": "鸭鸭 | 采集",
       "reason": "CMS response was not JSON after 3 attempts: Expecting value: line 1 column 1 (char 0)"
@@ -3084,7 +3094,7 @@
     },
     "github": {
       "id": "cms_360zycom",
-      "checked_at": 1797458849,
+      "checked_at": 1797634542,
       "accepted": false,
       "name": "360 ⚠勿信广告",
       "reason": "Media sample failed: invalid HLS media segment",
@@ -3374,7 +3384,7 @@
     },
     "github": {
       "id": "cms_apiwujinapinet",
-      "checked_at": 1797458853,
+      "checked_at": 1797634546,
       "accepted": false,
       "name": "无尽 | 采集",
       "reason": "Search ignored nonmatching keyword"
@@ -3834,11 +3844,11 @@
     },
     "github": {
       "id": "cms_jyzyapicom",
-      "checked_at": 1797458853,
+      "checked_at": 1797634547,
       "accepted": true,
       "name": "金鹰 | 采集",
       "api": "https://jyzyapi.com/api.php/provide/vod/",
-      "latency_ms": 219,
+      "latency_ms": 173,
       "types": {
         "1": {
           "name": "电视剧",
@@ -4037,29 +4047,29 @@
           "type_name": "AI漫剧"
         }
       ],
-      "safe_sample_count": 56,
-      "blocked_item_count": 5,
-      "sample_title": "转生成为魔剑了第二季",
+      "safe_sample_count": 60,
+      "blocked_item_count": 1,
+      "sample_title": "梦响年代",
       "media_checks": [
         {
-          "url": "https://hd.kuktxu.com/play/aADmLzle/index.m3u8",
+          "url": "https://hd.kuktxu.com/play/azpq2KZd/index.m3u8",
           "ok": true,
           "level": [
             "aes128-key",
             "encrypted-segment"
           ],
-          "ms": 2576,
+          "ms": 2945,
           "decode_tested": false
         }
       ],
       "verification": "metadata + exact search + details + HLS media bytes; not exhaustive visual review",
       "last_success": {
         "id": "cms_jyzyapicom",
-        "checked_at": 1797458853,
+        "checked_at": 1797634547,
         "accepted": true,
         "name": "金鹰 | 采集",
         "api": "https://jyzyapi.com/api.php/provide/vod/",
-        "latency_ms": 219,
+        "latency_ms": 173,
         "types": {
           "1": {
             "name": "电视剧",
@@ -4258,18 +4268,18 @@
             "type_name": "AI漫剧"
           }
         ],
-        "safe_sample_count": 56,
-        "blocked_item_count": 5,
-        "sample_title": "转生成为魔剑了第二季",
+        "safe_sample_count": 60,
+        "blocked_item_count": 1,
+        "sample_title": "梦响年代",
         "media_checks": [
           {
-            "url": "https://hd.kuktxu.com/play/aADmLzle/index.m3u8",
+            "url": "https://hd.kuktxu.com/play/azpq2KZd/index.m3u8",
             "ok": true,
             "level": [
               "aes128-key",
               "encrypted-segment"
             ],
-            "ms": 2576,
+            "ms": 2945,
             "decode_tested": false
           }
         ],
@@ -4294,7 +4304,7 @@
     },
     "github": {
       "id": "cms_suoniapicom",
-      "checked_at": 1797458854,
+      "checked_at": 1797634548,
       "accepted": false,
       "name": "索尼 | 采集 ",
       "reason": "CMS response was not JSON after 3 attempts: Expecting value: line 1 column 1 (char 0)"
@@ -4786,7 +4796,7 @@
     },
     "github": {
       "id": "cms_apixinlangapicom",
-      "checked_at": 1797458856,
+      "checked_at": 1797634549,
       "accepted": false,
       "name": "新浪资源(切)",
       "reason": "Media sample failed: Remote end closed connection without response",
@@ -5047,7 +5057,7 @@
     },
     "github": {
       "id": "cms_tyyszycom",
-      "checked_at": 1797458858,
+      "checked_at": 1797634552,
       "accepted": false,
       "name": "影视 | 天涯",
       "reason": "CMS response was not JSON after 3 attempts: Expecting value: line 1 column 1 (char 0)"
@@ -5070,7 +5080,7 @@
     },
     "github": {
       "id": "cms_1542191172329981",
-      "checked_at": 1797458862,
+      "checked_at": 1797634555,
       "accepted": false,
       "name": "影视 | 建安",
       "reason": "Search ignored nonmatching keyword"
@@ -5600,7 +5610,7 @@
     },
     "github": {
       "id": "cms_bfzyapicom",
-      "checked_at": 1797458864,
+      "checked_at": 1797634557,
       "accepted": false,
       "name": "暴風 ⚠勿信广告",
       "reason": "Search ignored nonmatching keyword",
@@ -6288,11 +6298,11 @@
     },
     "github": {
       "id": "cms_wwwhongniuzy2com",
-      "checked_at": 1797458866,
+      "checked_at": 1797634559,
       "accepted": true,
       "name": "红牛资源(切)",
       "api": "https://www.hongniuzy2.com/api.php/provide/vod/",
-      "latency_ms": 198,
+      "latency_ms": 151,
       "types": {
         "1": {
           "name": "电影",
@@ -6476,29 +6486,29 @@
           "type_name": "AI漫剧"
         }
       ],
-      "safe_sample_count": 57,
-      "blocked_item_count": 5,
-      "sample_title": "转生成为魔剑了第二季",
+      "safe_sample_count": 61,
+      "blocked_item_count": 1,
+      "sample_title": "梦响年代",
       "media_checks": [
         {
-          "url": "https://hn.bfvvs.com/play/axkl0ABe/index.m3u8",
+          "url": "https://hn.bfvvs.com/play/dwpnYm1e/index.m3u8",
           "ok": true,
           "level": [
             "aes128-key",
             "encrypted-segment"
           ],
-          "ms": 3267,
+          "ms": 3928,
           "decode_tested": false
         }
       ],
       "verification": "metadata + exact search + details + HLS media bytes; not exhaustive visual review",
       "last_success": {
         "id": "cms_wwwhongniuzy2com",
-        "checked_at": 1797458866,
+        "checked_at": 1797634559,
         "accepted": true,
         "name": "红牛资源(切)",
         "api": "https://www.hongniuzy2.com/api.php/provide/vod/",
-        "latency_ms": 198,
+        "latency_ms": 151,
         "types": {
           "1": {
             "name": "电影",
@@ -6682,18 +6692,18 @@
             "type_name": "AI漫剧"
           }
         ],
-        "safe_sample_count": 57,
-        "blocked_item_count": 5,
-        "sample_title": "转生成为魔剑了第二季",
+        "safe_sample_count": 61,
+        "blocked_item_count": 1,
+        "sample_title": "梦响年代",
         "media_checks": [
           {
-            "url": "https://hn.bfvvs.com/play/axkl0ABe/index.m3u8",
+            "url": "https://hn.bfvvs.com/play/dwpnYm1e/index.m3u8",
             "ok": true,
             "level": [
               "aes128-key",
               "encrypted-segment"
             ],
-            "ms": 3267,
+            "ms": 3928,
             "decode_tested": false
           }
         ],
@@ -6718,7 +6728,7 @@
     },
     "github": {
       "id": "cms_sdzyapicom",
-      "checked_at": 1797458869,
+      "checked_at": 1797634561,
       "accepted": false,
       "name": "闪电资源(切)",
       "reason": "CMS response was not JSON after 3 attempts: Expecting value: line 1 column 1 (char 0)"
@@ -7070,7 +7080,7 @@
     },
     "github": {
       "id": "cms_cjffzyapicom",
-      "checked_at": 1797458872,
+      "checked_at": 1797634565,
       "accepted": false,
       "name": "非凡 ⚠勿信广告",
       "reason": "Media sample failed: HTTP Error 403: Forbidden",
@@ -7963,10 +7973,10 @@
     },
     "github": {
       "id": "cms_jszyapicom",
-      "checked_at": 1797458872,
+      "checked_at": 1797634565,
       "accepted": false,
       "name": "影视 | 极速[直连]",
-      "reason": "HTTP Error 403: Forbidden",
+      "reason": "Media sample failed: Remote end closed connection without response",
       "last_success": {
         "id": "cms_jszyapicom",
         "checked_at": 1794694304,
@@ -8224,7 +8234,7 @@
     },
     "github": {
       "id": "cms_apiapibdzycom",
-      "checked_at": 1797458872,
+      "checked_at": 1797634569,
       "accepted": false,
       "name": "百度",
       "reason": "Media sample failed: HTTP Error 403: Forbidden"
@@ -8902,7 +8912,7 @@
     },
     "github": {
       "id": "cms_apiguangsuapicom",
-      "checked_at": 1797458877,
+      "checked_at": 1797634571,
       "accepted": false,
       "name": "光速资源(切)",
       "reason": "Media sample failed: Remote end closed connection without response",
@@ -9588,7 +9598,7 @@
     },
     "github": {
       "id": "cms_cjlziapicom",
-      "checked_at": 1797458877,
+      "checked_at": 1797634572,
       "accepted": false,
       "name": "量子 ⚠勿信广告",
       "reason": "Search ignored nonmatching keyword",
@@ -11221,7 +11231,7 @@
     },
     "github": {
       "id": "cms_caijidyttzyapicom",
-      "checked_at": 1797458882,
+      "checked_at": 1797634578,
       "accepted": false,
       "name": "天堂 ⚠勿信广告",
       "reason": "Media sample failed: HTTP Error 403: Forbidden",
@@ -11412,7 +11422,7 @@
     },
     "github": {
       "id": "cms_mtzyme",
-      "checked_at": 1797458883,
+      "checked_at": 1797634579,
       "accepted": false,
       "name": "茅台 | 采集",
       "reason": "<urlopen error [SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1035)>"

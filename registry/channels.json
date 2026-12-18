@@ -3,8 +3,8 @@
     "id": "tv_6dfa67ba53cc1cafa4f3",
     "name": "CCTV-1",
     "group": "央视及教育",
-    "epg_id": "545932",
-    "epg_source": "xmltv:epg.pw",
+    "epg_id": "CCTV1",
+    "epg_source": "diyp:51zmt",
     "logo": "https://www.xn--rgv465a.top/tvlogo/CCTV-1.png",
     "identity_status": "directory-name-match",
     "aliases": [
@@ -23,15 +23,15 @@
     ],
     "directory_id": "CCTV1.cn",
     "country": "CN",
-    "epg_served_name": "CCTV-1 综合",
-    "epg_checked_at": 1795831426
+    "epg_served_name": "CCTV-1综合",
+    "epg_checked_at": 1797634739
   },
   {
     "id": "tv_652495b046ace45121d0",
     "name": "CCTV-3",
     "group": "央视及教育",
-    "epg_id": "545934",
-    "epg_source": "xmltv:epg.pw",
+    "epg_id": "CCTV3",
+    "epg_source": "diyp:51zmt",
     "logo": "https://www.xn--rgv465a.top/tvlogo/CCTV-3.png",
     "identity_status": "directory-name-match",
     "aliases": [
@@ -45,15 +45,15 @@
     ],
     "directory_id": "CCTV3.cn",
     "country": "CN",
-    "epg_served_name": "CCTV-3 综艺",
-    "epg_checked_at": 1795831426
+    "epg_served_name": "CCTV-3综艺",
+    "epg_checked_at": 1797634739
   },
   {
     "id": "tv_09768f60670c551cd24f",
     "name": "CCTV-2",
     "group": "央视及教育",
-    "epg_id": "545933",
-    "epg_source": "xmltv:epg.pw",
+    "epg_id": "CCTV2",
+    "epg_source": "diyp:51zmt",
     "logo": "https://www.xn--rgv465a.top/tvlogo/CCTV-2.png",
     "identity_status": "directory-name-match",
     "aliases": [
@@ -68,15 +68,15 @@
     ],
     "directory_id": "CCTV2.cn",
     "country": "CN",
-    "epg_served_name": "CCTV-2 财经",
-    "epg_checked_at": 1795831426
+    "epg_served_name": "CCTV-2财经",
+    "epg_checked_at": 1797634739
   },
   {
     "id": "tv_77df6ef0ec0ddad4d4bc",
     "name": "CCTV-4",
     "group": "央视及教育",
-    "epg_id": "539751",
-    "epg_source": "xmltv:epg.pw",
+    "epg_id": "CCTV4",
+    "epg_source": "diyp:51zmt",
     "logo": "https://www.xn--rgv465a.top/tvlogo/CCTV-4.png",
     "identity_status": "imported-needs-review",
     "aliases": [
@@ -86,15 +86,15 @@
       "r_fbe4600f2a1ff54605b4",
       "r_b318b28d7b1771c61cb3"
     ],
-    "epg_served_name": "CCTV4美洲",
-    "epg_checked_at": 1795831426
+    "epg_served_name": "CCTV-4中文国际",
+    "epg_checked_at": 1797634739
   },
   {
     "id": "tv_3dd45b63d5a7e2020344",
     "name": "CCTV-5",
     "group": "央视及教育",
-    "epg_id": "545936",
-    "epg_source": "xmltv:epg.pw",
+    "epg_id": "CCTV5",
+    "epg_source": "diyp:51zmt",
     "logo": "https://www.xn--rgv465a.top/tvlogo/CCTV-5.png",
     "identity_status": "directory-name-match",
     "aliases": [
@@ -106,15 +106,15 @@
     ],
     "directory_id": "CCTV5.cn",
     "country": "CN",
-    "epg_served_name": "CCTV-5 体育",
-    "epg_checked_at": 1795831426
+    "epg_served_name": "CCTV-5体育",
+    "epg_checked_at": 1797634739
   },
   {
     "id": "tv_7ae30e99c9d85543b529",
     "name": "CCTV-5+",
     "group": "央视及教育",
-    "epg_id": "545937",
-    "epg_source": "xmltv:epg.pw",
+    "epg_id": "CCTV5+",
+    "epg_source": "diyp:51zmt",
     "logo": "https://www.xn--rgv465a.top/tvlogo/CCTV-5+.png",
     "identity_status": "directory-name-match",
     "aliases": [
@@ -127,15 +127,15 @@
     ],
     "directory_id": "CCTV5Plus.cn",
     "country": "CN",
-    "epg_served_name": "CCTV-5+ 体育赛事",
-    "epg_checked_at": 1795831426
+    "epg_served_name": "CCTV-5+体育赛事",
+    "epg_checked_at": 1797634739
   },
   {
     "id": "tv_2399c831ebd4e028caf7",
     "name": "CCTV-6",
     "group": "央视及教育",
-    "epg_id": "545938",
-    "epg_source": "xmltv:epg.pw",
+    "epg_id": "CCTV6",
+    "epg_source": "diyp:51zmt",
     "logo": "https://www.xn--rgv465a.top/tvlogo/CCTV-6.png",
     "identity_status": "directory-name-match",
     "aliases": [
@@ -151,15 +151,15 @@
     ],
     "directory_id": "CCTV6.cn",
     "country": "CN",
-    "epg_served_name": "CCTV-6 电影",
-    "epg_checked_at": 1795831426
+    "epg_served_name": "CCTV-6电影",
+    "epg_checked_at": 1797634739
   },
   {
     "id": "tv_b282d415b843c1853d48",
     "name": "CCTV-7",
     "group": "央视及教育",
-    "epg_id": "583638",
-    "epg_source": "xmltv:epg.pw",
+    "epg_id": "CCTV7",
+    "epg_source": "diyp:51zmt",
     "logo": "https://i.imgur.com/CKcPMQC.png",
     "identity_status": "directory-name-match",
     "aliases": [
@@ -173,15 +173,15 @@
     ],
     "directory_id": "CCTV7.cn",
     "country": "CN",
-    "epg_served_name": "CCTV7",
-    "epg_checked_at": 1795831426
+    "epg_served_name": "CCTV-7国防军事",
+    "epg_checked_at": 1797634739
   },
   {
     "id": "tv_372962d0edf69fcf7614",
     "name": "CCTV-8",
     "group": "央视及教育",
-    "epg_id": "545940",
-    "epg_source": "xmltv:epg.pw",
+    "epg_id": "CCTV8",
+    "epg_source": "diyp:51zmt",
     "logo": "https://i.imgur.com/GyHaZ8X.png",
     "identity_status": "directory-name-match",
     "aliases": [
@@ -194,15 +194,15 @@
     ],
     "directory_id": "CCTV8.cn",
     "country": "CN",
-    "epg_served_name": "CCTV-8 电视剧",
-    "epg_checked_at": 1795831426
+    "epg_served_name": "CCTV-8电视剧",
+    "epg_checked_at": 1797634739
   },
   {
     "id": "tv_57b898badd23b5d7a4b0",
     "name": "CCTV-9",
     "group": "央视及教育",
-    "epg_id": "545941",
-    "epg_source": "xmltv:epg.pw",
+    "epg_id": "CCTV9",
+    "epg_source": "diyp:51zmt",
     "logo": "https://www.xn--rgv465a.top/tvlogo/CCTV-9.png",
     "identity_status": "directory-name-match",
     "aliases": [
@@ -217,15 +217,15 @@
     ],
     "directory_id": "CCTV9.cn",
     "country": "CN",
-    "epg_served_name": "CCTV-9 纪录",
-    "epg_checked_at": 1795831426
+    "epg_served_name": "CCTV-9纪录",
+    "epg_checked_at": 1797634739
   },
   {
     "id": "tv_084f5878ba947013e5b0",
     "name": "CCTV-10",
     "group": "央视及教育",
-    "epg_id": "545942",
-    "epg_source": "xmltv:epg.pw",
+    "epg_id": "CCTV10",
+    "epg_source": "diyp:51zmt",
     "logo": "https://www.xn--rgv465a.top/tvlogo/CCTV-10.png",
     "identity_status": "directory-name-match",
     "aliases": [
@@ -239,15 +239,15 @@
     ],
     "directory_id": "CCTV10.cn",
     "country": "CN",
-    "epg_served_name": "CCTV-10 科教",
-    "epg_checked_at": 1795831426
+    "epg_served_name": "CCTV-10科教",
+    "epg_checked_at": 1797634739
   },
   {
     "id": "tv_aed7fb8a09fb4b0f84e5",
     "name": "CCTV-11",
     "group": "央视及教育",
-    "epg_id": "545943",
-    "epg_source": "xmltv:epg.pw",
+    "epg_id": "CCTV11",
+    "epg_source": "diyp:51zmt",
     "logo": "https://www.xn--rgv465a.top/tvlogo/CCTV-11.png",
     "identity_status": "directory-name-match",
     "aliases": [
@@ -261,15 +261,15 @@
     ],
     "directory_id": "CCTV11.cn",
     "country": "CN",
-    "epg_served_name": "CCTV-11 戏曲",
-    "epg_checked_at": 1795831426
+    "epg_served_name": "CCTV-11戏曲",
+    "epg_checked_at": 1797634739
   },
   {
     "id": "tv_18411345b40114fba6f4",
     "name": "CCTV-12",
     "group": "央视及教育",
-    "epg_id": "545944",
-    "epg_source": "xmltv:epg.pw",
+    "epg_id": "CCTV12",
+    "epg_source": "diyp:51zmt",
     "logo": "https://www.xn--rgv465a.top/tvlogo/CCTV-12.png",
     "identity_status": "directory-name-match",
     "aliases": [
@@ -284,15 +284,15 @@
     ],
     "directory_id": "CCTV12.cn",
     "country": "CN",
-    "epg_served_name": "CCTV-12 社会与法",
-    "epg_checked_at": 1795831426
+    "epg_served_name": "CCTV-12社会与法",
+    "epg_checked_at": 1797634739
   },
   {
     "id": "tv_de86a5aa9739f4edfad0",
     "name": "CCTV-13",
     "group": "央视及教育",
-    "epg_id": "545945",
-    "epg_source": "xmltv:epg.pw",
+    "epg_id": "CCTV13",
+    "epg_source": "diyp:51zmt",
     "logo": "https://www.xn--rgv465a.top/tvlogo/CCTV-13.png",
     "identity_status": "directory-name-match",
     "aliases": [
@@ -309,15 +309,15 @@
     ],
     "directory_id": "CCTV13.cn",
     "country": "CN",
-    "epg_served_name": "CCTV-13 新闻",
-    "epg_checked_at": 1795831426
+    "epg_served_name": "CCTV-13新闻",
+    "epg_checked_at": 1797634739
   },
   {
     "id": "tv_12f316801b5268501ee1",
     "name": "CCTV-14",
     "group": "央视及教育",
-    "epg_id": "545946",
-    "epg_source": "xmltv:epg.pw",
+    "epg_id": "CCTV14",
+    "epg_source": "diyp:51zmt",
     "logo": "https://www.xn--rgv465a.top/tvlogo/CCTV-14.png",
     "identity_status": "directory-name-match",
     "aliases": [
@@ -331,15 +331,15 @@
     ],
     "directory_id": "CCTV14.cn",
     "country": "CN",
-    "epg_served_name": "CCTV-14 少儿",
-    "epg_checked_at": 1795831426
+    "epg_served_name": "CCTV-14少儿",
+    "epg_checked_at": 1797634739
   },
   {
     "id": "tv_998b2d3ebaf296b87b23",
     "name": "CCTV-15",
     "group": "央视及教育",
-    "epg_id": "545947",
-    "epg_source": "xmltv:epg.pw",
+    "epg_id": "CCTV15",
+    "epg_source": "diyp:51zmt",
     "logo": "https://www.xn--rgv465a.top/tvlogo/CCTV-15.png",
     "identity_status": "directory-name-match",
     "aliases": [
@@ -354,15 +354,15 @@
     ],
     "directory_id": "CCTV15.cn",
     "country": "CN",
-    "epg_served_name": "CCTV-15 音乐",
-    "epg_checked_at": 1795831426
+    "epg_served_name": "CCTV-15音乐",
+    "epg_checked_at": 1797634739
   },
   {
     "id": "tv_3f28dd743ca5fdd47267",
     "name": "CCTV-16",
     "group": "央视及教育",
-    "epg_id": "545948",
-    "epg_source": "xmltv:epg.pw",
+    "epg_id": "CCTV16",
+    "epg_source": "diyp:51zmt",
     "logo": "https://www.xn--rgv465a.top/tvlogo/CCTV-16.png",
     "identity_status": "directory-name-match",
     "aliases": [
@@ -378,15 +378,15 @@
     ],
     "directory_id": "CCTV16.cn",
     "country": "CN",
-    "epg_served_name": "CCTV-16奥林匹克",
-    "epg_checked_at": 1795831426
+    "epg_served_name": "CCTV奥林匹克频道",
+    "epg_checked_at": 1797634739
   },
   {
     "id": "tv_cef3218bd08dfcab25ff",
     "name": "CCTV-17",
     "group": "央视及教育",
-    "epg_id": "545949",
-    "epg_source": "xmltv:epg.pw",
+    "epg_id": "CCTV17",
+    "epg_source": "diyp:51zmt",
     "logo": "https://www.xn--rgv465a.top/tvlogo/CCTV-17.png",
     "identity_status": "directory-name-match",
     "aliases": [
@@ -400,15 +400,15 @@
     ],
     "directory_id": "CCTV17.cn",
     "country": "CN",
-    "epg_served_name": "CCTV-17农业农村",
-    "epg_checked_at": 1795831426
+    "epg_served_name": "CCTV-17农村农业",
+    "epg_checked_at": 1797634739
   },
   {
     "id": "tv_e2f2be0d1606aacb3519",
     "name": "CETV-1",
     "group": "央视及教育",
-    "epg_id": "",
-    "epg_source": "",
+    "epg_id": "545953",
+    "epg_source": "xmltv:epg.pw",
     "logo": "https://www.xn--rgv465a.top/tvlogo/CETV-1.png",
     "identity_status": "directory-name-match",
     "aliases": [
@@ -421,14 +421,15 @@
     ],
     "directory_id": "CETV1.cn",
     "country": "CN",
-    "epg_served_name": "CETV-1"
+    "epg_served_name": "CETV-1",
+    "epg_checked_at": 1797634739
   },
   {
     "id": "tv_e871452eee6a4d27805f",
     "name": "CETV-3",
     "group": "央视及教育",
-    "epg_id": "",
-    "epg_source": "",
+    "epg_id": "545955",
+    "epg_source": "xmltv:epg.pw",
     "logo": "https://www.xn--rgv465a.top/tvlogo/CETV-3.png",
     "identity_status": "directory-name-match",
     "aliases": [
@@ -440,7 +441,8 @@
     ],
     "directory_id": "CETV3.cn",
     "country": "CN",
-    "epg_served_name": "CETV-3"
+    "epg_served_name": "CETV-3",
+    "epg_checked_at": 1797634739
   },
   {
     "id": "tv_5e99cf2273e931aa67e4",
@@ -465,8 +467,8 @@
     "id": "tv_fe2d9c56ab1f4da38764",
     "name": "央视台球",
     "group": "央视及教育",
-    "epg_id": "",
-    "epg_source": "",
+    "epg_id": "590929",
+    "epg_source": "xmltv:epg.pw",
     "logo": "https://www.xn--rgv465a.top/tvlogo/央视台球.png",
     "identity_status": "directory-name-match",
     "aliases": [
@@ -480,14 +482,15 @@
     ],
     "directory_id": "CCTVBilliards.cn",
     "country": "CN",
-    "epg_served_name": "CCTV央视台球"
+    "epg_served_name": "央视台球",
+    "epg_checked_at": 1797634739
   },
   {
     "id": "tv_68556e7af9679e0b90e6",
     "name": "风云音乐",
     "group": "央视及教育",
-    "epg_id": "",
-    "epg_source": "",
+    "epg_id": "590919",
+    "epg_source": "xmltv:epg.pw",
     "logo": "https://www.xn--rgv465a.top/tvlogo/风云音乐.png",
     "identity_status": "directory-name-match",
     "aliases": [
@@ -501,14 +504,15 @@
     ],
     "directory_id": "CCTVStormMusic.cn",
     "country": "CN",
-    "epg_served_name": "风云音乐"
+    "epg_served_name": "风云音乐",
+    "epg_checked_at": 1797634739
   },
   {
     "id": "tv_34165e336b569b59f889",
     "name": "第一剧场",
     "group": "央视及教育",
-    "epg_id": "544354",
-    "epg_source": "xmltv:epg.pw",
+    "epg_id": "第一剧场",
+    "epg_source": "diyp:51zmt",
     "logo": "https://www.xn--rgv465a.top/tvlogo/第一剧场.png",
     "identity_status": "directory-name-match",
     "aliases": [
@@ -523,15 +527,15 @@
     ],
     "directory_id": "CCTVTheFirstTheater.cn",
     "country": "CN",
-    "epg_served_name": "CCTV第一剧场",
-    "epg_checked_at": 1795831426
+    "epg_served_name": "第一剧场",
+    "epg_checked_at": 1797634739
   },
   {
     "id": "tv_38c6bbf91f4896020194",
     "name": "风云剧场",
     "group": "央视及教育",
-    "epg_id": "544381",
-    "epg_source": "xmltv:epg.pw",
+    "epg_id": "风云剧场",
+    "epg_source": "diyp:51zmt",
     "logo": "https://www.xn--rgv465a.top/tvlogo/风云剧场.png",
     "identity_status": "directory-name-match",
     "aliases": [
@@ -545,15 +549,15 @@
     ],
     "directory_id": "CCTVStormTheater.cn",
     "country": "CN",
-    "epg_served_name": "CCTV风云剧场",
-    "epg_checked_at": 1795831426
+    "epg_served_name": "风云剧场",
+    "epg_checked_at": 1797634739
   },
   {
     "id": "tv_ec0f331cbe1e3377e887",
     "name": "怀旧剧场",
     "group": "央视及教育",
-    "epg_id": "544310",
-    "epg_source": "xmltv:epg.pw",
+    "epg_id": "怀旧剧场",
+    "epg_source": "diyp:51zmt",
     "logo": "https://www.xn--rgv465a.top/tvlogo/怀旧剧场.png",
     "identity_status": "directory-name-match",
     "aliases": [
@@ -568,15 +572,15 @@
     ],
     "directory_id": "CCTVNostalgiaTheater.cn",
     "country": "CN",
-    "epg_served_name": "CCTV怀旧剧场",
-    "epg_checked_at": 1795831426
+    "epg_served_name": "怀旧剧场",
+    "epg_checked_at": 1797634739
   },
   {
     "id": "tv_a0cb9138110d8bdf7f06",
     "name": "女性时尚",
     "group": "央视及教育",
-    "epg_id": "",
-    "epg_source": "",
+    "epg_id": "590925",
+    "epg_source": "xmltv:epg.pw",
     "logo": "https://www.xn--rgv465a.top/tvlogo/女性时尚.png",
     "identity_status": "imported-needs-review",
     "aliases": [
@@ -588,14 +592,15 @@
       "r_f0e40da88fc9515ff347",
       "r_88b6364e0a3b7fbf26a0"
     ],
-    "epg_served_name": "女性时尚"
+    "epg_served_name": "女性时尚",
+    "epg_checked_at": 1797634739
   },
   {
     "id": "tv_49631a9753f3f64b3d62",
     "name": "高尔夫网球",
     "group": "央视及教育",
-    "epg_id": "",
-    "epg_source": "",
+    "epg_id": "539874",
+    "epg_source": "xmltv:epg.pw",
     "logo": "https://i.imgur.com/iqJJTmH.png",
     "identity_status": "directory-name-match",
     "aliases": [
@@ -609,14 +614,15 @@
     ],
     "directory_id": "CCTVGolfTennis.cn",
     "country": "CN",
-    "epg_served_name": "高尔夫网球"
+    "epg_served_name": "高尔夫网球",
+    "epg_checked_at": 1797634739
   },
   {
     "id": "tv_00a780e9926a4d051e1d",
     "name": "风云足球",
     "group": "央视及教育",
-    "epg_id": "",
-    "epg_source": "",
+    "epg_id": "590933",
+    "epg_source": "xmltv:epg.pw",
     "logo": "https://www.xn--rgv465a.top/tvlogo/风云足球.png",
     "identity_status": "directory-name-match",
     "aliases": [
@@ -630,14 +636,15 @@
     ],
     "directory_id": "CCTVStormFootball.cn",
     "country": "CN",
-    "epg_served_name": "风云足球"
+    "epg_served_name": "风云足球",
+    "epg_checked_at": 1797634739
   },
   {
     "id": "tv_2440c745d0f5a23bc687",
     "name": "世界地理",
     "group": "央视及教育",
-    "epg_id": "",
-    "epg_source": "",
+    "epg_id": "590922",
+    "epg_source": "xmltv:epg.pw",
     "logo": "https://www.xn--rgv465a.top/tvlogo/世界地理.png",
     "identity_status": "imported-needs-review",
     "aliases": [
@@ -648,14 +655,15 @@
       "r_b09b25e92e138fc57ad9",
       "r_b488dfd6927613b4752d"
     ],
-    "epg_served_name": "世界地理"
+    "epg_served_name": "世界地理",
+    "epg_checked_at": 1797634739
   },
   {
     "id": "tv_a1c4aeb463a4cc012495",
     "name": "兵器科技",
     "group": "央视及教育",
-    "epg_id": "",
-    "epg_source": "",
+    "epg_id": "590924",
+    "epg_source": "xmltv:epg.pw",
     "logo": "https://www.xn--rgv465a.top/tvlogo/兵器科技.png",
     "identity_status": "directory-name-match",
     "aliases": [
@@ -669,14 +677,15 @@
     ],
     "directory_id": "CCTVWeaponTechnology.cn",
     "country": "CN",
-    "epg_served_name": "兵器科技"
+    "epg_served_name": "兵器科技",
+    "epg_checked_at": 1797634739
   },
   {
     "id": "tv_b845f708c3476d8b3c66",
     "name": "电视指南",
     "group": "央视及教育",
-    "epg_id": "",
-    "epg_source": "",
+    "epg_id": "544333",
+    "epg_source": "xmltv:epg.pw",
     "logo": "https://www.xn--rgv465a.top/tvlogo/电视指南.png",
     "identity_status": "imported-needs-review",
     "aliases": [
@@ -685,7 +694,8 @@
     "routes": [
       "r_44ea6d6780fec9182211"
     ],
-    "epg_served_name": "电视指南"
+    "epg_served_name": "电视指南",
+    "epg_checked_at": 1797634739
   },
   {
     "id": "tv_c308e4c7d00500e27ea7",
@@ -734,15 +744,15 @@
     ],
     "directory_id": "CCTV4K.cn",
     "country": "CN",
-    "epg_checked_at": 1794615966,
+    "epg_checked_at": 1797634739,
     "epg_served_name": "CCTV4K"
   },
   {
     "id": "tv_920edcadee1e7e9629a7",
     "name": "CCTV-8K",
     "group": "央视及教育",
-    "epg_id": "",
-    "epg_source": "",
+    "epg_id": "539751",
+    "epg_source": "xmltv:epg.pw",
     "logo": "https://i.imgur.com/fxVPMJF.png",
     "identity_status": "directory-name-match",
     "aliases": [
@@ -754,7 +764,8 @@
     ],
     "directory_id": "CCTV8K.cn",
     "country": "CN",
-    "epg_served_name": "CCTV-8K"
+    "epg_served_name": "CCTV4美洲",
+    "epg_checked_at": 1797634739
   },
   {
     "id": "tv_425ea4c4e86e2309a7d9",
@@ -827,7 +838,7 @@
     ],
     "directory_id": "GuangdongSatelliteTV.cn",
     "country": "CN",
-    "epg_checked_at": 1796435646,
+    "epg_checked_at": 1797634739,
     "epg_served_name": "广东卫视"
   },
   {
@@ -864,7 +875,7 @@
     ],
     "directory_id": "ZhejiangSatelliteTV.cn",
     "country": "CN",
-    "epg_checked_at": 1796435646,
+    "epg_checked_at": 1797634739,
     "epg_served_name": "浙江卫视"
   },
   {
@@ -887,7 +898,7 @@
     ],
     "directory_id": "HunanTV.cn",
     "country": "CN",
-    "epg_checked_at": 1796435646,
+    "epg_checked_at": 1797634739,
     "epg_served_name": "湖南卫视"
   },
   {
@@ -908,7 +919,7 @@
     ],
     "directory_id": "BeijingSatelliteTV.cn",
     "country": "CN",
-    "epg_checked_at": 1796435646,
+    "epg_checked_at": 1797634739,
     "epg_served_name": "北京卫视"
   },
   {
@@ -927,7 +938,7 @@
       "r_961330789198a15a6f3a",
       "r_b95dd3c14f37b957566a"
     ],
-    "epg_checked_at": 1796435646,
+    "epg_checked_at": 1797634739,
     "epg_served_name": "湖北卫视"
   },
   {
@@ -946,7 +957,7 @@
       "r_b305094b6be6edfafb63",
       "r_68ed20f3864656144b53"
     ],
-    "epg_checked_at": 1796435646,
+    "epg_checked_at": 1797634739,
     "epg_served_name": "黑龙江卫视"
   },
   {
@@ -967,7 +978,7 @@
       "r_952f1c130306aae69d4b",
       "r_778f13de415fa4844639"
     ],
-    "epg_checked_at": 1796435646,
+    "epg_checked_at": 1797634739,
     "epg_served_name": "安徽卫视"
   },
   {
@@ -987,7 +998,7 @@
     ],
     "directory_id": "ChongqingSatelliteTV.cn",
     "country": "CN",
-    "epg_checked_at": 1796435646,
+    "epg_checked_at": 1797634739,
     "epg_served_name": "重庆卫视"
   },
   {
@@ -1007,7 +1018,7 @@
     ],
     "directory_id": "DragonTV.cn",
     "country": "CN",
-    "epg_checked_at": 1796435646,
+    "epg_checked_at": 1797634739,
     "epg_served_name": "东方卫视"
   },
   {
@@ -1026,7 +1037,7 @@
       "r_18a02723fa86211175fa",
       "r_52836c06c281fc9bdcc3"
     ],
-    "epg_checked_at": 1796435646,
+    "epg_checked_at": 1797634739,
     "epg_served_name": "东南卫视"
   },
   {
@@ -1047,7 +1058,7 @@
     ],
     "directory_id": "GansuSatelliteTV.cn",
     "country": "CN",
-    "epg_checked_at": 1796435646,
+    "epg_checked_at": 1797634739,
     "epg_served_name": "甘肃卫视"
   },
   {
@@ -1066,7 +1077,7 @@
       "r_470e496b93cc30f18059",
       "r_fcc5cc4bfee590f11619"
     ],
-    "epg_checked_at": 1796435646,
+    "epg_checked_at": 1797634739,
     "epg_served_name": "广西卫视"
   },
   {
@@ -6174,8 +6185,8 @@
     "id": "tv_70eb56916c00d77d8e5b",
     "name": "山东教育",
     "group": "地方·山东",
-    "epg_id": "539650",
-    "epg_source": "xmltv:epg.pw",
+    "epg_id": "山东教育",
+    "epg_source": "diyp:51zmt",
     "logo": "https://www.xn--rgv465a.top/tvlogo/山东教育.png",
     "identity_status": "imported-needs-review",
     "aliases": [
@@ -6184,8 +6195,8 @@
     "routes": [
       "r_d9bab25feccacb7ea88a"
     ],
-    "epg_served_name": "山东教育卫视",
-    "epg_checked_at": 1795831426
+    "epg_served_name": "山东教育",
+    "epg_checked_at": 1797634739
   },
   {
     "id": "tv_7e69155cb96abd0c1069",
@@ -6309,29 +6320,31 @@
     "id": "tv_ed3c12f7453db37a394c",
     "name": "六安新闻综合",
     "group": "地方·安徽",
-    "epg_id": "",
-    "epg_source": "",
+    "epg_id": "544618",
+    "epg_source": "xmltv:epg.pw",
     "logo": "https://www.xn--rgv465a.top/tvlogo/六安新闻综合.png",
     "identity_status": "television-name-with-audio-route-needs-replacement",
     "aliases": [
       "六安新闻综合"
     ],
     "routes": [],
-    "epg_served_name": "六安新闻综合"
+    "epg_served_name": "六安新闻综合",
+    "epg_checked_at": 1797634739
   },
   {
     "id": "tv_e6cd0b6402e737ca362f",
     "name": "六安公共",
     "group": "地方·安徽",
-    "epg_id": "",
-    "epg_source": "",
+    "epg_id": "544580",
+    "epg_source": "xmltv:epg.pw",
     "logo": "https://www.xn--rgv465a.top/tvlogo/六安公共.png",
     "identity_status": "television-name-with-audio-route-needs-replacement",
     "aliases": [
       "六安公共"
     ],
     "routes": [],
-    "epg_served_name": "六安公共 LIUANTV1"
+    "epg_served_name": "六安公共 LIUANTV1",
+    "epg_checked_at": 1797634739
   },
   {
     "id": "tv_2fdfa2c0e3c4e7df73cc",
@@ -6352,15 +6365,16 @@
     "id": "tv_229799c4d78a18e951a9",
     "name": "吉林乡村",
     "group": "地方·吉林",
-    "epg_id": "",
-    "epg_source": "",
+    "epg_id": "586561",
+    "epg_source": "xmltv:epg.pw",
     "logo": "https://www.xn--rgv465a.top/tvlogo/吉林乡村.png",
     "identity_status": "television-name-with-audio-route-needs-replacement",
     "aliases": [
       "吉林乡村"
     ],
     "routes": [],
-    "epg_served_name": "吉林乡村"
+    "epg_served_name": "吉林乡村",
+    "epg_checked_at": 1797634739
   },
   {
     "id": "tv_5863869685a73fb1bab5",
@@ -6435,7 +6449,7 @@
     ],
     "routes": [],
     "epg_served_name": "黑龙江少儿",
-    "epg_checked_at": 1795831426
+    "epg_checked_at": 1797634739
   },
   {
     "id": "tv_3dc41bd5960eaf8e5229",
@@ -6456,15 +6470,16 @@
     "id": "tv_0d01a0d915fba6b9b799",
     "name": "黑龙江新闻",
     "group": "地方·黑龙江",
-    "epg_id": "",
-    "epg_source": "",
+    "epg_id": "586571",
+    "epg_source": "xmltv:epg.pw",
     "logo": "https://www.xn--rgv465a.top/tvlogo/黑龙江新闻.png",
     "identity_status": "television-name-with-audio-route-needs-replacement",
     "aliases": [
       "黑龙江新闻"
     ],
     "routes": [],
-    "epg_served_name": "黑龙江新闻法治"
+    "epg_served_name": "黑龙江新闻法治",
+    "epg_checked_at": 1797634739
   },
   {
     "id": "tv_ab3afce7497f3796e028",
@@ -6544,7 +6559,7 @@
     "directory_id": "ViuTV.hk",
     "country": "HK",
     "epg_served_name": "Viu TV",
-    "epg_checked_at": 1795831426
+    "epg_checked_at": 1797634739
   },
   {
     "id": "tv_456a649fe906197d65cb",
@@ -6576,7 +6591,7 @@
       "r_e1f04d4a1654ae8cdbad"
     ],
     "epg_served_name": "东森超视",
-    "epg_checked_at": 1795831426
+    "epg_checked_at": 1797634739
   },
   {
     "id": "tv_d4ac93a2bafcddc1e183",
@@ -6791,8 +6806,8 @@
     "id": "tv_686b1ab30eac12d2ed5b",
     "name": "四海钓鱼",
     "group": "体育",
-    "epg_id": "583721",
-    "epg_source": "xmltv:epg.pw",
+    "epg_id": "四海钓鱼",
+    "epg_source": "diyp:51zmt",
     "logo": "",
     "identity_status": "imported-needs-review",
     "aliases": [
@@ -6801,8 +6816,8 @@
     "routes": [
       "r_a453eccd3a96ea2a254d"
     ],
-    "epg_served_name": "四海钓鱼",
-    "epg_checked_at": 1795831426
+    "epg_served_name": "北广四海钓鱼",
+    "epg_checked_at": 1797634739
   },
   {
     "id": "tv_0297eb327ca0de8c459a",
@@ -6834,7 +6849,7 @@
       "r_ea9c38558ee2d00576eb"
     ],
     "epg_served_name": "新视觉",
-    "epg_checked_at": 1795831426
+    "epg_checked_at": 1797634739
   },
   {
     "id": "tv_165054f12b91fee4606c",
@@ -6885,8 +6900,8 @@
     "id": "tv_816d6da115f25fc68f4a",
     "name": "河北少儿",
     "group": "少儿动漫",
-    "epg_id": "",
-    "epg_source": "",
+    "epg_id": "586902",
+    "epg_source": "xmltv:epg.pw",
     "logo": "https://live.fanmingming.cn/tv/河北少儿.png",
     "identity_status": "imported-needs-review",
     "aliases": [
@@ -6895,7 +6910,8 @@
     "routes": [
       "r_b9ff2d6bfa347f2591a5"
     ],
-    "epg_served_name": "河北少儿科教"
+    "epg_served_name": "河北少儿科教",
+    "epg_checked_at": 1797634739
   },
   {
     "id": "tv_3e70ac30fac6ae82e02c",
@@ -6916,8 +6932,8 @@
     "id": "tv_593fb016d258f5134737",
     "name": "优优宝贝",
     "group": "少儿动漫",
-    "epg_id": "",
-    "epg_source": "",
+    "epg_id": "544402",
+    "epg_source": "xmltv:epg.pw",
     "logo": "",
     "identity_status": "imported-needs-review",
     "aliases": [
@@ -6926,14 +6942,15 @@
     "routes": [
       "r_467d6dc54792df17339a"
     ],
-    "epg_served_name": "优优宝贝"
+    "epg_served_name": "优优宝贝",
+    "epg_checked_at": 1797634739
   },
   {
     "id": "tv_3b9a97e540ed9c86f890",
     "name": "中华特产",
     "group": "文化生活",
-    "epg_id": "539804",
-    "epg_source": "xmltv:epg.pw",
+    "epg_id": "中华特产",
+    "epg_source": "diyp:51zmt",
     "logo": "",
     "identity_status": "imported-needs-review",
     "aliases": [
@@ -6943,14 +6960,14 @@
       "r_dfb0f9dc75f7b4186183"
     ],
     "epg_served_name": "中华特产",
-    "epg_checked_at": 1795831426
+    "epg_checked_at": 1797634739
   },
   {
     "id": "tv_d9b99dab3339155392fe",
     "name": "环球旅游",
     "group": "文化生活",
-    "epg_id": "573587",
-    "epg_source": "xmltv:epg.pw",
+    "epg_id": "环球旅游",
+    "epg_source": "diyp:51zmt",
     "logo": "",
     "identity_status": "imported-needs-review",
     "aliases": [
@@ -6959,8 +6976,8 @@
     "routes": [
       "r_3b655a5b6efd25a6db26"
     ],
-    "epg_served_name": "环球旅游",
-    "epg_checked_at": 1795831426
+    "epg_served_name": "北广环球旅游",
+    "epg_checked_at": 1797634739
   },
   {
     "id": "tv_9e48b5b429398544028b",
@@ -6998,8 +7015,8 @@
     "id": "tv_aef5d033219597ec4212",
     "name": "辽宁公共",
     "group": "地方·辽宁",
-    "epg_id": "",
-    "epg_source": "",
+    "epg_id": "辽宁公共",
+    "epg_source": "diyp:51zmt",
     "logo": "https://live.fanmingming.cn/tv/辽宁公共.png",
     "identity_status": "imported-needs-review",
     "aliases": [
@@ -7008,7 +7025,8 @@
     "routes": [
       "r_c7e6acbfccfc87233a90"
     ],
-    "epg_served_name": "辽宁公共"
+    "epg_served_name": "辽宁公共",
+    "epg_checked_at": 1797634739
   },
   {
     "id": "tv_bb165e16fb4cab6e11fe",
@@ -7044,8 +7062,8 @@
     "id": "tv_e81c75101a775e3eec4b",
     "name": "河北经济",
     "group": "地方·河北",
-    "epg_id": "",
-    "epg_source": "",
+    "epg_id": "586901",
+    "epg_source": "xmltv:epg.pw",
     "logo": "https://live.fanmingming.cn/tv/河北经济.png",
     "identity_status": "imported-needs-review",
     "aliases": [
@@ -7054,7 +7072,8 @@
     "routes": [
       "r_ac2aa390b0f8013876a2"
     ],
-    "epg_served_name": "河北经济频道"
+    "epg_served_name": "河北经济",
+    "epg_checked_at": 1797634739
   },
   {
     "id": "tv_35b30ac6df40bd7a1894",
@@ -7075,8 +7094,8 @@
     "id": "tv_3de8968f04002c681663",
     "name": "河北影视",
     "group": "地方·河北",
-    "epg_id": "",
-    "epg_source": "",
+    "epg_id": "586930",
+    "epg_source": "xmltv:epg.pw",
     "logo": "https://live.fanmingming.cn/tv/河北影视.png",
     "identity_status": "imported-needs-review",
     "aliases": [
@@ -7084,7 +7103,9 @@
     ],
     "routes": [
       "r_3b9b4774773ed74cfece"
-    ]
+    ],
+    "epg_checked_at": 1797634739,
+    "epg_served_name": "河北影视"
   },
   {
     "id": "tv_b1191782552b4df4670d",
@@ -7528,8 +7549,8 @@
     "id": "tv_54b980ea6b2207228a8e",
     "name": "兰州新闻综合",
     "group": "地方·甘肃",
-    "epg_id": "",
-    "epg_source": "",
+    "epg_id": "586623",
+    "epg_source": "xmltv:epg.pw",
     "logo": "https://p3-pc.douyinpic.com/img/aweme-avatar/tos-cn-avt-0015_c2a13a952c0111b21f081d672798c8ed~c5_300x300.jpeg?from=2956013662",
     "identity_status": "directory-name-match",
     "aliases": [
@@ -7540,7 +7561,8 @@
     ],
     "directory_id": "LanzhouComprehensiveNewsChannel.cn",
     "country": "CN",
-    "epg_served_name": "兰州新闻综合频道"
+    "epg_served_name": "兰州新闻综合",
+    "epg_checked_at": 1797634739
   },
   {
     "id": "tv_001d35d8700d5ca09af6",
@@ -7578,8 +7600,8 @@
     "id": "tv_a680e6d5ea88b0168bf5",
     "name": "康巴卫视",
     "group": "卫视",
-    "epg_id": "583688",
-    "epg_source": "xmltv:epg.pw",
+    "epg_id": "康巴卫视",
+    "epg_source": "diyp:51zmt",
     "logo": "",
     "identity_status": "directory-name-match",
     "aliases": [
@@ -7591,7 +7613,7 @@
     "directory_id": "KangbaTV.cn",
     "country": "CN",
     "epg_served_name": "康巴卫视",
-    "epg_checked_at": 1795831426
+    "epg_checked_at": 1797634739
   },
   {
     "id": "tv_482e926a38d84a70457c",

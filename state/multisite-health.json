@@ -598,14 +598,14 @@
  "r_061db6135b5cf7aca71e": {
   "github": {
    "consecutive_fail": 0,
-   "consecutive_ok": 1,
+   "consecutive_ok": 2,
    "isolated": false,
-   "last_event_ts": 1797893616,
+   "last_event_ts": 1797919976,
    "last_fail_ts": 1797752903,
-   "last_ok_gap": 259082,
-   "last_ok_ts": 1797893616,
+   "last_ok_gap": 26360,
+   "last_ok_ts": 1797919976,
    "last_reason": "",
-   "latency_ms": 4836,
+   "latency_ms": 3063,
    "network": "github",
    "state": "healthy"
   },
@@ -889,14 +889,14 @@
  "r_0811d056e37e3768d2f9": {
   "github": {
    "consecutive_fail": 0,
-   "consecutive_ok": 3,
+   "consecutive_ok": 4,
    "isolated": false,
-   "last_event_ts": 1797893616,
+   "last_event_ts": 1797919976,
    "last_fail_ts": 1797458841,
-   "last_ok_gap": 140713,
-   "last_ok_ts": 1797893616,
+   "last_ok_gap": 26360,
+   "last_ok_ts": 1797919976,
    "last_reason": "",
-   "latency_ms": 2399,
+   "latency_ms": 2413,
    "network": "github",
    "state": "healthy"
   },
@@ -1516,14 +1516,14 @@
  "r_0eb45cc0e549727178dc": {
   "github": {
    "consecutive_fail": 0,
-   "consecutive_ok": 23,
+   "consecutive_ok": 24,
    "isolated": false,
-   "last_event_ts": 1797893616,
+   "last_event_ts": 1797919976,
    "last_fail_ts": 1794536981,
-   "last_ok_gap": 140713,
-   "last_ok_ts": 1797893616,
+   "last_ok_gap": 26360,
+   "last_ok_ts": 1797919976,
    "last_reason": "",
-   "latency_ms": 2324,
+   "latency_ms": 3262,
    "network": "github",
    "state": "healthy"
   },
@@ -2222,17 +2222,17 @@
  },
  "r_1472e34785c16ec275bd": {
   "github": {
-   "consecutive_fail": 1,
-   "consecutive_ok": 0,
+   "consecutive_fail": 0,
+   "consecutive_ok": 1,
    "isolated": false,
-   "last_event_ts": 1797893616,
+   "last_event_ts": 1797919976,
    "last_fail_ts": 1797893616,
-   "last_ok_gap": 118369,
-   "last_ok_ts": 1797752903,
-   "last_reason": "HTTP success without recognizable media bytes",
-   "latency_ms": 748,
+   "last_ok_gap": 167073,
+   "last_ok_ts": 1797919976,
+   "last_reason": "",
+   "latency_ms": 338,
    "network": "github",
-   "state": "degraded"
+   "state": "healthy"
   },
   "local": {
    "consecutive_fail": 0,
@@ -2570,14 +2570,14 @@
  "r_16a1b1e3fda4b16d39af": {
   "github": {
    "consecutive_fail": 0,
-   "consecutive_ok": 2,
+   "consecutive_ok": 3,
    "isolated": false,
-   "last_event_ts": 1797893616,
+   "last_event_ts": 1797919976,
    "last_fail_ts": 1797634534,
-   "last_ok_gap": 140713,
-   "last_ok_ts": 1797893616,
+   "last_ok_gap": 26360,
+   "last_ok_ts": 1797919976,
    "last_reason": "",
-   "latency_ms": 832,
+   "latency_ms": 1854,
    "network": "github",
    "state": "healthy"
   }
@@ -2728,14 +2728,14 @@
  "r_18042b7a6d24e57b6da3": {
   "github": {
    "consecutive_fail": 0,
-   "consecutive_ok": 45,
+   "consecutive_ok": 46,
    "isolated": false,
-   "last_event_ts": 1797893616,
+   "last_event_ts": 1797919976,
    "last_fail_ts": null,
-   "last_ok_gap": 140713,
-   "last_ok_ts": 1797893616,
+   "last_ok_gap": 26360,
+   "last_ok_ts": 1797919976,
    "last_reason": "",
-   "latency_ms": 1794,
+   "latency_ms": 1447,
    "network": "github",
    "state": "healthy"
   },
@@ -3137,11 +3137,11 @@
  },
  "r_1aa52c9f994feb2b533a": {
   "github": {
-   "consecutive_fail": 7,
+   "consecutive_fail": 8,
    "consecutive_ok": 0,
    "isolated": false,
-   "last_event_ts": 1797893616,
-   "last_fail_ts": 1797893616,
+   "last_event_ts": 1797919976,
+   "last_fail_ts": 1797919976,
    "last_ok_gap": 227859,
    "last_ok_ts": 1796435426,
    "last_reason": "HTTP Error 404: Not Found",
@@ -3672,14 +3672,14 @@
  "r_1f20e5cd38b30354de30": {
   "github": {
    "consecutive_fail": 0,
-   "consecutive_ok": 1,
+   "consecutive_ok": 2,
    "isolated": false,
-   "last_event_ts": 1797893616,
+   "last_event_ts": 1797919976,
    "last_fail_ts": 1797752903,
-   "last_ok_gap": 259082,
-   "last_ok_ts": 1797893616,
+   "last_ok_gap": 26360,
+   "last_ok_ts": 1797919976,
    "last_reason": "",
-   "latency_ms": 1499,
+   "latency_ms": 2748,
    "network": "github",
    "state": "healthy"
   },
@@ -3974,11 +3974,11 @@
  },
  "r_20bf7c0cdc77e9458edd": {
   "github": {
-   "consecutive_fail": 47,
+   "consecutive_fail": 48,
    "consecutive_ok": 0,
    "isolated": false,
-   "last_event_ts": 1797893616,
-   "last_fail_ts": 1797893616,
+   "last_event_ts": 1797919976,
+   "last_fail_ts": 1797919976,
    "last_ok_gap": null,
    "last_ok_ts": null,
    "last_reason": "invalid HLS media segment",
@@ -4011,14 +4011,14 @@
  "r_20cd6e7b217579742efc": {
   "github": {
    "consecutive_fail": 0,
-   "consecutive_ok": 2,
+   "consecutive_ok": 3,
    "isolated": false,
-   "last_event_ts": 1797893616,
+   "last_event_ts": 1797919976,
    "last_fail_ts": 1797634534,
-   "last_ok_gap": 140713,
-   "last_ok_ts": 1797893616,
+   "last_ok_gap": 26360,
+   "last_ok_ts": 1797919976,
    "last_reason": "",
-   "latency_ms": 1397,
+   "latency_ms": 1777,
    "network": "github",
    "state": "healthy"
   },
@@ -4598,17 +4598,17 @@
  },
  "r_263f39a8b43853a902a0": {
   "github": {
-   "consecutive_fail": 0,
-   "consecutive_ok": 6,
+   "consecutive_fail": 1,
+   "consecutive_ok": 0,
    "isolated": false,
-   "last_event_ts": 1797893616,
-   "last_fail_ts": 1796887711,
+   "last_event_ts": 1797919976,
+   "last_fail_ts": 1797919976,
    "last_ok_gap": 140713,
    "last_ok_ts": 1797893616,
-   "last_reason": "",
+   "last_reason": "<urlopen error timed out>",
    "latency_ms": 1178,
    "network": "github",
-   "state": "healthy"
+   "state": "degraded"
   },
   "local": {
    "consecutive_fail": 1,
@@ -5265,14 +5265,14 @@
  "r_30fc0e42f491b84fc73c": {
   "github": {
    "consecutive_fail": 0,
-   "consecutive_ok": 1,
+   "consecutive_ok": 2,
    "isolated": false,
-   "last_event_ts": 1797893616,
+   "last_event_ts": 1797919976,
    "last_fail_ts": 1797752903,
-   "last_ok_gap": 259082,
-   "last_ok_ts": 1797893616,
+   "last_ok_gap": 26360,
+   "last_ok_ts": 1797919976,
    "last_reason": "",
-   "latency_ms": 1346,
+   "latency_ms": 1783,
    "network": "github",
    "state": "healthy"
   },
@@ -5713,11 +5713,11 @@
  },
  "r_340327aecca7ef522d9c": {
   "github": {
-   "consecutive_fail": 41,
+   "consecutive_fail": 42,
    "consecutive_ok": 0,
    "isolated": false,
-   "last_event_ts": 1797893616,
-   "last_fail_ts": 1797893616,
+   "last_event_ts": 1797919976,
+   "last_fail_ts": 1797919976,
    "last_ok_gap": 263647,
    "last_ok_ts": 1791325985,
    "last_reason": "The read operation timed out",
@@ -5918,14 +5918,14 @@
  "r_37888db11fbcc491ca96": {
   "github": {
    "consecutive_fail": 0,
-   "consecutive_ok": 50,
+   "consecutive_ok": 51,
    "isolated": false,
-   "last_event_ts": 1797893616,
+   "last_event_ts": 1797919976,
    "last_fail_ts": null,
-   "last_ok_gap": 140713,
-   "last_ok_ts": 1797893616,
+   "last_ok_gap": 26360,
+   "last_ok_ts": 1797919976,
    "last_reason": "",
-   "latency_ms": 3431,
+   "latency_ms": 2772,
    "network": "github",
    "state": "healthy"
   },
@@ -7363,17 +7363,17 @@
  },
  "r_44ea6d6780fec9182211": {
   "github": {
-   "consecutive_fail": 1,
-   "consecutive_ok": 0,
+   "consecutive_fail": 0,
+   "consecutive_ok": 1,
    "isolated": false,
-   "last_event_ts": 1797893616,
+   "last_event_ts": 1797919976,
    "last_fail_ts": 1797893616,
-   "last_ok_gap": 118369,
-   "last_ok_ts": 1797752903,
-   "last_reason": "HTTP success without recognizable media bytes",
-   "latency_ms": 1567,
+   "last_ok_gap": 167073,
+   "last_ok_ts": 1797919976,
+   "last_reason": "",
+   "latency_ms": 885,
    "network": "github",
-   "state": "degraded"
+   "state": "healthy"
   },
   "local": {
    "consecutive_fail": 0,
@@ -9889,14 +9889,14 @@
  },
  "r_5d2fe57782ba92883720": {
   "github": {
-   "consecutive_fail": 6,
+   "consecutive_fail": 7,
    "consecutive_ok": 0,
    "isolated": false,
-   "last_event_ts": 1797893616,
-   "last_fail_ts": 1797893616,
+   "last_event_ts": 1797919976,
+   "last_fail_ts": 1797919976,
    "last_ok_gap": 680144,
    "last_ok_ts": 1796887711,
-   "last_reason": "HTTP Error 404: Not Found",
+   "last_reason": "<urlopen error timed out>",
    "latency_ms": 1485,
    "network": "github",
    "state": "down"
@@ -10528,14 +10528,14 @@
  "r_60d74e3d08efe936bd59": {
   "github": {
    "consecutive_fail": 0,
-   "consecutive_ok": 47,
+   "consecutive_ok": 48,
    "isolated": false,
-   "last_event_ts": 1797893616,
+   "last_event_ts": 1797919976,
    "last_fail_ts": null,
-   "last_ok_gap": 140713,
-   "last_ok_ts": 1797893616,
+   "last_ok_gap": 26360,
+   "last_ok_ts": 1797919976,
    "last_reason": "",
-   "latency_ms": 1590,
+   "latency_ms": 4546,
    "network": "github",
    "state": "healthy"
   },
@@ -11011,11 +11011,11 @@
  },
  "r_65c2eb739d6f44cecaf5": {
   "github": {
-   "consecutive_fail": 50,
+   "consecutive_fail": 51,
    "consecutive_ok": 0,
    "isolated": false,
-   "last_event_ts": 1797893616,
-   "last_fail_ts": 1797893616,
+   "last_event_ts": 1797919976,
+   "last_fail_ts": 1797919976,
    "last_ok_gap": null,
    "last_ok_ts": null,
    "last_reason": "HTTP Error 404: Not Found",
@@ -11886,11 +11886,11 @@
  },
  "r_6c89dbcee759b99c1495": {
   "github": {
-   "consecutive_fail": 34,
+   "consecutive_fail": 35,
    "consecutive_ok": 0,
    "isolated": false,
-   "last_event_ts": 1797893616,
-   "last_fail_ts": 1797893616,
+   "last_event_ts": 1797919976,
+   "last_fail_ts": 1797919976,
    "last_ok_gap": 18637,
    "last_ok_ts": 1792209176,
    "last_reason": "HTTP Error 404: Not Found",
@@ -12259,11 +12259,11 @@
  },
  "r_6fc892699aae1b7ab051": {
   "github": {
-   "consecutive_fail": 50,
+   "consecutive_fail": 51,
    "consecutive_ok": 0,
    "isolated": false,
-   "last_event_ts": 1797893616,
-   "last_fail_ts": 1797893616,
+   "last_event_ts": 1797919976,
+   "last_fail_ts": 1797919976,
    "last_ok_gap": null,
    "last_ok_ts": null,
    "last_reason": "<urlopen error timed out>",
@@ -13326,14 +13326,14 @@
  "r_78733fe0add553e0d9ea": {
   "github": {
    "consecutive_fail": 0,
-   "consecutive_ok": 48,
+   "consecutive_ok": 49,
    "isolated": false,
-   "last_event_ts": 1797893616,
+   "last_event_ts": 1797919976,
    "last_fail_ts": null,
-   "last_ok_gap": 140713,
-   "last_ok_ts": 1797893616,
+   "last_ok_gap": 26360,
+   "last_ok_ts": 1797919976,
    "last_reason": "",
-   "latency_ms": 2947,
+   "latency_ms": 2258,
    "network": "github",
    "state": "healthy"
   },
@@ -14082,14 +14082,14 @@
  "r_7ea4ea741ae07546c1be": {
   "github": {
    "consecutive_fail": 0,
-   "consecutive_ok": 50,
+   "consecutive_ok": 51,
    "isolated": false,
-   "last_event_ts": 1797893616,
+   "last_event_ts": 1797919976,
    "last_fail_ts": null,
-   "last_ok_gap": 140713,
-   "last_ok_ts": 1797893616,
+   "last_ok_gap": 26360,
+   "last_ok_ts": 1797919976,
    "last_reason": "",
-   "latency_ms": 1785,
+   "latency_ms": 1145,
    "network": "github",
    "state": "healthy"
   },
@@ -14421,14 +14421,14 @@
  "r_81185f3f5f1a77b1b8a5": {
   "github": {
    "consecutive_fail": 0,
-   "consecutive_ok": 45,
+   "consecutive_ok": 46,
    "isolated": false,
-   "last_event_ts": 1797893616,
+   "last_event_ts": 1797919976,
    "last_fail_ts": null,
-   "last_ok_gap": 140713,
-   "last_ok_ts": 1797893616,
+   "last_ok_gap": 26360,
+   "last_ok_ts": 1797919976,
    "last_reason": "",
-   "latency_ms": 2220,
+   "latency_ms": 3006,
    "network": "github",
    "state": "healthy"
   },
@@ -14459,17 +14459,17 @@
  },
  "r_811953f4c933e1ae39b5": {
   "github": {
-   "consecutive_fail": 1,
-   "consecutive_ok": 0,
+   "consecutive_fail": 0,
+   "consecutive_ok": 1,
    "isolated": false,
-   "last_event_ts": 1797893616,
+   "last_event_ts": 1797919976,
    "last_fail_ts": 1797893616,
-   "last_ok_gap": 118369,
-   "last_ok_ts": 1797752903,
-   "last_reason": "HTTP success without recognizable media bytes",
-   "latency_ms": 1180,
+   "last_ok_gap": 167073,
+   "last_ok_ts": 1797919976,
+   "last_reason": "",
+   "latency_ms": 401,
    "network": "github",
-   "state": "degraded"
+   "state": "healthy"
   },
   "local": {
    "consecutive_fail": 0,
@@ -14967,14 +14967,14 @@
  "r_85c415ffc27f61c88c97": {
   "github": {
    "consecutive_fail": 0,
-   "consecutive_ok": 7,
+   "consecutive_ok": 8,
    "isolated": false,
-   "last_event_ts": 1797893616,
+   "last_event_ts": 1797919976,
    "last_fail_ts": 1796435426,
-   "last_ok_gap": 140713,
-   "last_ok_ts": 1797893616,
+   "last_ok_gap": 26360,
+   "last_ok_ts": 1797919976,
    "last_reason": "",
-   "latency_ms": 1330,
+   "latency_ms": 2847,
    "network": "github",
    "state": "healthy"
   },
@@ -15418,14 +15418,14 @@
  "r_8c6f0bd0447605d21c06": {
   "github": {
    "consecutive_fail": 0,
-   "consecutive_ok": 50,
+   "consecutive_ok": 51,
    "isolated": false,
-   "last_event_ts": 1797893616,
+   "last_event_ts": 1797919976,
    "last_fail_ts": null,
-   "last_ok_gap": 140713,
-   "last_ok_ts": 1797893616,
+   "last_ok_gap": 26360,
+   "last_ok_ts": 1797919976,
    "last_reason": "",
-   "latency_ms": 837,
+   "latency_ms": 1181,
    "network": "github",
    "state": "healthy"
   },
@@ -15546,14 +15546,14 @@
  "r_8d1921e295e966766949": {
   "github": {
    "consecutive_fail": 0,
-   "consecutive_ok": 48,
+   "consecutive_ok": 49,
    "isolated": false,
-   "last_event_ts": 1797893616,
+   "last_event_ts": 1797919976,
    "last_fail_ts": null,
-   "last_ok_gap": 140713,
-   "last_ok_ts": 1797893616,
+   "last_ok_gap": 26360,
+   "last_ok_ts": 1797919976,
    "last_reason": "",
-   "latency_ms": 841,
+   "latency_ms": 1666,
    "network": "github",
    "state": "healthy"
   },
@@ -15934,14 +15934,14 @@
  "r_8f3c0864dd667740ac7d": {
   "github": {
    "consecutive_fail": 0,
-   "consecutive_ok": 48,
+   "consecutive_ok": 49,
    "isolated": false,
-   "last_event_ts": 1797893616,
+   "last_event_ts": 1797919976,
    "last_fail_ts": null,
-   "last_ok_gap": 140713,
-   "last_ok_ts": 1797893616,
+   "last_ok_gap": 26360,
+   "last_ok_ts": 1797919976,
    "last_reason": "",
-   "latency_ms": 1797,
+   "latency_ms": 1414,
    "network": "github",
    "state": "healthy"
   },
@@ -15971,14 +15971,14 @@
  "r_8f96ccff1cce0a38a87a": {
   "github": {
    "consecutive_fail": 0,
-   "consecutive_ok": 9,
+   "consecutive_ok": 10,
    "isolated": false,
-   "last_event_ts": 1797893616,
+   "last_event_ts": 1797919976,
    "last_fail_ts": 1796121117,
-   "last_ok_gap": 140713,
-   "last_ok_ts": 1797893616,
+   "last_ok_gap": 26360,
+   "last_ok_ts": 1797919976,
    "last_reason": "",
-   "latency_ms": 3283,
+   "latency_ms": 5486,
    "network": "github",
    "state": "healthy"
   },
@@ -16630,17 +16630,17 @@
  },
  "r_955ec0f1ff0192c5679d": {
   "github": {
-   "consecutive_fail": 0,
-   "consecutive_ok": 6,
+   "consecutive_fail": 1,
+   "consecutive_ok": 0,
    "isolated": false,
-   "last_event_ts": 1797893616,
-   "last_fail_ts": 1796887711,
+   "last_event_ts": 1797919976,
+   "last_fail_ts": 1797919976,
    "last_ok_gap": 140713,
    "last_ok_ts": 1797893616,
-   "last_reason": "",
+   "last_reason": "<urlopen error timed out>",
    "latency_ms": 1187,
    "network": "github",
-   "state": "healthy"
+   "state": "degraded"
   },
   "local": {
    "consecutive_fail": 1,
@@ -16952,14 +16952,14 @@
  "r_986f0c2a0c87a65f396e": {
   "github": {
    "consecutive_fail": 0,
-   "consecutive_ok": 48,
+   "consecutive_ok": 49,
    "isolated": false,
-   "last_event_ts": 1797893616,
+   "last_event_ts": 1797919976,
    "last_fail_ts": null,
-   "last_ok_gap": 140713,
-   "last_ok_ts": 1797893616,
+   "last_ok_gap": 26360,
+   "last_ok_ts": 1797919976,
    "last_reason": "",
-   "latency_ms": 2073,
+   "latency_ms": 2181,
    "network": "github",
    "state": "healthy"
   },
@@ -17739,11 +17739,11 @@
  },
  "r_9e9273355e439f2cdc19": {
   "github": {
-   "consecutive_fail": 33,
+   "consecutive_fail": 34,
    "consecutive_ok": 0,
    "isolated": false,
-   "last_event_ts": 1797893616,
-   "last_fail_ts": 1797893616,
+   "last_event_ts": 1797919976,
+   "last_fail_ts": 1797919976,
    "last_ok_gap": 86756,
    "last_ok_ts": 1792295932,
    "last_reason": "<urlopen error timed out>",
@@ -18924,11 +18924,11 @@
  },
  "r_a845a7278bae073b37f8": {
   "github": {
-   "consecutive_fail": 50,
+   "consecutive_fail": 51,
    "consecutive_ok": 0,
    "isolated": false,
-   "last_event_ts": 1797893616,
-   "last_fail_ts": 1797893616,
+   "last_event_ts": 1797919976,
+   "last_fail_ts": 1797919976,
    "last_ok_gap": null,
    "last_ok_ts": null,
    "last_reason": "HTTP Error 502: Bad Gateway",
@@ -19178,14 +19178,14 @@
  "r_aa7da03204eb817a67f5": {
   "github": {
    "consecutive_fail": 0,
-   "consecutive_ok": 45,
+   "consecutive_ok": 46,
    "isolated": false,
-   "last_event_ts": 1797893616,
+   "last_event_ts": 1797919976,
    "last_fail_ts": null,
-   "last_ok_gap": 140713,
-   "last_ok_ts": 1797893616,
+   "last_ok_gap": 26360,
+   "last_ok_ts": 1797919976,
    "last_reason": "",
-   "latency_ms": 198,
+   "latency_ms": 1234,
    "network": "github",
    "state": "healthy"
   },
@@ -19304,14 +19304,14 @@
  "r_ac2aa390b0f8013876a2": {
   "github": {
    "consecutive_fail": 0,
-   "consecutive_ok": 47,
+   "consecutive_ok": 48,
    "isolated": false,
-   "last_event_ts": 1797893616,
+   "last_event_ts": 1797919976,
    "last_fail_ts": null,
-   "last_ok_gap": 140713,
-   "last_ok_ts": 1797893616,
+   "last_ok_gap": 26360,
+   "last_ok_ts": 1797919976,
    "last_reason": "",
-   "latency_ms": 1856,
+   "latency_ms": 2497,
    "network": "github",
    "state": "healthy"
   },
@@ -20534,17 +20534,17 @@
  },
  "r_b98c33ce2bfa09d7aa6b": {
   "github": {
-   "consecutive_fail": 1,
+   "consecutive_fail": 2,
    "consecutive_ok": 0,
    "isolated": false,
-   "last_event_ts": 1797893616,
-   "last_fail_ts": 1797893616,
+   "last_event_ts": 1797919976,
+   "last_fail_ts": 1797919976,
    "last_ok_gap": 294062,
    "last_ok_ts": 1797752903,
    "last_reason": "HTTP success without recognizable media bytes",
    "latency_ms": 2543,
    "network": "github",
-   "state": "degraded"
+   "state": "down"
   },
   "local": {
    "consecutive_fail": 0,
@@ -20804,11 +20804,11 @@
  },
  "r_bb73746e7e45a245e27c": {
   "github": {
-   "consecutive_fail": 45,
+   "consecutive_fail": 46,
    "consecutive_ok": 0,
    "isolated": false,
-   "last_event_ts": 1797893616,
-   "last_fail_ts": 1797893616,
+   "last_event_ts": 1797919976,
+   "last_fail_ts": 1797919976,
    "last_ok_gap": null,
    "last_ok_ts": null,
    "last_reason": "HTTP success without recognizable media bytes",
@@ -22640,14 +22640,14 @@
  "r_cfde3451bc68c74a210d": {
   "github": {
    "consecutive_fail": 0,
-   "consecutive_ok": 48,
+   "consecutive_ok": 49,
    "isolated": false,
-   "last_event_ts": 1797893616,
+   "last_event_ts": 1797919976,
    "last_fail_ts": null,
-   "last_ok_gap": 140713,
-   "last_ok_ts": 1797893616,
+   "last_ok_gap": 26360,
+   "last_ok_ts": 1797919976,
    "last_reason": "",
-   "latency_ms": 3001,
+   "latency_ms": 1713,
    "network": "github",
    "state": "healthy"
   },
@@ -24246,14 +24246,14 @@
  "r_e2383dc02b974e1d875f": {
   "github": {
    "consecutive_fail": 0,
-   "consecutive_ok": 50,
+   "consecutive_ok": 51,
    "isolated": false,
-   "last_event_ts": 1797893616,
+   "last_event_ts": 1797919976,
    "last_fail_ts": null,
-   "last_ok_gap": 140713,
-   "last_ok_ts": 1797893616,
+   "last_ok_gap": 26360,
+   "last_ok_ts": 1797919976,
    "last_reason": "",
-   "latency_ms": 1277,
+   "latency_ms": 1469,
    "network": "github",
    "state": "healthy"
   },
@@ -24629,14 +24629,14 @@
  "r_e53411b952d6b4375cc9": {
   "github": {
    "consecutive_fail": 0,
-   "consecutive_ok": 50,
+   "consecutive_ok": 51,
    "isolated": false,
-   "last_event_ts": 1797893616,
+   "last_event_ts": 1797919976,
    "last_fail_ts": null,
-   "last_ok_gap": 140713,
-   "last_ok_ts": 1797893616,
+   "last_ok_gap": 26360,
+   "last_ok_ts": 1797919976,
    "last_reason": "",
-   "latency_ms": 535,
+   "latency_ms": 1233,
    "network": "github",
    "state": "healthy"
   },
@@ -25052,17 +25052,17 @@
  },
  "r_ea9c38558ee2d00576eb": {
   "github": {
-   "consecutive_fail": 0,
-   "consecutive_ok": 6,
+   "consecutive_fail": 1,
+   "consecutive_ok": 0,
    "isolated": false,
-   "last_event_ts": 1797893616,
-   "last_fail_ts": 1796887711,
+   "last_event_ts": 1797919976,
+   "last_fail_ts": 1797919976,
    "last_ok_gap": 140713,
    "last_ok_ts": 1797893616,
-   "last_reason": "",
+   "last_reason": "<urlopen error timed out>",
    "latency_ms": 1098,
    "network": "github",
-   "state": "healthy"
+   "state": "degraded"
   },
   "local": {
    "consecutive_fail": 1,
@@ -25493,17 +25493,17 @@
  },
  "r_ee3301cd64d014aef61c": {
   "github": {
-   "consecutive_fail": 1,
+   "consecutive_fail": 2,
    "consecutive_ok": 0,
    "isolated": false,
-   "last_event_ts": 1797893616,
-   "last_fail_ts": 1797893616,
+   "last_event_ts": 1797919976,
+   "last_fail_ts": 1797919976,
    "last_ok_gap": 294062,
    "last_ok_ts": 1797752903,
    "last_reason": "HTTP Error 404: Not Found",
    "latency_ms": 2475,
    "network": "github",
-   "state": "degraded"
+   "state": "down"
   },
   "local": {
    "consecutive_fail": 0,

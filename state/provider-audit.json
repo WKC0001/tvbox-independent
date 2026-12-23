@@ -16,10 +16,10 @@
     },
     "github": {
       "id": "cms_dbzytv",
-      "checked_at": 1797893616,
+      "checked_at": 1798065857,
       "accepted": false,
       "name": "豆瓣 | 采集",
-      "reason": "<urlopen error [Errno -2] Name or service not known>"
+      "reason": "<urlopen error [Errno 104] Connection reset by peer>"
     }
   },
   "cms_apiniuniuzyme": {
@@ -39,7 +39,7 @@
     },
     "github": {
       "id": "cms_apiniuniuzyme",
-      "checked_at": 1797893616,
+      "checked_at": 1798065857,
       "accepted": false,
       "name": "牛牛 | 采集",
       "reason": "CMS response was not JSON after 3 attempts: Expecting value: line 1 column 1 (char 0)"
@@ -62,7 +62,7 @@
     },
     "github": {
       "id": "cms_zuidazyme",
-      "checked_at": 1797893616,
+      "checked_at": 1798065857,
       "accepted": false,
       "name": "最大 | 采集",
       "reason": "Search ignored nonmatching keyword"
@@ -502,11 +502,11 @@
     },
     "github": {
       "id": "cms_wwwmdzyapicom",
-      "checked_at": 1797893616,
+      "checked_at": 1798065857,
       "accepted": true,
       "name": "魔都 | 采集",
       "api": "https://www.mdzyapi.com/api.php/provide/vod/",
-      "latency_ms": 593,
+      "latency_ms": 737,
       "types": {
         "1": {
           "name": "国产动漫",
@@ -650,11 +650,8 @@
         }
       },
       "media_hosts": [
+        "play.modujx10.com",
         "play.modujx11.com",
-        "play.modujx12.com",
-        "play.modujx13.com",
-        "play.modujx14.com",
-        "play.modujx15.com",
         "play.modujx16.com",
         "play.modujx17.com"
       ],
@@ -697,27 +694,27 @@
       ],
       "safe_sample_count": 80,
       "blocked_item_count": 0,
-      "sample_title": "家庭关系证明书",
+      "sample_title": "步步惊心(泰国版)",
       "media_checks": [
         {
-          "url": "https://play.modujx17.com/20260707/EwDoEjpP/index.m3u8",
+          "url": "https://play.modujx17.com/20261104/iugGApoA/index.m3u8",
           "ok": true,
           "level": [
             "master",
             "media-segment"
           ],
-          "ms": 1217,
+          "ms": 1432,
           "decode_tested": false
         }
       ],
       "verification": "metadata + exact search + details + HLS media bytes; not exhaustive visual review",
       "last_success": {
         "id": "cms_wwwmdzyapicom",
-        "checked_at": 1797893616,
+        "checked_at": 1798065857,
         "accepted": true,
         "name": "魔都 | 采集",
         "api": "https://www.mdzyapi.com/api.php/provide/vod/",
-        "latency_ms": 593,
+        "latency_ms": 737,
         "types": {
           "1": {
             "name": "国产动漫",
@@ -861,11 +858,8 @@
           }
         },
         "media_hosts": [
+          "play.modujx10.com",
           "play.modujx11.com",
-          "play.modujx12.com",
-          "play.modujx13.com",
-          "play.modujx14.com",
-          "play.modujx15.com",
           "play.modujx16.com",
           "play.modujx17.com"
         ],
@@ -908,16 +902,16 @@
         ],
         "safe_sample_count": 80,
         "blocked_item_count": 0,
-        "sample_title": "家庭关系证明书",
+        "sample_title": "步步惊心(泰国版)",
         "media_checks": [
           {
-            "url": "https://play.modujx17.com/20260707/EwDoEjpP/index.m3u8",
+            "url": "https://play.modujx17.com/20261104/iugGApoA/index.m3u8",
             "ok": true,
             "level": [
               "master",
               "media-segment"
             ],
-            "ms": 1217,
+            "ms": 1432,
             "decode_tested": false
           }
         ],
@@ -1113,7 +1107,7 @@
     },
     "github": {
       "id": "cms_p2100net",
-      "checked_at": 1797893617,
+      "checked_at": 1798065858,
       "accepted": false,
       "name": "飘零 ⚠勿信广告",
       "reason": "HTTP Error 403: Forbidden"
@@ -1605,7 +1599,7 @@
     },
     "github": {
       "id": "cms_haohuazycom",
-      "checked_at": 1797893617,
+      "checked_at": 1798065858,
       "accepted": false,
       "name": "豪华 | 采集",
       "reason": "Media sample failed: Remote end closed connection without response",
@@ -2328,7 +2322,7 @@
     },
     "github": {
       "id": "cms_huyazynet",
-      "checked_at": 1797893621,
+      "checked_at": 1798065859,
       "accepted": false,
       "name": "虎牙 | 采集",
       "reason": "Media sample failed: Remote end closed connection without response",
@@ -2574,7 +2568,7 @@
     },
     "github": {
       "id": "cms_cjyayazynet",
-      "checked_at": 1797893624,
+      "checked_at": 1798065862,
       "accepted": false,
       "name": "鸭鸭 | 采集",
       "reason": "CMS response was not JSON after 3 attempts: Expecting value: line 1 column 1 (char 0)"
@@ -3092,7 +3086,7 @@
     },
     "github": {
       "id": "cms_360zycom",
-      "checked_at": 1797893625,
+      "checked_at": 1798065864,
       "accepted": false,
       "name": "360 ⚠勿信广告",
       "reason": "Media sample failed: invalid HLS media segment",
@@ -3382,7 +3376,7 @@
     },
     "github": {
       "id": "cms_apiwujinapinet",
-      "checked_at": 1797893627,
+      "checked_at": 1798065866,
       "accepted": false,
       "name": "无尽 | 采集",
       "reason": "Search ignored nonmatching keyword"
@@ -3842,11 +3836,11 @@
     },
     "github": {
       "id": "cms_jyzyapicom",
-      "checked_at": 1797893630,
+      "checked_at": 1798065867,
       "accepted": true,
       "name": "金鹰 | 采集",
       "api": "https://jyzyapi.com/api.php/provide/vod/",
-      "latency_ms": 123,
+      "latency_ms": 247,
       "types": {
         "1": {
           "name": "电视剧",
@@ -4045,29 +4039,29 @@
           "type_name": "AI漫剧"
         }
       ],
-      "safe_sample_count": 61,
-      "blocked_item_count": 0,
-      "sample_title": "梅菲尔女巫：塞勒姆女巫团",
+      "safe_sample_count": 58,
+      "blocked_item_count": 3,
+      "sample_title": "步步惊心泰国版",
       "media_checks": [
         {
-          "url": "https://hd.kuktxu.com/play/ejROL7Re/index.m3u8",
+          "url": "https://hd.kuktxu.com/play/e0R2WOKb/index.m3u8",
           "ok": true,
           "level": [
             "aes128-key",
             "encrypted-segment"
           ],
-          "ms": 2300,
+          "ms": 2427,
           "decode_tested": false
         }
       ],
       "verification": "metadata + exact search + details + HLS media bytes; not exhaustive visual review",
       "last_success": {
         "id": "cms_jyzyapicom",
-        "checked_at": 1797893630,
+        "checked_at": 1798065867,
         "accepted": true,
         "name": "金鹰 | 采集",
         "api": "https://jyzyapi.com/api.php/provide/vod/",
-        "latency_ms": 123,
+        "latency_ms": 247,
         "types": {
           "1": {
             "name": "电视剧",
@@ -4266,18 +4260,18 @@
             "type_name": "AI漫剧"
           }
         ],
-        "safe_sample_count": 61,
-        "blocked_item_count": 0,
-        "sample_title": "梅菲尔女巫：塞勒姆女巫团",
+        "safe_sample_count": 58,
+        "blocked_item_count": 3,
+        "sample_title": "步步惊心泰国版",
         "media_checks": [
           {
-            "url": "https://hd.kuktxu.com/play/ejROL7Re/index.m3u8",
+            "url": "https://hd.kuktxu.com/play/e0R2WOKb/index.m3u8",
             "ok": true,
             "level": [
               "aes128-key",
               "encrypted-segment"
             ],
-            "ms": 2300,
+            "ms": 2427,
             "decode_tested": false
           }
         ],
@@ -4302,7 +4296,7 @@
     },
     "github": {
       "id": "cms_suoniapicom",
-      "checked_at": 1797893631,
+      "checked_at": 1798065869,
       "accepted": false,
       "name": "索尼 | 采集 ",
       "reason": "CMS response was not JSON after 3 attempts: Expecting value: line 1 column 1 (char 0)"
@@ -4794,7 +4788,7 @@
     },
     "github": {
       "id": "cms_apixinlangapicom",
-      "checked_at": 1797893634,
+      "checked_at": 1798065869,
       "accepted": false,
       "name": "新浪资源(切)",
       "reason": "Media sample failed: Remote end closed connection without response",
@@ -5055,7 +5049,7 @@
     },
     "github": {
       "id": "cms_tyyszycom",
-      "checked_at": 1797893639,
+      "checked_at": 1798065871,
       "accepted": false,
       "name": "影视 | 天涯",
       "reason": "CMS response was not JSON after 3 attempts: Expecting value: line 1 column 1 (char 0)"
@@ -5078,7 +5072,7 @@
     },
     "github": {
       "id": "cms_1542191172329981",
-      "checked_at": 1797893642,
+      "checked_at": 1798065876,
       "accepted": false,
       "name": "影视 | 建安",
       "reason": "Search ignored nonmatching keyword"
@@ -5608,7 +5602,7 @@
     },
     "github": {
       "id": "cms_bfzyapicom",
-      "checked_at": 1797893646,
+      "checked_at": 1798065876,
       "accepted": false,
       "name": "暴風 ⚠勿信广告",
       "reason": "Search ignored nonmatching keyword",
@@ -6296,11 +6290,11 @@
     },
     "github": {
       "id": "cms_wwwhongniuzy2com",
-      "checked_at": 1797893649,
+      "checked_at": 1798065878,
       "accepted": true,
       "name": "红牛资源(切)",
       "api": "https://www.hongniuzy2.com/api.php/provide/vod/",
-      "latency_ms": 179,
+      "latency_ms": 217,
       "types": {
         "1": {
           "name": "电影",
@@ -6484,29 +6478,29 @@
           "type_name": "AI漫剧"
         }
       ],
-      "safe_sample_count": 62,
-      "blocked_item_count": 0,
-      "sample_title": "梅菲尔女巫：塞勒姆女巫团",
+      "safe_sample_count": 59,
+      "blocked_item_count": 3,
+      "sample_title": "步步惊心泰国版",
       "media_checks": [
         {
-          "url": "https://hn.bfvvs.com/play/e9rLOxxa/index.m3u8",
+          "url": "https://hn.bfvvs.com/play/e73ngOre/index.m3u8",
           "ok": true,
           "level": [
             "aes128-key",
             "encrypted-segment"
           ],
-          "ms": 2663,
+          "ms": 3092,
           "decode_tested": false
         }
       ],
       "verification": "metadata + exact search + details + HLS media bytes; not exhaustive visual review",
       "last_success": {
         "id": "cms_wwwhongniuzy2com",
-        "checked_at": 1797893649,
+        "checked_at": 1798065878,
         "accepted": true,
         "name": "红牛资源(切)",
         "api": "https://www.hongniuzy2.com/api.php/provide/vod/",
-        "latency_ms": 179,
+        "latency_ms": 217,
         "types": {
           "1": {
             "name": "电影",
@@ -6690,18 +6684,18 @@
             "type_name": "AI漫剧"
           }
         ],
-        "safe_sample_count": 62,
-        "blocked_item_count": 0,
-        "sample_title": "梅菲尔女巫：塞勒姆女巫团",
+        "safe_sample_count": 59,
+        "blocked_item_count": 3,
+        "sample_title": "步步惊心泰国版",
         "media_checks": [
           {
-            "url": "https://hn.bfvvs.com/play/e9rLOxxa/index.m3u8",
+            "url": "https://hn.bfvvs.com/play/e73ngOre/index.m3u8",
             "ok": true,
             "level": [
               "aes128-key",
               "encrypted-segment"
             ],
-            "ms": 2663,
+            "ms": 3092,
             "decode_tested": false
           }
         ],
@@ -6726,7 +6720,7 @@
     },
     "github": {
       "id": "cms_sdzyapicom",
-      "checked_at": 1797893650,
+      "checked_at": 1798065881,
       "accepted": false,
       "name": "闪电资源(切)",
       "reason": "CMS response was not JSON after 3 attempts: Expecting value: line 1 column 1 (char 0)"
@@ -7078,7 +7072,7 @@
     },
     "github": {
       "id": "cms_cjffzyapicom",
-      "checked_at": 1797893651,
+      "checked_at": 1798065884,
       "accepted": false,
       "name": "非凡 ⚠勿信广告",
       "reason": "Media sample failed: HTTP Error 403: Forbidden",
@@ -7971,7 +7965,7 @@
     },
     "github": {
       "id": "cms_jszyapicom",
-      "checked_at": 1797893653,
+      "checked_at": 1798065884,
       "accepted": false,
       "name": "影视 | 极速[直连]",
       "reason": "Media sample failed: Remote end closed connection without response",
@@ -8232,7 +8226,7 @@
     },
     "github": {
       "id": "cms_apiapibdzycom",
-      "checked_at": 1797893657,
+      "checked_at": 1798065889,
       "accepted": false,
       "name": "百度",
       "reason": "Media sample failed: HTTP Error 403: Forbidden"
@@ -8910,7 +8904,7 @@
     },
     "github": {
       "id": "cms_apiguangsuapicom",
-      "checked_at": 1797893660,
+      "checked_at": 1798065890,
       "accepted": false,
       "name": "光速资源(切)",
       "reason": "Media sample failed: Remote end closed connection without response",
@@ -9596,7 +9590,7 @@
     },
     "github": {
       "id": "cms_cjlziapicom",
-      "checked_at": 1797893660,
+      "checked_at": 1798065896,
       "accepted": false,
       "name": "量子 ⚠勿信广告",
       "reason": "Search ignored nonmatching keyword",
@@ -11229,7 +11223,7 @@
     },
     "github": {
       "id": "cms_caijidyttzyapicom",
-      "checked_at": 1797893665,
+      "checked_at": 1798065896,
       "accepted": false,
       "name": "天堂 ⚠勿信广告",
       "reason": "Media sample failed: HTTP Error 403: Forbidden",
@@ -11420,7 +11414,7 @@
     },
     "github": {
       "id": "cms_mtzyme",
-      "checked_at": 1797893666,
+      "checked_at": 1798065898,
       "accepted": false,
       "name": "茅台 | 采集",
       "reason": "<urlopen error [SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1035)>"

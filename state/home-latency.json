@@ -1,5 +1,5 @@
 {
-  "checked_at": 1798205196,
+  "checked_at": 1798227738,
   "samples_per_provider": 2,
   "providers": {
     "cms_dbzytv": {
@@ -12,30 +12,30 @@
       "id": "cms_apiniuniuzyme",
       "name": "牛牛 | 采集",
       "samples": 2,
-      "home_ms": 212,
+      "home_ms": 152,
       "readings": [
-        313,
-        212
+        375,
+        152
       ]
     },
     "cms_zuidazyme": {
       "id": "cms_zuidazyme",
       "name": "最大 | 采集",
       "samples": 2,
-      "home_ms": 224,
+      "home_ms": 137,
       "readings": [
-        371,
-        224
+        290,
+        137
       ]
     },
     "cms_wwwmdzyapicom": {
       "id": "cms_wwwmdzyapicom",
       "name": "魔都 | 采集",
       "samples": 2,
-      "home_ms": 609,
+      "home_ms": 382,
       "readings": [
-        609,
-        878
+        662,
+        382
       ]
     },
     "cms_p2100net": {
@@ -48,186 +48,190 @@
       "id": "cms_haohuazycom",
       "name": "豪华 | 采集",
       "samples": 2,
-      "home_ms": 870,
+      "home_ms": 693,
       "readings": [
-        909,
-        870
+        750,
+        693
       ]
     },
     "cms_huyazynet": {
       "id": "cms_huyazynet",
       "name": "虎牙 | 采集",
       "samples": 2,
-      "home_ms": 260,
+      "home_ms": 115,
       "readings": [
-        309,
-        260
+        205,
+        115
       ]
     },
     "cms_cjyayazynet": {
       "id": "cms_cjyayazynet",
       "name": "鸭鸭 | 采集",
       "samples": 2,
-      "home_ms": 188,
+      "home_ms": 174,
       "readings": [
-        265,
-        188
+        258,
+        174
       ]
     },
     "cms_360zycom": {
       "id": "cms_360zycom",
       "name": "360 ⚠勿信广告",
       "samples": 2,
-      "home_ms": 900,
+      "home_ms": 12013,
       "readings": [
-        900,
-        1163
+        18306,
+        12013
       ]
     },
     "cms_apiwujinapinet": {
       "id": "cms_apiwujinapinet",
       "name": "无尽 | 采集",
       "samples": 2,
-      "home_ms": 263,
+      "home_ms": 115,
       "readings": [
-        278,
-        263
+        175,
+        115
       ]
     },
     "cms_jyzyapicom": {
       "id": "cms_jyzyapicom",
       "name": "金鹰 | 采集",
       "samples": 2,
-      "home_ms": 66,
+      "home_ms": 41,
       "readings": [
-        164,
-        66
+        114,
+        41
       ]
     },
     "cms_suoniapicom": {
       "id": "cms_suoniapicom",
       "name": "索尼 | 采集 ",
       "samples": 2,
-      "home_ms": 74,
+      "home_ms": 41,
       "readings": [
-        142,
-        74
+        71,
+        41
       ]
     },
     "cms_apixinlangapicom": {
       "id": "cms_apixinlangapicom",
       "name": "新浪资源(切)",
       "samples": 2,
-      "home_ms": 176,
+      "home_ms": 322,
       "readings": [
-        546,
-        176
+        356,
+        322
       ]
     },
     "cms_tyyszycom": {
       "id": "cms_tyyszycom",
       "name": "影视 | 天涯",
       "samples": 2,
-      "home_ms": 271,
+      "home_ms": 174,
       "readings": [
-        293,
-        271
+        201,
+        174
       ]
     },
     "cms_1542191172329981": {
       "id": "cms_1542191172329981",
       "name": "影视 | 建安",
       "samples": 2,
-      "home_ms": 1687,
+      "home_ms": 1450,
       "readings": [
-        4189,
-        1687
+        1634,
+        1450
       ]
     },
     "cms_bfzyapicom": {
       "id": "cms_bfzyapicom",
       "name": "暴風 ⚠勿信广告",
       "samples": 2,
-      "home_ms": 95,
+      "home_ms": 42,
       "readings": [
-        483,
-        95
+        411,
+        42
       ]
     },
     "cms_wwwhongniuzy2com": {
       "id": "cms_wwwhongniuzy2com",
       "name": "红牛资源(切)",
       "samples": 2,
-      "home_ms": 70,
+      "home_ms": 39,
       "readings": [
-        135,
-        70
+        93,
+        39
       ]
     },
     "cms_sdzyapicom": {
       "id": "cms_sdzyapicom",
       "name": "闪电资源(切)",
       "samples": 2,
-      "home_ms": 253,
+      "home_ms": 211,
       "readings": [
-        253,
-        263
+        219,
+        211
       ]
     },
     "cms_cjffzyapicom": {
       "id": "cms_cjffzyapicom",
       "name": "非凡 ⚠勿信广告",
       "samples": 2,
-      "home_ms": 970,
+      "home_ms": 196,
       "readings": [
-        1033,
-        970
+        1381,
+        196
       ]
     },
     "cms_jszyapicom": {
       "id": "cms_jszyapicom",
       "name": "影视 | 极速[直连]",
       "samples": 2,
-      "home_ms": 87,
+      "home_ms": 42,
       "readings": [
-        133,
-        87
+        159,
+        42
       ]
     },
     "cms_apiapibdzycom": {
       "id": "cms_apiapibdzycom",
       "name": "百度",
-      "samples": 0,
-      "error": "The read operation timed out"
+      "samples": 2,
+      "home_ms": 132,
+      "readings": [
+        245,
+        132
+      ]
     },
     "cms_apiguangsuapicom": {
       "id": "cms_apiguangsuapicom",
       "name": "光速资源(切)",
       "samples": 2,
-      "home_ms": 68,
+      "home_ms": 39,
       "readings": [
-        132,
-        68
+        102,
+        39
       ]
     },
     "cms_cjlziapicom": {
       "id": "cms_cjlziapicom",
       "name": "量子 ⚠勿信广告",
       "samples": 2,
-      "home_ms": 2103,
+      "home_ms": 864,
       "readings": [
-        2103,
-        2109
+        1324,
+        864
       ]
     },
     "cms_caijidyttzyapicom": {
       "id": "cms_caijidyttzyapicom",
       "name": "天堂 ⚠勿信广告",
       "samples": 2,
-      "home_ms": 334,
+      "home_ms": 215,
       "readings": [
-        425,
-        334
+        431,
+        215
       ]
     },
     "cms_mtzyme": {
